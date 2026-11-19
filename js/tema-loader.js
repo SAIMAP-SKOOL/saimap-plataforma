@@ -346,6 +346,17 @@ const THEME_SUBTITLES = {
         '5': 'Cognición, Emoción y Ansiedad',
         '6': 'Personalidad, Estrés y Salud',
         '7': 'Programas y Técnicas de Intervención'
+    },
+    'psicologia-penitenciaria': {
+        '1': 'Marco Normativo. El Sistema Carcelario',
+        '2': 'El Concepto de Pena. Medidas Alternativas',
+        '3': 'Funciones del Psicólogo Penitenciario',
+        '4': 'Efectos Psicológicos del Encarcelamiento',
+        '5': 'Teorías Explicativas de los Comportamientos Delictivos',
+        '6': 'Evaluación e Instrumentos de Medida',
+        '7': 'Evaluación Clínica vs. Evaluación Forense',
+        '8': 'Programas de Intervención',
+        '9': 'Tratamiento e Intervención en Medio Abierto y Cerrado'
     }
 };
 
@@ -945,6 +956,24 @@ const THEME_CONFIG = {
         titleGradient: 'from-sky-700 to-cyan-500',
         borderCard: 'border-b-sky-700',
         borderCardAlt: 'border-b-cyan-500',
+    },
+    'psicologia-penitenciaria': {
+        name: 'Psicología Penitenciaria',
+        icon: 'ph-lock-key',
+        bg: '#f1f5f9', // Slate/Navy
+        gradients: 'radial-gradient(at 0% 0%, hsla(222,60%,95%,1) 0,transparent 50%),radial-gradient(at 50% 0%, hsla(215,40%,94%,1) 0,transparent 50%),radial-gradient(at 100% 0%, hsla(226,70%,95%,1) 0,transparent 50%)',
+        primary: '#1e40af',
+        primaryGrad: 'linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #60a5fa 100%)',
+        primaryShadow: 'rgba(30, 64, 175, 0.4)',
+        accent: '#3b82f6',
+        accentBg: '#eff6ff',
+        accentLight: '#dbeafe',
+        textAccent: '#1e40af',
+        optionHoverBorder: '#3b82f6',
+        optionHoverBg: '#eff6ff',
+        titleGradient: 'from-blue-900 to-blue-500',
+        borderCard: 'border-b-blue-900',
+        borderCardAlt: 'border-b-blue-500',
     },
 
 '_default': {
