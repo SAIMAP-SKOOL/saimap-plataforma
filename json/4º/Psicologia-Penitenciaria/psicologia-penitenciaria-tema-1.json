@@ -1,1256 +1,2618 @@
 {
-  "quiz": [
-    {
-      "q": "¿Afirma el manual que, en la actualidad, la pena privativa de libertad se orienta a la custodia y a la reeducación o reinserción social?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Fíjate en las dos orientaciones actuales que menciona la introducción.",
-      "explanation": "El manual indica que hoy la pena privativa de libertad se orienta a la custodia y a la reeducación o reinserción social, aunque sus finalidades hayan sido históricamente debatidas."
-    },
-    {
-      "q": "¿Sostiene el manual que las finalidades del encierro (castigar, custodiar, contener, reformar o tratar) nunca han generado debate a lo largo de la historia?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en cómo describe el texto la discusión sobre para qué sirve la prisión.",
-      "explanation": "El manual afirma lo contrario: esas finalidades han sido históricamente objeto de intensos debates, y cada concepción ha dado lugar a reformas jurídicas."
-    },
-    {
-      "q": "¿Según el manual, Foucault señaló que la historia de las cárceles es la historia de su reforma?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda la cita con la que se abre el capítulo.",
-      "explanation": "El texto recoge que, como señaló Foucault, la historia de las cárceles es la historia de su reforma, un proceso que no ha dejado de producirse."
-    },
-    {
-      "q": "¿Afirma el manual que el proceso reformista de la prisión se inicia con especial intensidad en la Edad Media?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en la corriente que defendía que la razón debía guiar la conducta humana.",
-      "explanation": "Según el manual, el proceso reformista arranca con especial intensidad en el Siglo de las Luces, con la corriente ilustrada, no en la Edad Media."
-    },
-    {
-      "q": "¿Sostiene el manual que, junto a la dimensión formal de la cárcel regulada por leyes, existe una dimensión informal de códigos internos, jerarquías y dinámicas propias?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "El texto habla de una dualidad en la institución.",
-      "explanation": "El manual describe una dualidad: una dimensión formal regulada por leyes y reglamentos y otra informal compuesta por códigos internos, jerarquías y dinámicas relacionales de la vida intramuros."
-    },
-    {
-      "q": "¿Afirma el manual que el sistema penitenciario se convirtió en objeto de estudio académico con especial intensidad a partir de los años cincuenta?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Busca la década en la que se sitúa el auge de los estudios sobre la prisión.",
-      "explanation": "El texto sitúa a partir de los años cincuenta el momento en que el sistema penitenciario pasó a ser objeto de estudio académico con una intensidad particular."
-    },
-    {
-      "q": "¿Según el manual, lo que despertó el interés de sociólogos e investigadores en Estados Unidos fue una ola de motines y conflictos intramuros?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en qué ocurrió dentro de las prisiones estadounidenses en ese periodo.",
-      "explanation": "El manual explica que en Estados Unidos se produjo una ola de motines y conflictos intramuros que llamó la atención de sociólogos e investigadores."
-    },
-    {
-      "q": "¿Sostiene el manual que los trabajos de esa época, como el de Sykes, describían la cárcel como un espacio carente de normas y roles propios?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda la expresión con la que se describe la cárcel en esos estudios.",
-      "explanation": "Es falso: esos trabajos describen la cárcel como una «microsociedad» con normas, roles, jerarquías y dinámicas propias, y Sykes analizó cómo los internos desarrollan formas de adaptación."
-    },
-    {
-      "q": "¿Afirma el manual que el marco jurídico garantiza por sí solo que la cárcel funcione como un espacio compatible con los derechos y con la reinserción?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto distingue entre algo imprescindible y algo suficiente.",
-      "explanation": "El manual sostiene que el marco jurídico es imprescindible, pero no garantiza por sí solo que la cárcel sea un espacio compatible con los derechos y la reinserción."
-    },
-    {
-      "q": "¿Según el manual, las aportaciones de Foucault reforzaron la idea de que el preso no queda fuera del Estado de derecho?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la sensibilidad social que, según el texto, impulsaron estos estudios.",
-      "explanation": "El texto señala que las aportaciones de Foucault favorecieron una mayor sensibilidad hacia la transparencia y el control del poder penitenciario y reforzaron que el preso no queda fuera del Estado de derecho."
-    },
-    {
-      "q": "¿Indica el manual cuántos motines se produjeron en las cárceles de Estados Unidos durante los años cincuenta?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto aporta alguna cifra concreta.",
-      "explanation": "El manual habla de una «ola de motines y conflictos», pero no ofrece ningún número concreto, por lo que no puede determinarse con el texto."
-    },
-    {
-      "q": "¿Sostiene el manual que, cuando el Estado se debilita, la cárcel puede convertirse en escenario de autogobierno criminal?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda los distintos modelos de conflicto carcelario que menciona el texto.",
-      "explanation": "El manual menciona sistemas en los que, al debilitarse el Estado, la cárcel se convierte en escenario de autogobierno criminal, frente a modelos que combinan seguridad e intervención."
-    },
-    {
-      "q": "¿Afirma el manual que la prisión tal como hoy la entendemos se consolida principalmente en el siglo XVIII, en el contexto de la Ilustración?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Aunque el encierro es antiguo, piensa en cuándo se consolida la prisión moderna.",
-      "explanation": "Según el texto, aunque el encierro ha existido desde la Antigüedad, la prisión tal como hoy la entendemos se consolida principalmente en el siglo XVIII, con la Ilustración."
-    },
-    {
-      "q": "¿Según el manual, Beccaria ya defendía la rehabilitación del delincuente en el sentido moderno del término?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto matiza qué se defendía todavía y qué no.",
-      "explanation": "El manual aclara que con Beccaria aún no se hablaba de rehabilitación en sentido moderno, sino de un castigo racional y limitado."
-    },
-    {
-      "q": "¿Sostiene el manual que Beccaria defendía que la pena fuera proporcional al delito, estuviera sometida a la ley y se orientara a prevenir delitos futuros?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en los tres rasgos de la pena que proponía este autor.",
-      "explanation": "El texto recoge que la propuesta de Beccaria insistía en una pena proporcional al delito, sometida a la ley y orientada a la prevención de delitos futuros."
-    },
-    {
-      "q": "¿Señala el manual en qué país nació John Howard?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Revisa qué datos biográficos ofrece el texto sobre este autor.",
-      "explanation": "El manual solo describe la aportación de Howard (visibilizar la realidad penitenciaria desde un enfoque empírico); no dice nada sobre su lugar de nacimiento."
-    },
-    {
-      "q": "¿Según el manual, las denuncias de John Howard se centraron en la excesiva benevolencia de las penas de su época?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda qué condiciones de las cárceles denunció este autor.",
-      "explanation": "Es falso: Howard denunció condiciones insalubres, mala administración y desorden institucional, lo que alimentó reformas arquitectónicas y organizativas."
-    },
-    {
-      "q": "¿Sostiene el manual que Bentham concibió el panóptico para permitir una supervisión constante con un mínimo de recursos?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la finalidad del diseño arquitectónico propuesto.",
-      "explanation": "El texto explica que Bentham propuso el panóptico como modelo arquitectónico y moral pensado para la supervisión constante con mínimos recursos."
-    },
-    {
-      "q": "¿Afirma el manual que el panóptico llegó a construirse en numerosos países exactamente como Bentham lo había imaginado?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Fíjate en cómo trata el texto la cuestión de su construcción real.",
-      "explanation": "El manual deja expresamente al margen si se construyó o no tal como Bentham lo imaginó; solo destaca su influencia en la disciplina penitenciaria, así que no se puede determinar."
-    },
-    {
-      "q": "¿Según el manual, el positivismo criminológico introdujo categorías como la peligrosidad o los «tipos» de delincuente?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en las nuevas categorías que surgen en el siglo XIX.",
-      "explanation": "El texto indica que, durante el siglo XIX, el positivismo criminológico introdujo categorías como la peligrosidad o los «tipos» de delincuente."
-    },
-    {
-      "q": "¿Sostiene el manual que la noción de tratamiento evolucionó hacia una comprensión garantista, como intervención profesional y, en muchos casos, como derecho del interno?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Compara cómo se entendía el tratamiento al principio y cómo se entiende ahora.",
-      "explanation": "El manual afirma que el tratamiento, inicialmente entendido de forma muy distinta, evolucionó hacia una visión garantista: no como manipulación, sino como intervención profesional y derecho del interno."
-    },
-    {
-      "q": "¿Afirma el manual que el derecho penitenciario es una rama sencilla porque solo regula aspectos arquitectónicos de las prisiones?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en los elementos que, según el texto, se cruzan en la institución penitenciaria.",
-      "explanation": "Es falso: el manual explica que es una rama compleja porque regula una institución donde se cruzan el poder del Estado, los derechos fundamentales y la vida cotidiana intramuros."
-    },
-    {
-      "q": "¿Según el manual, las Reglas Mínimas para el Tratamiento de los Reclusos fueron adoptadas por las Naciones Unidas en 1955?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Repasa la lista de instrumentos internacionales posteriores a las guerras mundiales.",
-      "explanation": "El texto cita, entre las disposiciones internacionales, las Reglas Mínimas para el Tratamiento de los Reclusos adoptadas por las Naciones Unidas en 1955."
-    },
-    {
-      "q": "¿Qué instrumento internacional de 1966 cita el manual entre los que reconocieron derechos a las personas privadas de libertad?",
-      "options": [
-        "El Pacto de San José de Costa Rica",
-        "El Convenio Europeo de Derechos Humanos",
-        "Las Reglas de Ginebra sobre detenidos"
-      ],
-      "correct": 0,
-      "hint": "Piensa en un pacto con nombre de ciudad latinoamericana.",
-      "explanation": "El manual menciona el Pacto de San José de Costa Rica de 1966 junto a la Declaración Universal de 1948 y las Reglas Mínimas de 1955 y 1973."
-    },
-    {
-      "q": "¿Sostiene el manual que la primera de las normativas penitenciarias actuales fue la publicada en Alemania en 1976?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en el país nórdico que abrió el camino.",
-      "explanation": "Según el manual, la primera fue la Ley Sueca Penitenciaria de 1974; la alemana de 1976 vino después, junto con la italiana de 1975 y la española de 1979."
-    },
-    {
-      "q": "¿Afirma el manual que la Ley Sueca Penitenciaria buscaba desjudicializar la materia penitenciaria?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el carácter de las normas administrativas que contenía esa ley.",
-      "explanation": "El texto explica que la ley sueca contenía normas administrativas de carácter rehabilitador que buscaban desjudicializar la materia penitenciaria y dotar al Estado de recursos para el tratamiento."
-    },
-    {
-      "q": "¿Según el manual, la Ley Orgánica General Penitenciaria española es la Ley 1/1979, de 26 de septiembre, y sigue vigente en la actualidad?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Fíjate en la fecha y en si el texto la considera en vigor.",
-      "explanation": "El manual identifica la LOGP como la Ley Orgánica 1/1979, de 26 de septiembre, y señala que está vigente actualmente."
-    },
-    {
-      "q": "¿Afirma el manual que, en el caso español, la finalidad del derecho penitenciario marcada por la Constitución es la retribución del daño causado?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en el mandato constitucional que orienta la ejecución penal.",
-      "explanation": "Es falso: el manual define el derecho penitenciario con una finalidad marcada por la Constitución, que es la reeducación y la reinserción social."
-    },
-    {
-      "q": "¿Sostiene el manual que existe unanimidad doctrinal absoluta sobre la autonomía del derecho penitenciario?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto empieza el epígrafe reconociendo algo sobre la doctrina.",
-      "explanation": "El manual reconoce que existe debate doctrinal, aunque en la práctica se tiende a considerar que esta rama posee un alto grado de autonomía."
-    },
-    {
-      "q": "¿Según el manual, uno de los motivos de la autonomía del derecho penitenciario es la existencia de un control judicial específico a cargo del juez de vigilancia penitenciaria?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda los tres motivos: fuentes, materia y control.",
-      "explanation": "El texto enumera tres motivos de autonomía: fuentes específicas, materia específica y control judicial específico, este último ejercido por el juez de vigilancia penitenciaria."
-    },
-    {
-      "q": "¿Afirma el manual que entre las áreas que regula el derecho penitenciario figuran las garantías y mecanismos de control, como quejas, recursos e intervención judicial?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Repasa las cuatro grandes áreas que organiza esta rama.",
-      "explanation": "El manual incluye entre las cuatro áreas las garantías y mecanismos de control (quejas, recursos, intervención judicial), junto a obligaciones de la Administración, derechos y deberes, y límites de la acción administrativa."
-    },
-    {
-      "q": "¿Indica el manual el número exacto de artículos que contiene la LOGP?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto describe la estructura interna de la ley.",
-      "explanation": "El manual presenta la LOGP como norma eje del sistema, pero no menciona cuántos artículos tiene; no puede determinarse con el texto."
-    },
-    {
-      "q": "Según el manual, ¿en qué año se aprobó el Reglamento Penitenciario que forma parte del marco básico español?",
-      "options": [
-        "1979",
-        "1996",
-        "1995"
-      ],
-      "correct": 1,
-      "hint": "No es el año de la LOGP ni el del Código Penal.",
-      "explanation": "El texto sitúa entre las fuentes del derecho penitenciario la LOGP de 1979 y el Reglamento Penitenciario de 1996."
-    },
-    {
-      "q": "¿Sostiene el manual que la Ley de Enjuiciamiento Criminal es fuente del derecho penitenciario por regular la detención, la prisión provisional y la ejecución de sentencias?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Repasa las fuentes enumeradas y el motivo de cada una.",
-      "explanation": "El texto incluye la Ley de Enjuiciamiento Criminal entre las fuentes por lo que regula sobre detención, prisión provisional y ejecución de sentencias."
-    },
-    {
-      "q": "¿Afirma el manual que los tratados y recomendaciones internacionales carecen de cualquier influencia en la cultura jurídica penitenciaria española?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en qué ocurre con las recomendaciones aunque no siempre sean vinculantes.",
-      "explanation": "El manual indica que los tratados ratificados y las recomendaciones internacionales, aunque no siempre sean vinculantes, influyen en la cultura jurídica penitenciaria."
-    },
-    {
-      "q": "¿Según el manual, la Constitución funciona como «techo de derechos» y la LOGP como «norma eje»?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda la idea pedagógica clave sobre la relación entre ambas normas.",
-      "explanation": "El texto propone recordar que la Constitución es el «techo de derechos» y la LOGP la «norma eje» que desarrolla cómo ejecutar la pena sin romper los límites constitucionales."
-    },
-    {
-      "q": "¿Sostiene el manual que el mandato de reeducación y reinserción elimina la dimensión punitiva de la pena?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto dice que el mandato marca el sentido del modelo, pero ¿suprime el castigo?",
-      "explanation": "Es falso: el manual aclara que este mandato no elimina la dimensión punitiva de la pena, aunque sí marca el sentido del modelo."
-    },
-    {
-      "q": "¿Afirma el manual que el artículo 25.2 de la Constitución prohíbe que las penas privativas de libertad consistan en trabajos forzados?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Repasa el contenido literal del artículo 25.2.",
-      "explanation": "El artículo 25.2, recogido en el manual, establece que las penas privativas de libertad se orientan a la reeducación y reinserción y no podrán consistir en trabajos forzados."
-    },
-    {
-      "q": "¿Según el manual, el artículo 25.2 reconoce al condenado el derecho a un trabajo remunerado y a los beneficios de la Seguridad Social?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en los derechos concretos que el artículo garantiza «en todo caso».",
-      "explanation": "El texto del artículo 25.2 reconoce, en todo caso, el derecho a un trabajo remunerado, a los beneficios de la Seguridad Social, al acceso a la cultura y al desarrollo integral de la personalidad."
-    },
-    {
-      "q": "¿Afirma el manual que el artículo 117.3 de la Constitución atribuye la potestad de juzgar y hacer ejecutar lo juzgado a la Administración penitenciaria?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Fíjate en a quién corresponde «exclusivamente» esa potestad.",
-      "explanation": "Es falso: según el artículo 117.3 citado, esa potestad corresponde exclusivamente a los juzgados y tribunales determinados por las leyes."
-    },
-    {
-      "q": "¿Qué artículo de la Constitución reconoce el derecho a obtener la tutela efectiva de jueces y tribunales sin que pueda producirse indefensión?",
-      "options": [
-        "Artículo 25.2",
-        "Artículo 117.3",
-        "Artículo 24.1"
-      ],
-      "correct": 2,
-      "hint": "No es el artículo de la orientación resocializadora ni el de la potestad jurisdiccional.",
-      "explanation": "El manual cita el artículo 24.1, que reconoce a todas las personas el derecho a la tutela efectiva de jueces y tribunales sin indefensión."
-    },
-    {
-      "q": "¿Sostiene el manual que, en el modelo español, el encarcelamiento suprime los derechos del interno de manera absoluta?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda la diferencia entre limitar y suprimir.",
-      "explanation": "El manual señala que el interno sigue siendo sujeto de derechos: el encarcelamiento limita derechos, pero no los suprime de forma absoluta."
-    },
-    {
-      "q": "¿Según el manual, la tensión entre custodia y tratamiento es puntual y solo aparece en situaciones excepcionales?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en cómo califica el texto esta tensión.",
-      "explanation": "Es falso: el manual describe una tensión estructural y constante que atraviesa la práctica penitenciaria; el trabajo profesional consiste en parte en gestionarla."
-    },
-    {
-      "q": "¿Afirma el manual que, al ingresar en el centro, la persona es ubicada inicialmente en el módulo de ingresos u observación?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el primer destino del interno al llegar a prisión.",
-      "explanation": "El texto indica que al ingresar la persona se ubica en el módulo de ingresos u observación, donde se realiza un estudio técnico de su perfil."
-    },
-    {
-      "q": "¿Según el manual, la Junta de Tratamiento está compuesta exclusivamente por funcionarios de vigilancia?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Repasa los profesionales que integran la Junta.",
-      "explanation": "Es falso: el manual indica que la Junta la forman el director del centro, psicólogos, trabajadores sociales, juristas y educadores sociales."
-    },
-    {
-      "q": "¿Sostiene el manual que, tras el estudio técnico del interno, la Junta de Tratamiento determina el módulo de destino y el programa de intervención más adecuado?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en qué decide la Junta después del periodo de observación.",
-      "explanation": "El texto explica que, tras evaluar el perfil personal, social y criminológico, la Junta de Tratamiento determina el módulo de destino y el programa de intervención."
-    },
-    {
-      "q": "¿Afirma el manual que es obligatorio pasar por todos los grados penitenciarios?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto aclara expresamente este punto al describir el sistema de grados.",
-      "explanation": "El manual indica de forma explícita que no es necesario pasar por todos los grados, ya que el sistema es individualizado y dinámico."
-    },
-    {
-      "q": "¿Según el manual, en primer grado se encuentran los internos calificados de peligrosidad extrema o que manifiestan inadaptación a los regímenes ordinarios?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en el régimen cerrado y a quién se aplica.",
-      "explanation": "El texto define el primer grado (régimen cerrado) como el de los internos de peligrosidad extrema o inadaptados a los regímenes ordinarios."
-    },
-    {
-      "q": "¿Sostiene el manual que el segundo grado es aquel en el que se encuentra la mayoría de la población reclusa?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda por qué se denomina «régimen ordinario».",
-      "explanation": "El manual afirma que el segundo grado, o régimen ordinario, acoge a la mayoría de la población reclusa, que lleva una vida comunitaria."
-    },
-    {
-      "q": "¿Afirma el manual que el primer grado se considera el marco idóneo para la aplicación de programas de tratamiento específicos?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en qué grado se desarrolla la vida comunitaria con talleres y deporte.",
-      "explanation": "Es falso: el manual considera idóneo para los programas de tratamiento específicos el segundo grado; en el primero el psicólogo evalúa la evolución para proponer cuanto antes la salida."
-    },
-    {
-      "q": "¿Según el manual, en el tercer grado los internos deben permanecer en el centro durante toda la jornada, sin poder salir a trabajar ni a formarse?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda qué significa un régimen de semilibertad.",
-      "explanation": "Es falso: en el tercer grado (régimen abierto) se permite salir para trabajar o formarse y regresar al centro o a una sección abierta, como un CIS, generalmente solo para pernoctar."
-    },
-    {
-      "q": "¿Sostiene el manual que la libertad condicional es, jurídicamente, un cuarto grado penitenciario?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Distingue entre su naturaleza jurídica y cómo se percibe en la práctica.",
-      "explanation": "El manual aclara que jurídicamente es una suspensión de la ejecución de la pena y no un grado, aunque en la práctica se perciba como el «último paso»."
-    },
-    {
-      "q": "¿Afirma el manual que el paso de un grado a otro se produce automáticamente por el mero transcurso del tiempo?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en los factores de los que depende la progresión.",
-      "explanation": "Es falso: el texto indica que el paso de grado no es automático por tiempo, sino que depende de la valoración técnica, la conducta, la evolución y el pronóstico de riesgo."
-    },
-    {
-      "q": "¿Según el manual, la Junta de Tratamiento debate la clasificación en grado de cada interno cada seis meses como máximo?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el plazo que menciona el recuadro «¿Sabías que…?».",
-      "explanation": "El manual explica que el psicólogo, el educador, el trabajador social y el jurista debaten en la Junta, cada seis meses como máximo, la clasificación de cada interno."
-    },
-    {
-      "q": "Además de estar en tercer grado y contar con un pronóstico favorable, ¿qué parte de la condena exige generalmente la libertad condicional según el manual?",
-      "options": [
-        "Las tres cuartas partes",
-        "La mitad",
-        "Dos terceras partes"
-      ],
-      "correct": 0,
-      "hint": "Es la fracción más alta de las tres.",
-      "explanation": "El texto indica que la libertad condicional requiere, generalmente, haber cumplido las tres cuartas partes de la condena."
-    },
-    {
-      "q": "¿Indica el manual qué porcentaje de internos españoles se encuentra en tercer grado?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Busca si el texto ofrece estadísticas por grado.",
-      "explanation": "El manual describe las características del tercer grado, pero no ofrece datos porcentuales sobre la población en cada grado, por lo que no se puede determinar."
-    },
-    {
-      "q": "¿Sostiene el manual que en el modelo latinoamericano se suele hablar de «fases» o «periodos» en lugar de «grados»?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Revisa la fila de nomenclatura de la Tabla 1.",
-      "explanation": "Según la Tabla 1, en el modelo latinoamericano se habla de «fases» o «periodos», por lo que se describe como un sistema de progresión, frente a los «grados» españoles."
-    },
-    {
-      "q": "¿Afirma el manual que en el modelo español el informe psicológico es vinculante y constante, con revisiones cada seis meses?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Fíjate en la fila «Rol del psicólogo» de la Tabla 1.",
-      "explanation": "La Tabla 1 recoge que en el modelo español el informe psicológico es vinculante y constante, con revisiones cada seis meses."
-    },
-    {
-      "q": "¿Según el manual, en España el trabajo penitenciario sigue acortando de forma automática la condena mediante el sistema de redenciones?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en lo que ocurrió con las redenciones tras el Código Penal de 1995.",
-      "explanation": "Es falso: el manual explica que las antiguas redenciones desaparecieron con el Código Penal de 1995 y que el trabajo ya no acorta automáticamente la condena."
-    },
-    {
-      "q": "Según la Tabla 1 del manual, ¿en qué se basan generalmente los criterios de avance en el modelo latinoamericano?",
-      "options": [
-        "En la individualización científica",
-        "En el tiempo cumplido y la buena conducta",
-        "En el informe vinculante del psicólogo"
-      ],
-      "correct": 1,
-      "hint": "La individualización caracteriza al modelo español.",
-      "explanation": "La Tabla 1 indica que en Latinoamérica el avance se basa generalmente en el tiempo cumplido y la buena conducta, mientras que en España se basa en la individualización."
-    },
-    {
-      "q": "¿Sostiene el manual que en ciertas cárceles de Brasil o Centroamérica la progresión de grados es difícil de aplicar porque el Estado no controla totalmente el interior del centro?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda los problemas de hacinamiento y autogobierno.",
-      "explanation": "El texto indica que en ciertas cárceles de Brasil o Centroamérica el Estado no tiene el control total del interior, lo que dificulta la progresión y limita el tratamiento psicológico."
-    },
-    {
-      "q": "¿Afirma el manual que los permisos de salida son un derecho automático de todos los internos?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto dice que no son un «premio caprichoso», pero ¿son automáticos?",
-      "explanation": "Es falso: el manual señala que los permisos no son un derecho automático, sino que se conceden cuando hay condiciones y la valoración profesional estima asumible el riesgo."
-    },
-    {
-      "q": "¿Según el manual, los permisos de salida ayudan a preparar la vida en libertad, mantener vínculos y reducir el impacto del internamiento?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en por qué se consideran una herramienta tratamental.",
-      "explanation": "El texto presenta los permisos como herramienta tratamental que ayuda a preparar la vida en libertad, mantener vínculos y reducir el impacto del internamiento."
-    },
-    {
-      "q": "¿Sostiene el manual que existen permisos extraordinarios por razones humanitarias, como la enfermedad grave o el fallecimiento de un familiar?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Además de los permisos generales, el texto menciona otro tipo.",
-      "explanation": "El manual recoge la existencia de permisos extraordinarios por razones humanitarias, entre ellas la enfermedad grave o el fallecimiento de un familiar."
-    },
-    {
-      "q": "¿Indica el manual la duración máxima en días de los permisos ordinarios de salida?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto da cifras sobre la duración de los permisos.",
-      "explanation": "El manual describe el sentido y los requisitos generales de los permisos, pero no menciona su duración máxima en días; no se puede determinar."
-    },
-    {
-      "q": "¿Precisa el manual hasta qué edad pueden los hijos convivir con sus madres en las unidades de madres?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Revisa qué dice exactamente el texto sobre estas unidades.",
-      "explanation": "El manual solo indica que las unidades de madres permiten la convivencia con hijos pequeños en entornos adaptados, sin precisar ninguna edad límite."
-    },
-    {
-      "q": "¿Según el manual, la rutina penitenciaria solo tiene efectos positivos porque aporta orden?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto habla de un efecto psicológico con dos caras.",
-      "explanation": "Es falso: el manual señala que la rutina aporta orden, pero también puede generar desgaste, pérdida de autonomía o institucionalización."
-    },
-    {
-      "q": "¿Qué espacio penitenciario se basa, según el manual, en normas de convivencia y responsabilidad?",
-      "options": [
-        "Los módulos de respeto",
-        "Los módulos de ingresos",
-        "Las unidades de madres"
-      ],
-      "correct": 0,
-      "hint": "Su nombre alude a un valor de convivencia.",
-      "explanation": "El texto destaca los módulos de respeto como espacios basados en normas de convivencia y responsabilidad."
-    },
-    {
-      "q": "¿Sostiene el manual que el término prisionización fue acuñado por Donald Clemmer para describir la asimilación de los usos, costumbres y cultura de la cárcel?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el autor de 1940 citado en el epígrafe sobre la vida en prisión.",
-      "explanation": "El texto atribuye a Donald Clemmer (1940) el término prisionización, referido a la asimilación de los usos, costumbres y cultura carcelaria."
-    },
-    {
-      "q": "¿Afirma el manual que, al entrar en prisión, se produce un desplazamiento del locus de control hacia el polo interno?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en a quién siente el interno que pertenecen ahora las decisiones sobre su vida.",
-      "explanation": "Es falso: el manual describe un desplazamiento del locus de control hacia el polo externo, que genera una dependencia absoluta de la institución."
-    },
-    {
-      "q": "¿Según el manual, el «carcelazo» es el término coloquial para el cuadro depresivo y de ansiedad que surge ante la desolación y el abandono progresivo de los vínculos familiares?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda la expresión popular que recoge el texto.",
-      "explanation": "El manual define el «carcelazo» como el término coloquial para ese cuadro depresivo y de ansiedad ante la desolación y el progresivo abandono de vínculos familiares."
-    },
-    {
-      "q": "¿Sostiene el manual que la devaluación de la autoestima en prisión es especialmente aguda en los hombres?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto relaciona esta devaluación con un proceso de duelo en un colectivo concreto.",
-      "explanation": "Es falso: el manual indica que la devaluación de la propia imagen es especialmente aguda en las mujeres, debido a un proceso de duelo."
-    },
-    {
-      "q": "En la clasificación de Schrag, ¿qué perfil corresponde al interno que no se adapta a ningún grupo, propenso a la violencia y con dificultades crónicas de adaptación?",
-      "options": [
-        "Prosocial (Square John)",
-        "Antisocial (Right Guy)",
-        "Asocial (Outlaw)"
-      ],
-      "correct": 2,
-      "hint": "No se identifica ni con la administración ni con el código de los presos.",
-      "explanation": "El manual describe al asocial (Outlaw) como quien no se adapta a ningún grupo, es conflictivo y propenso a la violencia."
-    },
-    {
-      "q": "¿Afirma el manual que la literatura psiquiátrica distingue tres estadios de deterioro conductual en prisión?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la progresión desde lo regresivo hasta lo más grave.",
-      "explanation": "El texto recoge tres estadios: comportamiento regresivo e inmaduro, desórdenes de conducta y ansiedad y, en casos graves, patologías mentales severas o brotes psicóticos."
-    },
-    {
-      "q": "¿Según la clasificación de Schrag recogida en el manual, el interno pseudosocial (Con Politician) es el que se identifica con los valores de la administración?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda qué perfil es el manipulador que se mueve entre dos mundos.",
-      "explanation": "Es falso: el que se identifica con los valores de la administración es el prosocial (Square John); el pseudosocial es el manipulador que usa a funcionarios y delincuentes para obtener privilegios."
-    },
-    {
-      "q": "¿Sostiene el manual que estudios recientes sugieren que la estancia en prisión incide menos en la reincidencia que la intensidad de la carrera delictiva previa o la personalidad?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Compara la creencia histórica con lo que apuntan los estudios más recientes.",
-      "explanation": "El manual indica que, aunque se pensó que más tiempo en prisión implicaba más reincidencia, estudios recientes sugieren que la estancia incide menos que la carrera delictiva previa o la personalidad."
-    },
-    {
-      "q": "¿Afirma el manual que la gestión penitenciaria en España está transferida a todas las comunidades autónomas?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda la particularidad organizativa española y los ejemplos que se citan.",
-      "explanation": "Es falso: la gestión corresponde principalmente al Estado, aunque existen comunidades con competencias transferidas, como Cataluña y el País Vasco."
-    },
-    {
-      "q": "¿Según el manual, el juez de vigilancia penitenciaria atiende quejas, revisa sanciones y resuelve determinadas controversias de ejecución?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en las funciones concretas de esta figura judicial.",
-      "explanation": "El manual describe al juez de vigilancia penitenciaria como garante de la legalidad que atiende quejas, revisa sanciones y resuelve controversias de ejecución."
-    },
-    {
-      "q": "¿Sostiene el manual que la justicia restaurativa sustituye al sistema penal clásico?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "El texto habla de vías complementarias.",
-      "explanation": "Es falso: según el manual, la justicia restaurativa no sustituye al sistema penal clásico, sino que abre vías complementarias para comprender el delito y sus consecuencias."
-    },
-    {
-      "q": "¿Qué reto contemporáneo se refiere a la elevada prevalencia de trastornos mentales, adicciones y comorbilidad en prisión?",
-      "options": [
-        "La justicia restaurativa",
-        "La salud mental y la patología dual",
-        "El hacinamiento"
-      ],
-      "correct": 1,
-      "hint": "Piensa en la coexistencia de trastorno mental y adicción.",
-      "explanation": "El manual señala como reto la salud mental y la patología dual, con el desafío de intervenir sin que la prisión sustituya a los recursos comunitarios de salud mental."
-    }
-  ],
-  "trainer": [
-    {
-      "q": "Explique por qué el manual afirma que la historia de la prisión es la historia de su reforma y qué papel tuvo la Ilustración en ese proceso.",
-      "model": "Siguiendo a Foucault, el manual sostiene que la cárcel ha estado siempre sometida a reformas, porque sus finalidades (castigar, custodiar, contener, reformar o tratar) se han debatido intensamente y cada concepción ha generado cambios jurídicos. Ese impulso reformista se intensifica en el Siglo de las Luces, cuando la corriente ilustrada defendió que la razón debía guiar la conducta humana y construir una sociedad más justa, igualitaria y progresiva. Desde entonces el sistema no ha dejado de transformarse, y hoy la pena se orienta a la custodia y a la reeducación o reinserción social.",
-      "keywords": [
-        "Foucault",
-        "reforma",
-        "Ilustración",
-        "razón",
-        "reinserción"
-      ]
-    },
-    {
-      "q": "Describa la doble dimensión, formal e informal, de la cárcel y explique por qué el marco jurídico no basta por sí solo para humanizarla.",
-      "model": "El manual explica que la cárcel tiene una dimensión formal, regulada por leyes y reglamentos, y otra informal formada por códigos internos, jerarquías y dinámicas relacionales propias. Desde los años cincuenta, tras una ola de motines en Estados Unidos, se estudió la prisión como una microsociedad, y Sykes analizó cómo los internos se adaptan para sobrevivir. De ahí surge el debate sobre si bastan las reglas para humanizar la prisión: el marco jurídico es imprescindible, pero la realidad intramuros produce efectos que pueden desbordarlo y no garantiza por sí solo los derechos ni la reinserción.",
-      "keywords": [
-        "dimensión informal",
-        "microsociedad",
-        "Sykes",
-        "marco jurídico",
-        "derechos"
-      ]
-    },
-    {
-      "q": "Resuma las aportaciones de Beccaria, Howard y Bentham a la historia de la prisión según el manual.",
-      "model": "Beccaria impulsó un castigo racional y limitado: la pena debía ser proporcional al delito, estar sometida a la ley y orientarse a prevenir delitos futuros, aunque aún no se hablaba de rehabilitación moderna. Howard visibilizó la realidad penitenciaria con un enfoque empírico y denunció condiciones insalubres, mala administración y desorden, lo que impulsó reformas arquitectónicas y organizativas. Bentham propuso el panóptico, un diseño para supervisar constantemente con mínimos recursos, cuya lógica influyó en entender la disciplina como rutina, observación y normalización, y no solo como sanción.",
-      "keywords": [
-        "Beccaria",
-        "proporcionalidad",
-        "Howard",
-        "panóptico",
-        "vigilancia"
-      ]
-    },
-    {
-      "q": "Explique cómo evolucionó la idea de tratamiento penitenciario desde el siglo XIX hasta la concepción actual.",
-      "model": "Durante el siglo XIX la cárcel se afianzó como institución central, en un contexto de crecimiento urbano, industrialización y nuevas formas de marginalidad gestionadas con control social. El positivismo criminológico introdujo categorías como la peligrosidad o los tipos de delincuente, y la prisión empezó a vincularse a un tratamiento entendido de forma muy distinta a la actual. Con el tiempo esa noción evolucionó hacia una comprensión garantista: el tratamiento ya no se concibe como manipulación, sino como intervención profesional y, en muchos casos, como un derecho del interno.",
-      "keywords": [
-        "siglo XIX",
-        "positivismo",
-        "peligrosidad",
-        "garantista",
-        "derecho del interno"
-      ]
-    },
-    {
-      "q": "Describa el origen internacional de las normativas penitenciarias actuales y la posición de la LOGP española en ese proceso.",
-      "model": "Tras las dos guerras mundiales se aprobaron disposiciones que reconocían derechos a las personas privadas de libertad, como la Declaración Universal de 1948, las Reglas Mínimas de Naciones Unidas de 1955, el Pacto de San José de 1966 y las Reglas Mínimas del Consejo de Europa de 1973. De ahí nacieron las normativas actuales, la primera la Ley Sueca Penitenciaria de 1974, rehabilitadora y desjudicializadora. Ese sentido rehabilitador se plasmó después en Italia (1975), Alemania (1976) y España, con la Ley Orgánica General Penitenciaria 1/1979, vigente hoy.",
-      "keywords": [
-        "derechos humanos",
-        "Reglas Mínimas",
-        "Ley Sueca",
-        "rehabilitador",
-        "LOGP"
-      ]
-    },
-    {
-      "q": "Defina el derecho penitenciario y explique los motivos por los que se le atribuye un alto grado de autonomía.",
-      "model": "El manual define el derecho penitenciario como el conjunto de normas que regulan la actividad penitenciaria dirigida a ejecutar penas y medidas privativas de libertad, con una finalidad marcada en España por la Constitución: la reeducación y la reinserción social. Aunque hay debate doctrinal, se le reconoce un alto grado de autonomía por tres motivos: tiene fuentes específicas, como la LOGP y el Reglamento Penitenciario; regula una materia específica, la relación jurídica singular del internamiento; y cuenta con un control judicial específico, el juez de vigilancia penitenciaria.",
-      "keywords": [
-        "ejecución de penas",
-        "autonomía",
-        "fuentes específicas",
-        "materia específica",
-        "juez de vigilancia"
-      ]
-    },
-    {
-      "q": "Enumere las fuentes del derecho penitenciario en España y explique la relación entre la Constitución y la LOGP.",
-      "model": "El marco básico español se articula en torno a la Constitución, por el principio de legalidad y el mandato resocializador del artículo 25.2; el Código Penal, por reglas sobre ejecución, beneficios o libertad condicional; la Ley de Enjuiciamiento Criminal, por la detención, la prisión provisional y la ejecución de sentencias; la LOGP de 1979 y el Reglamento Penitenciario de 1996; y los tratados y recomendaciones internacionales, que influyen aunque no siempre vinculen. La Constitución actúa como techo de derechos y la LOGP como norma eje que desarrolla la ejecución sin romper esos límites.",
-      "keywords": [
-        "Constitución",
-        "Código Penal",
-        "Reglamento Penitenciario",
-        "techo de derechos",
-        "norma eje"
-      ]
-    },
-    {
-      "q": "Explique el contenido del artículo 25.2 de la Constitución y qué implica para la concepción del interno como sujeto de derechos.",
-      "model": "El artículo 25.2 establece que las penas privativas de libertad y las medidas de seguridad se orientan a la reeducación y reinserción social y no pueden consistir en trabajos forzados. El condenado conserva sus derechos fundamentales salvo los limitados por el fallo, el sentido de la pena y la ley penitenciaria, y tiene derecho a un trabajo remunerado, a la Seguridad Social, a la cultura y al desarrollo de su personalidad. Por eso el manual afirma que el encarcelamiento limita derechos, pero no los suprime, y que la intervención debe ser legal, motivada y proporcional.",
-      "keywords": [
-        "reeducación",
-        "trabajos forzados",
-        "derechos fundamentales",
-        "trabajo remunerado",
-        "proporcional"
-      ]
-    },
-    {
-      "q": "Analice la tensión estructural entre seguridad y tratamiento que describe el manual.",
-      "model": "El manual señala que uno de los núcleos del sistema es equilibrar dos polos. Por un lado, la custodia y la seguridad, que buscan asegurar el cumplimiento de la pena y el orden interno. Por otro, el tratamiento y la reinserción, que exigen ofrecer programas educativos, laborales, psicológicos y sociales. Esta tensión es constante: más control puede suponer menos oportunidades, y más apertura puede generar preocupación por el riesgo. Una parte del trabajo profesional del psicólogo y del resto del personal consiste precisamente en gestionar ese equilibrio.",
-      "keywords": [
-        "custodia",
-        "seguridad",
-        "tratamiento",
-        "equilibrio",
-        "riesgo"
-      ]
-    },
-    {
-      "q": "Describa el proceso de ingreso en prisión y la composición y función de la Junta de Tratamiento.",
-      "model": "Cuando una persona recibe sentencia firme, es destinada a un centro penitenciario. Al ingresar se le ubica en el módulo de ingresos u observación, donde se realiza un estudio técnico de su perfil personal, social y criminológico. Tras esa evaluación, la Junta de Tratamiento decide el módulo de destino y el programa de intervención. La Junta la componen el director del centro, psicólogos, trabajadores sociales, juristas y educadores sociales, y su función es analizar las circunstancias personales y delictivas del interno para diseñar un programa individualizado orientado a la reeducación y la reinserción.",
-      "keywords": [
-        "sentencia firme",
-        "módulo de ingresos",
-        "estudio técnico",
-        "Junta de Tratamiento",
-        "programa individualizado"
-      ]
-    },
-    {
-      "q": "Explique el sistema de grados español, sus características y el papel del psicólogo en cada grado.",
-      "model": "El sistema de grados es individualizado, dinámico y progresivo, y no obliga a pasar por todos. El primer grado o régimen cerrado acoge a internos de peligrosidad extrema o inadaptados; el psicólogo evalúa su evolución para proponer la salida cuanto antes. El segundo grado o régimen ordinario reúne a la mayoría y es el marco idóneo para programas específicos. El tercer grado o régimen abierto permite la semilibertad, saliendo a trabajar o formarse y volviendo a pernoctar. La progresión no es automática: depende de la valoración técnica, la conducta y el pronóstico.",
-      "keywords": [
-        "primer grado",
-        "segundo grado",
-        "tercer grado",
-        "progresivo",
-        "valoración técnica"
-      ]
-    },
-    {
-      "q": "Compare el sistema de clasificación y progresión español con el latinoamericano según el manual.",
-      "model": "España tiene un sistema centralizado y uniforme gracias a la LOGP, que habla de grados y se basa en la individualización; el tercer grado es flexible y el informe psicológico es vinculante, con revisiones cada seis meses. En Latinoamérica se habla de fases o periodos, el avance depende del tiempo y la buena conducta y la fase de confianza es más restringida. Además, en países como México, Colombia o Argentina es obligatorio un periodo previo de observación, en Perú o Colombia existen sistemas de 2x1 o 3x1, y el hacinamiento y el autogobierno dificultan el tratamiento.",
-      "keywords": [
-        "individualización",
-        "fases",
-        "observación y diagnóstico",
-        "redenciones",
-        "autogobierno"
-      ]
-    },
-    {
-      "q": "Explique el sentido de los permisos de salida y sus requisitos generales.",
-      "model": "El manual presenta los permisos de salida como una herramienta tratamental: ayudan a preparar la vida en libertad, a mantener los vínculos y a reducir el impacto del internamiento. No son un premio caprichoso, pero tampoco un derecho automático, ya que se conceden cuando existen condiciones y la valoración profesional considera asumible el riesgo. En general exigen estar en segundo o tercer grado (en primer grado, solo excepcionalmente), haber cumplido parte de la condena, buena conducta y participación adecuada, y una valoración técnica favorable. Existen además permisos extraordinarios por razones humanitarias.",
-      "keywords": [
-        "herramienta tratamental",
-        "vínculos",
-        "segundo o tercer grado",
-        "valoración técnica",
-        "razones humanitarias"
-      ]
-    },
-    {
-      "q": "Describa el fenómeno de la prisionización y sus principales efectos psicológicos según el manual.",
-      "model": "El ingreso en prisión es una experiencia traumatizante que altera el estado emocional, afectivo y conductual. Clemmer acuñó el término prisionización para describir la asimilación de los usos, costumbres y cultura carcelaria. El interno sufre una sustitución de su ecosistema natural que anula su autonomía, se despersonaliza hasta ser reducido a un número y desplaza su locus de control hacia el polo externo, dependiendo de la institución. Puede aparecer el carcelazo, un cuadro depresivo y ansioso, además de devaluación de la autoestima, especialmente en mujeres, y tres estadios de deterioro conductual.",
-      "keywords": [
-        "Clemmer",
-        "despersonalización",
-        "locus de control",
-        "carcelazo",
-        "autoestima"
-      ]
-    },
-    {
-      "q": "Explique la tipología de internos de Schrag y qué conclusión extrae el manual sobre el comportamiento del preso.",
-      "model": "Schrag clasificó a los internos según el rol social que asumen para sobrevivir en prisión. El prosocial (Square John) se identifica con los valores de la administración, colabora y suele ser primario con bajo riesgo de reincidencia. El antisocial (Right Guy) asume el código de los presos y repudia la autoridad. El pseudosocial (Con Politician) es un manipulador pragmático que se mueve entre ambos mundos para obtener privilegios. El asocial (Outlaw) no encaja en ningún grupo y es conflictivo y violento. El manual concluye que la conducta no depende solo de la personalidad previa, sino de cómo el interno encaja en la jerarquía.",
-      "keywords": [
-        "Schrag",
-        "prosocial",
-        "antisocial",
-        "pseudosocial",
-        "asocial"
-      ]
-    },
-    {
-      "q": "Explique el papel del juez de vigilancia penitenciaria y del trabajo penitenciario, así como los retos contemporáneos que señala el manual.",
-      "model": "El juez de vigilancia penitenciaria supervisa la legalidad en la ejecución, protege los derechos frente a abusos administrativos, atiende quejas, revisa sanciones y resuelve controversias, recordando que la cárcel no es un espacio sin derecho. El trabajo penitenciario estructura el tiempo, mejora la empleabilidad y favorece la autoestima y los hábitos, aunque depende de plazas y organización. Entre los retos actuales destacan la salud mental y la patología dual, sin que la prisión sustituya a los recursos comunitarios, y la justicia restaurativa, que busca reparar el daño como vía complementaria al sistema penal clásico.",
-      "keywords": [
-        "juez de vigilancia",
-        "quejas",
-        "trabajo penitenciario",
-        "patología dual",
-        "justicia restaurativa"
-      ]
-    }
-  ],
-  "flashcards": [
-    {
-      "cat": "Introducción: finalidad de la pena y reforma",
-      "q": "¿Qué autor afirmó que la historia de las cárceles es la historia de su reforma?",
-      "a": "Michel Foucault.",
-      "page": 8
-    },
-    {
-      "cat": "Introducción: finalidad de la pena y reforma",
-      "q": "¿En qué época se inicia con especial intensidad el proceso reformista de la prisión?",
-      "a": "En el Siglo de las Luces, con la corriente ilustrada.",
-      "page": 8
-    },
-    {
-      "cat": "1.1. Por qué hablar de normas dentro de prisión",
-      "q": "¿Qué compone la dimensión informal de la cárcel?",
-      "a": "Los códigos internos, las jerarquías y las dinámicas relacionales propias de la vida intramuros.",
-      "page": 9
-    },
-    {
-      "cat": "1.1. Por qué hablar de normas dentro de prisión",
-      "q": "¿Cómo describen la cárcel los estudios de los años cincuenta?",
-      "a": "Como una «microsociedad» con normas, roles, jerarquías y dinámicas propias.",
-      "page": 9
-    },
-    {
-      "cat": "1.1. Por qué hablar de normas dentro de prisión",
-      "q": "¿Qué analizó Sykes?",
-      "a": "El impacto psicológico y social del encarcelamiento y las formas de adaptación de los internos para sobrevivir.",
-      "page": 9
-    },
-    {
-      "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
-      "q": "¿En qué siglo se consolida la prisión tal como hoy la entendemos?",
-      "a": "En el siglo XVIII, en el contexto de la Ilustración.",
-      "page": 10
-    },
-    {
-      "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
-      "q": "¿Qué defendía Beccaria sobre la pena?",
-      "a": "Que fuera proporcional al delito, sometida a la ley y orientada a prevenir delitos futuros.",
-      "page": 10
-    },
-    {
-      "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
-      "q": "¿Qué denunció John Howard?",
-      "a": "Condiciones insalubres, mala administración y desorden institucional en las cárceles.",
-      "page": 10
-    },
-    {
-      "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
-      "q": "¿Qué es el panóptico de Bentham?",
-      "a": "Un modelo arquitectónico y moral pensado para la supervisión constante con un mínimo de recursos.",
-      "page": 10
-    },
-    {
-      "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
-      "q": "¿Qué categorías introdujo el positivismo criminológico?",
-      "a": "La peligrosidad y los «tipos» de delincuente.",
-      "page": 10
-    },
-    {
-      "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
-      "q": "¿Cuál fue la primera de las normativas penitenciarias actuales?",
-      "a": "La Ley Sueca Penitenciaria de 1974.",
-      "page": 11
-    },
-    {
-      "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
-      "q": "¿Qué ley regula el derecho penitenciario español vigente?",
-      "a": "La Ley Orgánica General Penitenciaria 1/1979, de 26 de septiembre.",
-      "page": 11
-    },
-    {
-      "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
-      "q": "¿Cuáles son los tres motivos de autonomía del derecho penitenciario?",
-      "a": "Fuentes específicas, materia específica y control judicial específico.",
-      "page": 11
-    },
-    {
-      "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
-      "q": "¿Qué cuatro áreas organiza el derecho penitenciario?",
-      "a": "Obligaciones de la Administración, derechos y deberes de los internos, límites a la acción administrativa y garantías y mecanismos de control.",
-      "page": 11
-    },
-    {
-      "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
-      "q": "¿Qué función cumplen la Constitución y la LOGP según la idea pedagógica del manual?",
-      "a": "La Constitución es el «techo de derechos» y la LOGP la «norma eje».",
-      "page": 12
-    },
-    {
-      "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
-      "q": "¿Cuál es el principio rector del sistema penitenciario español?",
-      "a": "Que las penas privativas de libertad se orienten a la reeducación y reinserción social.",
-      "page": 12
-    },
-    {
-      "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
-      "q": "¿Qué derechos reconoce en todo caso el art. 25.2 al condenado?",
-      "a": "Trabajo remunerado, beneficios de la Seguridad Social, acceso a la cultura y desarrollo integral de la personalidad.",
-      "page": 13
-    },
-    {
-      "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
-      "q": "¿Cómo debe ser la intervención penitenciaria en el modelo español?",
-      "a": "Legal, motivada y proporcional.",
-      "page": 13
-    },
-    {
-      "cat": "1.5. Clasificación en grados y junta de tratamiento",
-      "q": "¿Quién compone la Junta de Tratamiento?",
-      "a": "El director del centro, psicólogos, trabajadores sociales, juristas y educadores sociales.",
-      "page": 13
-    },
-    {
-      "cat": "1.5. Clasificación en grados y junta de tratamiento",
-      "q": "¿Dónde se ubica al interno al ingresar en prisión?",
-      "a": "En el módulo de ingresos u observación.",
-      "page": 13
-    },
-    {
-      "cat": "1.5. Clasificación en grados y junta de tratamiento",
-      "q": "¿Qué grado se considera idóneo para los programas de tratamiento específicos?",
-      "a": "El segundo grado o régimen ordinario.",
-      "page": 14
-    },
-    {
-      "cat": "1.5. Clasificación en grados y junta de tratamiento",
-      "q": "¿Qué requisitos exige la libertad condicional?",
-      "a": "Estar en tercer grado, haber cumplido generalmente tres cuartas partes de la condena y un pronóstico favorable de reinserción.",
-      "page": 14
-    },
-    {
-      "cat": "1.5. Clasificación en grados y junta de tratamiento",
-      "q": "¿Cada cuánto revisa la Junta la clasificación en grado?",
-      "a": "Cada seis meses como máximo.",
-      "page": 14
-    },
-    {
-      "cat": "1.5. Clasificación en grados y junta de tratamiento",
-      "q": "¿Qué ocurrió con las redenciones de condena en España?",
-      "a": "Desaparecieron con el Código Penal de 1995.",
-      "page": 15
-    },
-    {
-      "cat": "1.6. Permisos de salida: sentido y requisitos generales",
-      "q": "¿Cómo se entienden los permisos de salida?",
-      "a": "Como herramienta tratamental: preparan la libertad, mantienen vínculos y reducen el impacto del internamiento.",
-      "page": 15
-    },
-    {
-      "cat": "1.6. Permisos de salida: sentido y requisitos generales",
-      "q": "¿Por qué razones se conceden permisos extraordinarios?",
-      "a": "Por razones humanitarias, como enfermedad grave o fallecimiento de un familiar.",
-      "page": 15
-    },
-    {
-      "cat": "1.7. Tipología de centros y vida cotidiana",
-      "q": "¿Quién acuñó el término prisionización?",
-      "a": "Donald Clemmer, en 1940.",
-      "page": 16
-    },
-    {
-      "cat": "1.7. Tipología de centros y vida cotidiana",
-      "q": "¿Qué es el «carcelazo»?",
-      "a": "El cuadro depresivo y de ansiedad ante la desolación y el abandono progresivo de los vínculos familiares.",
-      "page": 16
-    },
-    {
-      "cat": "1.7. Tipología de centros y vida cotidiana",
-      "q": "¿Cómo es el interno pseudosocial según Schrag?",
-      "a": "Un manipulador pragmático que se mueve entre funcionarios y delincuentes para obtener privilegios.",
-      "page": 17
-    },
-    {
-      "cat": "1.8. Administración penitenciaria y control jurisdiccional",
-      "q": "¿Qué comunidades tienen competencias penitenciarias transferidas?",
-      "a": "Cataluña y el País Vasco, entre otras.",
-      "page": 17
-    },
-    {
-      "cat": "1.8. Administración penitenciaria y control jurisdiccional",
-      "q": "¿Qué funciones tiene el juez de vigilancia penitenciaria?",
-      "a": "Supervisa la legalidad de la ejecución, protege derechos, atiende quejas, revisa sanciones y resuelve controversias.",
-      "page": 17
-    },
-    {
-      "cat": "1.9. Retos contemporáneos",
-      "q": "¿Qué busca la justicia restaurativa?",
-      "a": "Reparar el daño, favorecer la responsabilización y promover el diálogo entre víctima, infractor y comunidad.",
-      "page": 18
-    }
-  ]
+ "quiz": [
+  {
+   "q": "En la actualidad, la pena privativa de libertad se orienta a la custodia y a la reeducación o reinserción social.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en las dos orientaciones actuales que señala la introducción.",
+   "explanation": "El manual indica que hoy la pena privativa de libertad persigue la custodia y la reeducación o reinserción social."
+  },
+  {
+   "q": "Para Foucault, la historia de las cárceles es la historia de su abolición progresiva.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Recuerda qué proceso constante asocia Foucault a la prisión.",
+   "explanation": "Foucault afirma que la historia de las cárceles es la historia de su reforma, no de su abolición."
+  },
+  {
+   "q": "El proceso reformista de la prisión se inicia con especial intensidad en el Siglo de las Luces.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la corriente que defendía la razón como guía de la conducta.",
+   "explanation": "El manual sitúa el inicio intenso de las reformas en la Ilustración, que quería una sociedad más justa e igualitaria."
+  },
+  {
+   "q": "A partir de los años cincuenta, una ola de motines en Estados Unidos impulsó el estudio académico de lo que ocurría dentro de las cárceles.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en qué hechos llamaron la atención de sociólogos e investigadores.",
+   "explanation": "Los motines y conflictos intramuros estadounidenses mostraron que había que entender qué pasaba dentro de la prisión."
+  },
+  {
+   "q": "Sykes (1958/2017) describió la cárcel como un espacio carente de normas, roles y jerarquías propias.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Recuerda la imagen de «microsociedad» de esa época.",
+   "explanation": "En ese periodo la cárcel se describe como una microsociedad con normas, roles y jerarquías propias; Sykes analizó cómo se adaptan los internos."
+  },
+  {
+   "q": "El manual sostiene que el marco jurídico es imprescindible, pero no garantiza por sí solo una cárcel compatible con los derechos y la reinserción.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el debate sobre si basta con crear reglas para humanizar la prisión.",
+   "explanation": "Según el manual, la realidad intramuros puede desbordar la norma, por lo que el derecho es necesario pero no suficiente."
+  },
+  {
+   "q": "Las aportaciones de Foucault reforzaron la idea de que el preso queda fuera del Estado de Derecho.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en la sensibilidad social hacia la transparencia que generaron.",
+   "explanation": "Sus aportaciones reforzaron justo lo contrario: que el preso no queda fuera del Estado de Derecho."
+  },
+  {
+   "q": "La prisión tal como hoy la entendemos se consolida principalmente en el siglo XVIII.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Relaciónalo con la Ilustración.",
+   "explanation": "Aunque el encierro existe desde la Antigüedad, la prisión moderna se consolida en el siglo XVIII, en el contexto ilustrado."
+  },
+  {
+   "q": "Beccaria defendía ya la rehabilitación del delincuente en el sentido moderno del término.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en qué tipo de castigo proponía frente al antiguo régimen.",
+   "explanation": "El manual aclara que aún no se hablaba de rehabilitación moderna, sino de un castigo racional y limitado."
+  },
+  {
+   "q": "Las denuncias de John Howard sobre condiciones insalubres alimentaron reformas arquitectónicas y organizativas.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en su enfoque empírico.",
+   "explanation": "Howard visibilizó la insalubridad, la mala administración y el desorden, lo que impulsó reformas en arquitectura y organización."
+  },
+  {
+   "q": "Bentham concibió el panóptico como un diseño que exigía abundantes recursos de vigilancia.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en la eficiencia que buscaba ese modelo.",
+   "explanation": "El panóptico se pensó para permitir la supervisión constante con un mínimo de recursos."
+  },
+  {
+   "q": "El positivismo criminológico introdujo categorías como la peligrosidad o los «tipos» de delincuente.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en las ideas que circulaban en el siglo XIX.",
+   "explanation": "Según el manual, el positivismo criminológico aportó nociones como peligrosidad y tipos de delincuente."
+  },
+  {
+   "q": "La primera de las normativas penitenciarias actuales fue la Ley Orgánica General Penitenciaria española.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en qué país nórdico se adelantó.",
+   "explanation": "La primera fue la Ley Sueca Penitenciaria de 1974; la LOGP española es de 1979."
+  },
+  {
+   "q": "La Ley Sueca Penitenciaria buscaba desjudicializar la materia penitenciaria.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el carácter administrativo de sus normas.",
+   "explanation": "Contenía normas administrativas rehabilitadoras orientadas a desjudicializar la materia y a dotar al Estado de recursos para el tratamiento."
+  },
+  {
+   "q": "Uno de los motivos de la autonomía del derecho penitenciario es la existencia de un control judicial específico.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la figura del juez de vigilancia penitenciaria.",
+   "explanation": "El manual cita fuentes específicas, materia específica y control judicial específico a cargo del juez de vigilancia penitenciaria."
+  },
+  {
+   "q": "Según el manual, las recomendaciones internacionales no influyen en la cultura jurídica penitenciaria porque no siempre son vinculantes.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Fíjate en el matiz que acompaña a los tratados y recomendaciones.",
+   "explanation": "Aunque no siempre sean vinculantes, el manual afirma que sí influyen en la cultura jurídica penitenciaria."
+  },
+  {
+   "q": "El manual presenta la Constitución como «techo de derechos» y la LOGP como «norma eje».",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Recuerda la idea clave pedagógica de las fuentes.",
+   "explanation": "La Constitución fija los límites de derechos y la LOGP desarrolla cómo se ejecuta la pena sin romperlos."
+  },
+  {
+   "q": "El artículo 25.2 de la Constitución admite que las penas privativas de libertad consistan en trabajos forzados.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Recuerda la prohibición expresa del artículo.",
+   "explanation": "El art. 25.2 establece que esas penas no podrán consistir en trabajos forzados."
+  },
+  {
+   "q": "Según el manual, el encarcelamiento limita derechos, pero no los suprime de manera absoluta.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el interno como sujeto de derechos.",
+   "explanation": "El modelo español considera al interno sujeto de derechos, de modo que la prisión limita derechos sin suprimirlos."
+  },
+  {
+   "q": "La Junta de Tratamiento está formada solo por psicólogos y funcionarios de vigilancia.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Recuerda su composición multidisciplinar.",
+   "explanation": "La integran el director del centro, psicólogos, trabajadores sociales, juristas y educadores sociales."
+  },
+  {
+   "q": "En el sistema español es obligatorio pasar por todos los grados.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Recuerda que el sistema es individualizado.",
+   "explanation": "El manual señala expresamente que no es necesario pasar por todos los grados."
+  },
+  {
+   "q": "El segundo grado es el que acoge a la mayoría de la población reclusa.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el régimen ordinario.",
+   "explanation": "El segundo grado o régimen ordinario agrupa a la mayoría de los internos, que llevan una vida comunitaria."
+  },
+  {
+   "q": "En tercer grado el interno puede salir a trabajar o formarse y regresar al centro, generalmente solo para pernoctar.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la semilibertad.",
+   "explanation": "El régimen abierto permite salir para trabajar o formarse y volver al centro o a una sección abierta como un CIS."
+  },
+  {
+   "q": "El paso de un grado a otro se produce de forma automática con el tiempo cumplido.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en qué valora el equipo técnico.",
+   "explanation": "El paso no es automático: depende de la valoración técnica, la conducta, la evolución y el pronóstico de riesgo."
+  },
+  {
+   "q": "En España, las antiguas redenciones de pena por trabajo desaparecieron con el Código Penal de 1995.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Compáralo con el sistema 2x1 latinoamericano.",
+   "explanation": "Desde el CP de 1995, el trabajo sirve para la evolución personal y el sueldo, no para acortar la condena automáticamente."
+  },
+  {
+   "q": "Los permisos de salida son un derecho automático de todos los internos.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en la valoración profesional del riesgo.",
+   "explanation": "No son un premio caprichoso ni un derecho automático: se conceden si hay condiciones y el riesgo se estima asumible."
+  },
+  {
+   "q": "El término prisionización fue acuñado por Donald Clemmer en 1940.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el autor que describió la asimilación de la cultura carcelaria.",
+   "explanation": "Clemmer acuñó el término para describir la asimilación de usos, costumbres y cultura de la cárcel."
+  },
+  {
+   "q": "En la tipología de Schrag, el Right Guy es el interno prosocial identificado con los valores de la administración.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Recuerda con qué código se identifica el Right Guy.",
+   "explanation": "El Right Guy es el perfil antisocial, identificado con el código de los presos; el prosocial es el Square John."
+  },
+  {
+   "q": "Cataluña y País Vasco son ejemplos de comunidades con competencias penitenciarias transferidas.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la particularidad organizativa española.",
+   "explanation": "La gestión corresponde principalmente al Estado, pero algunas comunidades, como Cataluña y País Vasco, tienen competencias transferidas."
+  },
+  {
+   "q": "Según el manual, la justicia restaurativa sustituye al sistema penal clásico.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en su carácter complementario.",
+   "explanation": "La justicia restaurativa no sustituye al sistema penal clásico, sino que abre vías complementarias."
+  },
+  {
+   "q": "¿Qué autor afirmó que la historia de las cárceles es la historia de su reforma?",
+   "options": [
+    "Cesare Beccaria",
+    "Michel Foucault",
+    "John Howard"
+   ],
+   "correct": 1,
+   "hint": "Es el autor de referencia sobre poder, castigo y control social.",
+   "explanation": "El manual cita a Foucault (1975/1999) para señalar que la prisión ha estado siempre en reforma."
+  },
+  {
+   "q": "¿Qué motivó, según el manual, el interés académico por la prisión en Estados Unidos desde los años cincuenta?",
+   "options": [
+    "La aprobación de una ley penitenciaria federal",
+    "El cierre masivo de centros por hacinamiento",
+    "Una ola de motines y conflictos intramuros"
+   ],
+   "correct": 2,
+   "hint": "Piensa en hechos que alteraron el orden interno.",
+   "explanation": "Los motines llevaron a sociólogos e investigadores a estudiar qué ocurría dentro de la prisión."
+  },
+  {
+   "q": "¿Qué analizó Sykes (1958/2017)?",
+   "options": [
+    "La arquitectura panóptica de las cárceles europeas",
+    "El origen ilustrado del principio de proporcionalidad",
+    "El impacto psicológico y social del encarcelamiento y la adaptación de los internos"
+   ],
+   "correct": 2,
+   "hint": "Piensa en cómo sobreviven los internos al entorno.",
+   "explanation": "Sykes estudió los efectos del encierro y las formas de adaptación que permiten sobrevivir en prisión."
+  },
+  {
+   "q": "Según el manual, ¿cuándo se intensificó en Europa el debate penitenciario con una dimensión más política?",
+   "options": [
+    "En los años cuarenta",
+    "En los años sesenta y setenta",
+    "En los años noventa"
+   ],
+   "correct": 1,
+   "hint": "Es la época en que Foucault se convierte en referencia.",
+   "explanation": "En Europa, durante los sesenta y setenta, el debate adquirió un tono más político."
+  },
+  {
+   "q": "¿Qué proponía Beccaria respecto a la pena?",
+   "options": [
+    "Que fuera proporcional, sometida a la ley y orientada a prevenir delitos",
+    "Que persiguiera ante todo la rehabilitación psicológica",
+    "Que se graduara según la peligrosidad del delincuente"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la legalidad y la proporcionalidad.",
+   "explanation": "Beccaria defendía una pena proporcional al delito, sujeta a la ley y orientada a prevenir delitos futuros."
+  },
+  {
+   "q": "¿Qué enfoque caracteriza la contribución de John Howard?",
+   "options": [
+    "Un enfoque filosófico centrado en el contrato social",
+    "Un enfoque empírico que visibilizó la realidad penitenciaria",
+    "Un enfoque positivista basado en tipos de delincuente"
+   ],
+   "correct": 1,
+   "hint": "Piensa en sus denuncias sobre las condiciones reales.",
+   "explanation": "Howard aportó un enfoque empírico, denunciando insalubridad, mala administración y desorden."
+  },
+  {
+   "q": "¿Qué fenómenos del siglo XIX generaron, según el manual, nuevas formas de marginalidad?",
+   "options": [
+    "Las guerras mundiales y la descolonización",
+    "La globalización y la revolución digital",
+    "El crecimiento urbano, la industrialización y las desigualdades"
+   ],
+   "correct": 2,
+   "hint": "Piensa en la sociedad industrial.",
+   "explanation": "El crecimiento urbano, la industrialización y la desigualdad produjeron pobreza, vagabundeo y exclusión."
+  },
+  {
+   "q": "¿Qué instrumento adoptaron las Naciones Unidas en 1955?",
+   "options": [
+    "Las Reglas Mínimas para el Tratamiento de los Reclusos",
+    "La Declaración Universal de los Derechos Humanos",
+    "El Pacto de San José de Costa Rica"
+   ],
+   "correct": 0,
+   "hint": "Se refiere específicamente al trato de los presos.",
+   "explanation": "En 1955 la ONU adoptó las Reglas Mínimas para el Tratamiento de los Reclusos."
+  },
+  {
+   "q": "¿En qué orden aparecieron las normativas penitenciarias rehabilitadoras citadas por el manual?",
+   "options": [
+    "España, Suecia, Alemania e Italia",
+    "Suecia, Italia, Alemania y España",
+    "Italia, Suecia, España y Alemania"
+   ],
+   "correct": 1,
+   "hint": "La primera es nórdica y la española, la última.",
+   "explanation": "Suecia (1974), Italia (1975), Alemania (1976) y España (1979)."
+  },
+  {
+   "q": "¿Qué finalidad marca la Constitución al derecho penitenciario español?",
+   "options": [
+    "La retribución proporcional del daño causado",
+    "La custodia y la intimidación general",
+    "La reeducación y la reinserción social"
+   ],
+   "correct": 2,
+   "hint": "Piensa en el art. 25.2.",
+   "explanation": "El manual define el derecho penitenciario con una finalidad constitucional de reeducación y reinserción."
+  },
+  {
+   "q": "¿Qué norma se cita como fuente por regular la detención, la prisión provisional y la ejecución de sentencias?",
+   "options": [
+    "La Ley de Enjuiciamiento Criminal",
+    "El Código Penal",
+    "El Reglamento Penitenciario"
+   ],
+   "correct": 0,
+   "hint": "Es la ley procesal penal.",
+   "explanation": "El manual incluye la LECrim entre las fuentes por esas materias procesales."
+  },
+  {
+   "q": "¿Qué artículo de la Constitución atribuye en exclusiva a juzgados y tribunales juzgar y hacer ejecutar lo juzgado?",
+   "options": [
+    "El artículo 24.1",
+    "El artículo 25.2",
+    "El artículo 117.3"
+   ],
+   "correct": 2,
+   "hint": "Se refiere a la potestad jurisdiccional.",
+   "explanation": "El art. 117.3 reserva la potestad jurisdiccional a juzgados y tribunales."
+  },
+  {
+   "q": "¿Qué requisitos debe reunir la intervención penitenciaria según el apartado de legalidad y humanidad?",
+   "options": [
+    "Ser discrecional, rápida y ejemplarizante",
+    "Ser legal, motivada y proporcional",
+    "Ser uniforme, automática y reservada"
+   ],
+   "correct": 1,
+   "hint": "Piensa en los límites del poder administrativo.",
+   "explanation": "El manual exige que la intervención sea legal, motivada y proporcional."
+  },
+  {
+   "q": "¿Dónde se ubica inicialmente a la persona cuando ingresa en el centro penitenciario?",
+   "options": [
+    "En el módulo de ingresos u observación",
+    "En un módulo de respeto",
+    "En un Centro de Inserción Social"
+   ],
+   "correct": 0,
+   "hint": "Allí se hace el estudio técnico inicial.",
+   "explanation": "Al ingresar, la persona va al módulo de ingresos u observación, donde se estudia su perfil."
+  },
+  {
+   "q": "¿Cuál es el papel del psicólogo con los internos de primer grado?",
+   "options": [
+    "Evaluar su evolución para proponer cuanto antes la salida de ese régimen",
+    "Aplicar programas específicos en vida comunitaria",
+    "Emitir el informe final de libertad condicional"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la agresividad o inadaptación.",
+   "explanation": "En primer grado, el psicólogo evalúa la evolución para proponer la salida lo antes posible."
+  },
+  {
+   "q": "¿Qué parte de la condena exige generalmente la libertad condicional?",
+   "options": [
+    "Las tres cuartas partes",
+    "La mitad",
+    "Un tercio"
+   ],
+   "correct": 0,
+   "hint": "Es una fracción elevada.",
+   "explanation": "La libertad condicional requiere tercer grado, haber cumplido generalmente tres cuartas partes y pronóstico favorable."
+  },
+  {
+   "q": "¿Con qué frecuencia máxima revisa la Junta de Tratamiento la clasificación de cada interno?",
+   "options": [
+    "Cada año",
+    "Cada seis meses",
+    "Cada dos años"
+   ],
+   "correct": 1,
+   "hint": "Piensa en revisiones semestrales.",
+   "explanation": "La Junta debate la clasificación en grado cada seis meses como máximo."
+  },
+  {
+   "q": "¿En qué consiste el sistema 2x1 arraigado en países como Perú o Colombia?",
+   "options": [
+    "Por cada dos días de estudio o trabajo se descuenta uno de condena",
+    "Por cada dos años de condena se concede un permiso",
+    "Por cada dos faltas se retrocede un grado"
+   ],
+   "correct": 0,
+   "hint": "Se relaciona con el estudio y el trabajo.",
+   "explanation": "En esos países, el estudio o trabajo reduce la condena: dos días de actividad descuentan uno."
+  },
+  {
+   "q": "¿Qué perfil de Schrag corresponde al manipulador que se mueve entre ambos mundos?",
+   "options": [
+    "Asocial (Outlaw)",
+    "Prosocial (Square John)",
+    "Pseudosocial (Con Politician)"
+   ],
+   "correct": 2,
+   "hint": "Utiliza a funcionarios y delincuentes.",
+   "explanation": "El pseudosocial es pragmático y usa a ambos grupos para obtener privilegios."
+  },
+  {
+   "q": "¿Qué reto contemporáneo menciona el manual junto a la justicia restaurativa?",
+   "options": [
+    "La privatización de los centros",
+    "La salud mental y la patología dual",
+    "La digitalización de los expedientes"
+   ],
+   "correct": 1,
+   "hint": "Piensa en trastornos mentales y adicciones.",
+   "explanation": "El manual destaca la elevada prevalencia de trastornos mentales, adicciones y comorbilidad."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la introducción del capítulo:",
+   "options": [
+    "Cada concepción del encierro ha dado lugar a reformas jurídicas",
+    "Los límites de intervención del Estado deben estar claramente definidos",
+    "Las finalidades del encierro han suscitado un consenso histórico sin debate"
+   ],
+   "correct": 2,
+   "hint": "Recuerda cómo describe el texto la discusión sobre para qué sirve la prisión.",
+   "explanation": "Las finalidades del encierro han sido objeto de intensos debates, no de consenso."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la imagen de la cárcel en el imaginario colectivo:",
+   "options": [
+    "Incluye muros altos, vigilancia y disciplina estricta",
+    "Incluye peleas, bandas y economías informales",
+    "Solo incluye la dimensión formal regulada por leyes y reglamentos"
+   ],
+   "correct": 2,
+   "hint": "Piensa en la dualidad que describe el manual.",
+   "explanation": "Junto a la dimensión formal aparece una dimensión informal de códigos, jerarquías y dinámicas propias."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los estudios penitenciarios de los años cincuenta:",
+   "options": [
+    "Describieron la cárcel como una microsociedad",
+    "Analizaron formas de adaptación para sobrevivir en prisión",
+    "Concluyeron que bastaba con suponer que el encierro neutralizaba el delito"
+   ],
+   "correct": 2,
+   "hint": "Piensa en por qué hacía falta estudiar el interior de la cárcel.",
+   "explanation": "Esos estudios partían de que no bastaba con suponer la neutralización del delito; había que entender lo de dentro."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los conflictos carcelarios de décadas recientes:",
+   "options": [
+    "En algunos sistemas la cárcel se convierte en escenario de autogobierno criminal",
+    "Algunos modelos intentan combinar seguridad y programas de intervención",
+    "Muestran una realidad homogénea en todos los países"
+   ],
+   "correct": 2,
+   "hint": "Piensa en la diversidad que cita Alda Mejías (2021).",
+   "explanation": "Los conflictos recientes muestran realidades muy diversas, desde el autogobierno hasta modelos mixtos."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la reforma ilustrada del castigo:",
+   "options": [
+    "Pretendía limitar las penas crueles y arbitrarias",
+    "Pretendía endurecer las penas corporales del antiguo régimen",
+    "Buscaba criterios de legalidad y proporcionalidad"
+   ],
+   "correct": 1,
+   "hint": "Piensa en racionalizar la respuesta penal.",
+   "explanation": "La reforma ilustrada quería limitar las penas crueles, no endurecerlas."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el panóptico de Bentham:",
+   "options": [
+    "Su influencia exigió que se construyera exactamente como él lo imaginó",
+    "Fue propuesto como modelo arquitectónico y moral",
+    "Su lógica entiende el control mediante rutinas, observación y normalización"
+   ],
+   "correct": 0,
+   "hint": "Fíjate en el matiz «se construyera o no».",
+   "explanation": "El manual dice que, se construyera o no como lo imaginó, la lógica panóptica influyó en la disciplina."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la noción de tratamiento penitenciario:",
+   "options": [
+    "Desde su origen se entendió igual que en la actualidad",
+    "Empezó a vincularse a la prisión en el siglo XIX",
+    "Evolucionó hacia una comprensión más garantista"
+   ],
+   "correct": 0,
+   "hint": "Piensa en su evolución histórica.",
+   "explanation": "Inicialmente se entendió de forma muy distinta; después evolucionó hacia una intervención profesional y un derecho."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los instrumentos internacionales posteriores a las guerras mundiales:",
+   "options": [
+    "Las Reglas Mínimas de la ONU son de 1955",
+    "La Declaración Universal de los Derechos Humanos es de 1966",
+    "Las Reglas Mínimas del Consejo de Europa son de 1973"
+   ],
+   "correct": 1,
+   "hint": "Revisa las fechas de cada instrumento.",
+   "explanation": "La Declaración Universal es de 1948; 1966 corresponde al Pacto de San José según el manual."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la Ley Sueca Penitenciaria de 1974:",
+   "options": [
+    "Tenía un carácter fundamentalmente retributivo",
+    "Contenía normas administrativas de carácter rehabilitador",
+    "Buscaba dotar al Estado de recursos para el tratamiento"
+   ],
+   "correct": 0,
+   "hint": "Piensa en su sentido rehabilitador.",
+   "explanation": "La ley sueca era rehabilitadora y su modelo se trasladó después a Italia, Alemania y España."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la autonomía del derecho penitenciario:",
+   "options": [
+    "Regula una relación jurídica singular",
+    "Sus fuentes se confunden con el derecho penal sustantivo",
+    "Cuenta con un control judicial específico"
+   ],
+   "correct": 1,
+   "hint": "Piensa en la LOGP y el Reglamento.",
+   "explanation": "Tiene fuentes propias que no se confunden con el derecho penal sustantivo."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre lo que regula el derecho penitenciario:",
+   "options": [
+    "Incluye las obligaciones de la Administración penitenciaria",
+    "Excluye los derechos de los detenidos y presos preventivos",
+    "Incluye garantías como quejas, recursos e intervención judicial"
+   ],
+   "correct": 1,
+   "hint": "Fíjate en a quién se refieren derechos y deberes.",
+   "explanation": "Regula derechos y deberes de detenidos, presos y penados, entre otras áreas."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre las fuentes del derecho penitenciario en España:",
+   "options": [
+    "La Constitución aporta el principio de legalidad y el art. 25.2",
+    "El Código Penal no contiene reglas relacionadas con la ejecución",
+    "El Reglamento Penitenciario vigente es de 1996"
+   ],
+   "correct": 1,
+   "hint": "Piensa en beneficios y libertad condicional.",
+   "explanation": "El Código Penal es fuente por reglas de ejecución, beneficios y libertad condicional."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el artículo 25.2 de la Constitución:",
+   "options": [
+    "Reconoce el derecho a un trabajo remunerado",
+    "Reconoce el acceso a la cultura y al desarrollo integral de la personalidad",
+    "Suprime todos los derechos fundamentales del condenado"
+   ],
+   "correct": 2,
+   "hint": "Piensa en las limitaciones concretas que admite.",
+   "explanation": "El condenado conserva sus derechos fundamentales salvo los limitados por el fallo, el sentido de la pena y la ley penitenciaria."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el artículo 24.1 de la Constitución:",
+   "options": [
+    "Reconoce la tutela efectiva de jueces y tribunales",
+    "Admite la indefensión en supuestos excepcionales",
+    "Protege derechos e intereses legítimos"
+   ],
+   "correct": 1,
+   "hint": "Fíjate en la expresión «en ningún caso».",
+   "explanation": "El art. 24.1 establece que en ningún caso puede producirse indefensión."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el mandato resocializador:",
+   "options": [
+    "Marca el sentido del modelo penitenciario",
+    "Exige que la prisión ofrezca condiciones para la reintegración",
+    "Elimina la dimensión punitiva de la pena"
+   ],
+   "correct": 2,
+   "hint": "Piensa en si la pena deja de castigar.",
+   "explanation": "El manual aclara que el mandato no elimina la dimensión punitiva, pero orienta el modelo."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la tensión entre seguridad y tratamiento:",
+   "options": [
+    "Más control puede significar menos oportunidades",
+    "Es un problema puntual que solo afecta al primer grado",
+    "Más apertura puede generar preocupación por el riesgo"
+   ],
+   "correct": 1,
+   "hint": "Piensa en el adjetivo «estructural».",
+   "explanation": "La tensión es constante y atraviesa toda la práctica penitenciaria."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la Junta de Tratamiento:",
+   "options": [
+    "La integra, entre otros, el director del centro",
+    "Diseña un programa individualizado de tratamiento",
+    "Su función principal es imponer sanciones disciplinarias"
+   ],
+   "correct": 2,
+   "hint": "Piensa en su orientación a la reinserción.",
+   "explanation": "Su función principal es analizar las circunstancias del interno y diseñar un programa individualizado."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el sistema de grados:",
+   "options": [
+    "Aplica un cumplimiento idéntico para todos los internos",
+    "Hace que la pena sea dinámica",
+    "Permite pasar de mayor control a mayor libertad"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la individualización.",
+   "explanation": "La idea de fondo es que el cumplimiento se ajuste a la evolución y características de cada interno."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el primer grado:",
+   "options": [
+    "Se destina a internos de peligrosidad extrema o inadaptados",
+    "Es el marco idóneo para los programas de tratamiento específicos",
+    "Implica mayor vigilancia y restricciones de patio"
+   ],
+   "correct": 1,
+   "hint": "Ese marco idóneo corresponde a otro grado.",
+   "explanation": "El marco idóneo para programas específicos es el segundo grado."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la libertad condicional:",
+   "options": [
+    "Jurídicamente es el cuarto grado de clasificación",
+    "Requiere estar en tercer grado",
+    "Requiere un pronóstico favorable de reinserción"
+   ],
+   "correct": 0,
+   "hint": "Piensa en su naturaleza jurídica.",
+   "explanation": "Jurídicamente es una suspensión de la ejecución de la pena, aunque en la práctica se perciba como último paso."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el modelo latinoamericano según la Tabla 1:",
+   "options": [
+    "Se suele hablar de fases o periodos",
+    "El avance se basa generalmente en el tiempo cumplido y la buena conducta",
+    "El informe psicológico es vinculante y se revisa cada seis meses"
+   ],
+   "correct": 2,
+   "hint": "Ese rasgo de revisión corresponde a otro país.",
+   "explanation": "El informe vinculante con revisiones semestrales caracteriza al modelo español."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los permisos de salida:",
+   "options": [
+    "En primer grado se conceden con normalidad",
+    "Ayudan a preparar la vida en libertad",
+    "Existen permisos extraordinarios por razones humanitarias"
+   ],
+   "correct": 0,
+   "hint": "Piensa en los supuestos excepcionales.",
+   "explanation": "En primer grado solo se conceden en supuestos excepcionales; lo habitual es segundo o tercer grado."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la rutina diaria en prisión:",
+   "options": [
+    "Solo produce efectos positivos sobre el interno",
+    "Aporta orden a la experiencia penitenciaria",
+    "Puede generar pérdida de autonomía o institucionalización"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la doble cara de la rutina.",
+   "explanation": "La rutina aporta orden, pero también puede causar desgaste, pérdida de autonomía o institucionalización."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los efectos psicológicos del ingreso en prisión:",
+   "options": [
+    "El locus de control se desplaza hacia el polo interno",
+    "Se inicia un proceso de despersonalización",
+    "Algunos internos sufren el llamado «carcelazo»"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la sensación de que las decisiones ya no le pertenecen.",
+   "explanation": "El locus de control se desplaza hacia el polo externo, generando dependencia de la institución."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el juez de vigilancia y el trabajo penitenciario:",
+   "options": [
+    "El acceso al trabajo está garantizado con independencia de las plazas",
+    "El juez de vigilancia atiende quejas y revisa sanciones",
+    "El trabajo puede mejorar la empleabilidad"
+   ],
+   "correct": 0,
+   "hint": "Piensa en de qué depende el acceso real al trabajo.",
+   "explanation": "El acceso real al trabajo depende de plazas, perfiles y organización."
+  },
+  {
+   "q": "La pena privativa de libertad se orienta hoy a la custodia y a la ____ o reinserción social.",
+   "options": [
+    "retribución",
+    "reeducación",
+    "intimidación"
+   ],
+   "correct": 1,
+   "hint": "Es el término que acompaña a la reinserción en el art. 25.2.",
+   "explanation": "El manual habla de custodia y reeducación o reinserción social."
+  },
+  {
+   "q": "A través del marco normativo, el Estado organiza y ____ su actuación penitenciaria.",
+   "options": [
+    "legitima",
+    "privatiza",
+    "delega"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la justificación del poder.",
+   "explanation": "Las leyes y reglamentos permiten al Estado organizar y legitimar su actuación."
+  },
+  {
+   "q": "La corriente ilustrada sostuvo que la ____ debía guiar la conducta humana.",
+   "options": [
+    "razón",
+    "fe",
+    "tradición"
+   ],
+   "correct": 0,
+   "hint": "Es el valor central de las Luces.",
+   "explanation": "La Ilustración defendía la razón como guía de la conducta y de una sociedad más justa."
+  },
+  {
+   "q": "Junto a la dimensión formal de la cárcel aparece una dimensión ____ con códigos y jerarquías.",
+   "options": [
+    "judicial",
+    "administrativa",
+    "informal"
+   ],
+   "correct": 2,
+   "hint": "Es la cara no regulada por leyes.",
+   "explanation": "El manual describe una dimensión informal de códigos internos, jerarquías y dinámicas relacionales."
+  },
+  {
+   "q": "Los trabajos de los años cincuenta describen la cárcel como una ____ con normas propias.",
+   "options": [
+    "fábrica disciplinaria",
+    "microsociedad",
+    "zona neutral"
+   ],
+   "correct": 1,
+   "hint": "Piensa en una sociedad en pequeño.",
+   "explanation": "La cárcel se describió como una microsociedad con normas, roles y jerarquías."
+  },
+  {
+   "q": "Foucault estudió la relación entre poder, castigo y ____.",
+   "options": [
+    "reinserción laboral",
+    "control social",
+    "salud mental"
+   ],
+   "correct": 1,
+   "hint": "Piensa en vigilancia y normalización.",
+   "explanation": "Foucault analizó el poder, el castigo y el control social en las instituciones disciplinarias."
+  },
+  {
+   "q": "Alda Mejías (2021) se cita al hablar de cárceles convertidas en escenario de ____.",
+   "options": [
+    "autogobierno criminal",
+    "rehabilitación plena",
+    "justicia restaurativa"
+   ],
+   "correct": 0,
+   "hint": "Ocurre cuando el Estado se debilita.",
+   "explanation": "El manual menciona sistemas donde, con un Estado débil, impera el autogobierno criminal."
+  },
+  {
+   "q": "Beccaria planteaba un castigo racional y ____.",
+   "options": [
+    "limitado",
+    "ejemplarizante",
+    "indeterminado"
+   ],
+   "correct": 0,
+   "hint": "Es lo contrario a la crueldad arbitraria.",
+   "explanation": "Frente al antiguo régimen, Beccaria proponía un castigo racional y limitado."
+  },
+  {
+   "q": "John Howard denunció condiciones ____, mala administración y desorden institucional.",
+   "options": [
+    "lujosas",
+    "privatizadas",
+    "insalubres"
+   ],
+   "correct": 2,
+   "hint": "Piensa en la higiene.",
+   "explanation": "Howard denunció la insalubridad, entre otros problemas de las prisiones."
+  },
+  {
+   "q": "Bentham propuso el panóptico para permitir la ____ constante con mínimos recursos.",
+   "options": [
+    "reeducación",
+    "supervisión",
+    "comunicación"
+   ],
+   "correct": 1,
+   "hint": "Piensa en la vigilancia.",
+   "explanation": "El panóptico buscaba la supervisión constante con un mínimo de recursos."
+  },
+  {
+   "q": "El positivismo criminológico introdujo la categoría de ____.",
+   "options": [
+    "peligrosidad",
+    "proporcionalidad",
+    "legalidad"
+   ],
+   "correct": 0,
+   "hint": "Se asocia a los tipos de delincuente.",
+   "explanation": "En el siglo XIX el positivismo trajo nociones como la peligrosidad."
+  },
+  {
+   "q": "Con el tiempo, el tratamiento pasó a entenderse, en muchos casos, como un ____ del interno.",
+   "options": [
+    "derecho",
+    "castigo",
+    "privilegio"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la visión garantista.",
+   "explanation": "El tratamiento evolucionó desde la manipulación hacia la intervención profesional y el derecho del interno."
+  },
+  {
+   "q": "El derecho penitenciario regula una institución donde se cruzan el poder estatal, los derechos fundamentales y la ____ intramuros.",
+   "options": [
+    "economía formal",
+    "vida cotidiana",
+    "política electoral"
+   ],
+   "correct": 1,
+   "hint": "Piensa en el día a día de la prisión.",
+   "explanation": "El manual explica así la complejidad de esta rama del derecho."
+  },
+  {
+   "q": "La primera normativa penitenciaria actual se publicó en Suecia en ____.",
+   "options": [
+    "1955",
+    "1974",
+    "1979"
+   ],
+   "correct": 1,
+   "hint": "Es anterior a las de Italia, Alemania y España.",
+   "explanation": "La Ley Sueca Penitenciaria es de 1974."
+  },
+  {
+   "q": "La LOGP española es la Ley Orgánica 1/1979, de 26 de ____.",
+   "options": [
+    "diciembre",
+    "mayo",
+    "septiembre"
+   ],
+   "correct": 2,
+   "hint": "Es un mes de otoño.",
+   "explanation": "La LOGP es la Ley Orgánica 1/1979, de 26 de septiembre, vigente actualmente."
+  },
+  {
+   "q": "El derecho penitenciario regula la ejecución de penas y medidas ____ de libertad.",
+   "options": [
+    "privativas",
+    "alternativas",
+    "suspensivas"
+   ],
+   "correct": 0,
+   "hint": "Implican internamiento.",
+   "explanation": "Se define como el conjunto de normas sobre la ejecución de penas y medidas privativas de libertad."
+  },
+  {
+   "q": "Los límites a la acción administrativa son la legalidad, la proporcionalidad y la ____.",
+   "options": [
+    "discrecionalidad",
+    "motivación",
+    "ejemplaridad"
+   ],
+   "correct": 1,
+   "hint": "La Administración debe justificar sus decisiones.",
+   "explanation": "El manual cita legalidad, proporcionalidad y motivación como límites."
+  },
+  {
+   "q": "A nivel pedagógico, la Constitución funciona como ____ de derechos.",
+   "options": [
+    "techo",
+    "base",
+    "filtro"
+   ],
+   "correct": 0,
+   "hint": "Es una metáfora de límite superior.",
+   "explanation": "La Constitución es el techo de derechos y la LOGP la norma eje."
+  },
+  {
+   "q": "Los tratados internacionales y recomendaciones influyen en la ____ jurídica penitenciaria.",
+   "options": [
+    "jerarquía",
+    "cultura",
+    "jurisprudencia"
+   ],
+   "correct": 1,
+   "hint": "Aunque no siempre sean vinculantes.",
+   "explanation": "Según el manual, influyen en la cultura jurídica penitenciaria."
+  },
+  {
+   "q": "Según el art. 25.2 CE, las penas privativas de libertad no podrán consistir en ____.",
+   "options": [
+    "multas",
+    "medidas educativas",
+    "trabajos forzados"
+   ],
+   "correct": 2,
+   "hint": "Es una prohibición expresa.",
+   "explanation": "La Constitución prohíbe que estas penas consistan en trabajos forzados."
+  },
+  {
+   "q": "El art. 24.1 CE establece que en ningún caso puede producirse ____.",
+   "options": [
+    "reincidencia",
+    "prescripción",
+    "indefensión"
+   ],
+   "correct": 2,
+   "hint": "Se vincula a la tutela judicial efectiva.",
+   "explanation": "El artículo garantiza la tutela efectiva sin que pueda producirse indefensión."
+  },
+  {
+   "q": "En su diseño normativo, el modelo español se aleja de una lógica puramente ____.",
+   "options": [
+    "resocializadora",
+    "garantista",
+    "retributiva"
+   ],
+   "correct": 2,
+   "hint": "Piensa en el castigo como fin en sí mismo.",
+   "explanation": "El modelo español no es puramente retributivo: el interno sigue siendo sujeto de derechos."
+  },
+  {
+   "q": "La custodia y seguridad buscan asegurar el cumplimiento de la pena y el ____ interno.",
+   "options": [
+    "tratamiento",
+    "orden",
+    "bienestar"
+   ],
+   "correct": 1,
+   "hint": "Es la otra cara del tratamiento.",
+   "explanation": "La custodia garantiza el cumplimiento de la pena y el orden interno."
+  },
+  {
+   "q": "Una sentencia firme es aquella en la que el órgano judicial dicta resolución ____.",
+   "options": [
+    "provisional",
+    "cautelar",
+    "definitiva"
+   ],
+   "correct": 2,
+   "hint": "Ya no admite cambios.",
+   "explanation": "Con sentencia firme, la persona es destinada a un centro para cumplir la pena."
+  },
+  {
+   "q": "En el módulo de ingresos se estudia el perfil personal, social y ____ del interno.",
+   "options": [
+    "económico",
+    "genealógico",
+    "criminológico"
+   ],
+   "correct": 2,
+   "hint": "Se relaciona con el delito.",
+   "explanation": "Durante ese periodo se realiza un estudio técnico del perfil personal, social y criminológico."
+  },
+  {
+   "q": "Los grados permiten que la pena sea ____ y no un mero castigo estático.",
+   "options": [
+    "uniforme",
+    "indefinida",
+    "dinámica"
+   ],
+   "correct": 2,
+   "hint": "Es lo opuesto a estático.",
+   "explanation": "El manual define el sistema de grados como individualizado y dinámico."
+  },
+  {
+   "q": "El sistema español es ____, pues permite pasar de mayor control a mayor libertad.",
+   "options": [
+    "progresivo",
+    "regresivo",
+    "mixto"
+   ],
+   "correct": 0,
+   "hint": "Avanza por etapas.",
+   "explanation": "El sistema es progresivo: va de situaciones de mayor control a mayor libertad."
+  },
+  {
+   "q": "El segundo grado es el marco idóneo para aplicar programas de ____ específicos.",
+   "options": [
+    "aislamiento",
+    "vigilancia",
+    "tratamiento"
+   ],
+   "correct": 2,
+   "hint": "Es la tarea central del psicólogo.",
+   "explanation": "En el régimen ordinario se aplican los programas de tratamiento específicos."
+  },
+  {
+   "q": "En tercer grado, el interno puede volver a una sección abierta como un Centro de ____ Social.",
+   "options": [
+    "Inserción",
+    "Integración",
+    "Intervención"
+   ],
+   "correct": 0,
+   "hint": "Sus siglas son CIS.",
+   "explanation": "El manual cita el Centro de Inserción Social como sección abierta."
+  },
+  {
+   "q": "En el modelo español, los criterios de avance se basan en la ____.",
+   "options": [
+    "antigüedad",
+    "individualización",
+    "disciplina"
+   ],
+   "correct": 1,
+   "hint": "Es el principio del sistema de grados.",
+   "explanation": "La Tabla 1 indica que el avance en España se basa en la individualización."
+  },
+  {
+   "q": "En México, Colombia o Argentina es obligatorio un periodo de observación y ____ antes de asignar pabellón.",
+   "options": [
+    "castigo",
+    "libertad vigilada",
+    "diagnóstico"
+   ],
+   "correct": 2,
+   "hint": "Lo realiza un equipo multidisciplinar.",
+   "explanation": "En esos países un equipo estudia el perfil del interno antes de asignarle pabellón."
+  },
+  {
+   "q": "En ciertas cárceles de Brasil o Centroamérica, el hacinamiento y el ____ dificultan la progresión.",
+   "options": [
+    "exceso de personal",
+    "teletrabajo",
+    "autogobierno"
+   ],
+   "correct": 2,
+   "hint": "El Estado no controla todo el interior.",
+   "explanation": "El autogobierno limita la progresión de grados y el tratamiento efectivo."
+  },
+  {
+   "q": "Los permisos de salida se entienden como una herramienta ____.",
+   "options": [
+    "disciplinaria",
+    "tratamental",
+    "recaudatoria"
+   ],
+   "correct": 1,
+   "hint": "Se relaciona con el tratamiento.",
+   "explanation": "Ayudan a preparar la vida en libertad, mantener vínculos y reducir el impacto del encierro."
+  },
+  {
+   "q": "Los módulos de ____ se basan en normas de convivencia y responsabilidad.",
+   "options": [
+    "respeto",
+    "aislamiento",
+    "ingresos"
+   ],
+   "correct": 0,
+   "hint": "Su nombre alude a un valor de convivencia.",
+   "explanation": "El manual describe así los módulos de respeto."
+  },
+  {
+   "q": "Las unidades de ____ permiten la convivencia con hijos pequeños.",
+   "options": [
+    "visitas",
+    "madres",
+    "acogida"
+   ],
+   "correct": 1,
+   "hint": "Entornos adaptados para la infancia.",
+   "explanation": "Las unidades de madres permiten convivir con hijos pequeños en entornos adaptados."
+  },
+  {
+   "q": "El «carcelazo» es un cuadro depresivo y de ____ ante la desolación y el abandono de vínculos.",
+   "options": [
+    "ansiedad",
+    "euforia",
+    "amnesia"
+   ],
+   "correct": 0,
+   "hint": "Es un estado emocional negativo frecuente.",
+   "explanation": "El carcelazo designa coloquialmente un cuadro depresivo y de ansiedad."
+  },
+  {
+   "q": "La devaluación de la autoestima es especialmente aguda en mujeres debido a un proceso de ____.",
+   "options": [
+    "adaptación",
+    "duelo",
+    "negación"
+   ],
+   "correct": 1,
+   "hint": "Implica pérdida.",
+   "explanation": "El manual explica la mayor caída de autoestima en mujeres por un proceso de duelo."
+  },
+  {
+   "q": "Schrag clasificó a los internos según el ____ social que asumen para sobrevivir.",
+   "options": [
+    "estatus económico",
+    "origen familiar",
+    "rol"
+   ],
+   "correct": 2,
+   "hint": "Piensa en cómo encajan en la jerarquía.",
+   "explanation": "La tipología de Schrag se basa en el rol social del interno en la cárcel."
+  },
+  {
+   "q": "El juez de vigilancia refuerza la idea de que la cárcel no es un espacio sin ____.",
+   "options": [
+    "derecho",
+    "personal",
+    "normas internas"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el Estado de Derecho.",
+   "explanation": "Su existencia refuerza que la cárcel no es un espacio sin derecho."
+  },
+  {
+   "q": "La justicia restaurativa busca reparar el daño, favorecer la ____ y promover el diálogo.",
+   "options": [
+    "responsabilización",
+    "retribución",
+    "reincidencia"
+   ],
+   "correct": 0,
+   "hint": "Implica asumir las consecuencias del delito.",
+   "explanation": "La justicia restaurativa incorpora a víctima, infractor y comunidad."
+  },
+  {
+   "q": "Según el manual, ¿qué finalidades del encierro han sido históricamente objeto de debate?",
+   "options": [
+    "Castigar y custodiar",
+    "Contener, reformar o tratar",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Hay cinco finalidades en juego.",
+   "explanation": "El manual enumera castigar, custodiar, contener, reformar o tratar como finalidades debatidas."
+  },
+  {
+   "q": "¿Qué consideraba la corriente ilustrada que debía guiar la conducta humana?",
+   "options": [
+    "La tradición religiosa",
+    "La costumbre heredada",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Ninguna de las dos es el valor ilustrado.",
+   "explanation": "La Ilustración sostuvo que la razón debía guiar la conducta humana."
+  },
+  {
+   "q": "¿Qué rasgos atribuye a la cárcel el imaginario colectivo según el manual?",
+   "options": [
+    "Muros altos, vigilancia constante y disciplina estricta",
+    "Peleas, bandas y economías informales",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Piensa en la dualidad formal e informal.",
+   "explanation": "El imaginario incluye tanto la dimensión formal como la informal."
+  },
+  {
+   "q": "¿Qué figura se convirtió en referencia central del debate europeo en los años sesenta y setenta?",
+   "options": [
+    "Michel Foucault",
+    "Donald Clemmer",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 0,
+   "hint": "Clemmer se asocia a otro concepto.",
+   "explanation": "Foucault fue la referencia central al estudiar poder, castigo y control social; Clemmer acuñó la prisionización."
+  },
+  {
+   "q": "¿Qué influencias tuvieron las aportaciones de Foucault?",
+   "options": [
+    "Una mayor sensibilidad hacia la transparencia del poder penitenciario",
+    "Reforzar la idea de que el preso no queda fuera del Estado de Derecho",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Piensa en el control del poder.",
+   "explanation": "Ambas influencias aparecen en el manual."
+  },
+  {
+   "q": "¿Qué defendía Beccaria?",
+   "options": [
+    "Que la pena se basara en la venganza privada",
+    "Que la pena buscara la rehabilitación en sentido moderno",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Su propuesta era legalista y preventiva.",
+   "explanation": "Beccaria defendía una pena proporcional, legal y preventiva, no vengativa ni rehabilitadora moderna."
+  },
+  {
+   "q": "¿Qué requiere la cárcel como institución tras las aportaciones de Howard?",
+   "options": [
+    "Organización e higiene",
+    "Seguridad y un régimen de vida",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "La cárcel deja de pensarse solo como sanción.",
+   "explanation": "Desde Howard, la cárcel requiere organización, higiene, seguridad y régimen de vida."
+  },
+  {
+   "q": "¿Cómo se ejerce el control según la lógica panóptica?",
+   "options": [
+    "Exclusivamente mediante sanciones físicas",
+    "Mediante rutinas, observación y normalización",
+    "Ninguna es correcta."
+   ],
+   "correct": 1,
+   "hint": "Piensa en la vigilancia constante.",
+   "explanation": "La lógica panóptica no se limita a sanciones: actúa mediante rutinas, observación y normalización."
+  },
+  {
+   "q": "¿En qué siglo se consolida principalmente la prisión tal como hoy la entendemos?",
+   "options": [
+    "En el siglo XVI",
+    "En el siglo XX",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Relaciónalo con la Ilustración.",
+   "explanation": "La prisión moderna se consolida en el siglo XVIII."
+  },
+  {
+   "q": "¿Qué instrumentos internacionales cita el manual tras las dos guerras mundiales?",
+   "options": [
+    "La Declaración Universal de los Derechos Humanos de 1948",
+    "Las Reglas Mínimas para el Tratamiento de los Reclusos de 1955",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Hubo varios congresos internacionales.",
+   "explanation": "El manual cita ambos instrumentos, además del Pacto de San José y las Reglas del Consejo de Europa."
+  },
+  {
+   "q": "¿Qué país aprobó su normativa penitenciaria rehabilitadora en 1976?",
+   "options": [
+    "Alemania",
+    "Italia",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 0,
+   "hint": "Italia es un año anterior.",
+   "explanation": "Alemania aprobó su norma en 1976; Italia lo hizo en 1975."
+  },
+  {
+   "q": "¿Qué motivos sustentan la autonomía del derecho penitenciario?",
+   "options": [
+    "Fuentes y materia específicas",
+    "Un control judicial específico",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Son tres motivos.",
+   "explanation": "El manual cita fuentes, materia y control judicial específicos."
+  },
+  {
+   "q": "¿Qué norma es, según el manual, la «norma eje» del sistema penitenciario?",
+   "options": [
+    "La Ley de Enjuiciamiento Criminal",
+    "El Código Penal",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Desarrolla la ejecución sin romper los límites constitucionales.",
+   "explanation": "La norma eje es la LOGP."
+  },
+  {
+   "q": "¿Qué áreas organiza el derecho penitenciario?",
+   "options": [
+    "Obligaciones de la Administración y derechos y deberes de los internos",
+    "Límites a la acción administrativa y mecanismos de control",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Son cuatro grandes áreas.",
+   "explanation": "El manual enumera esas cuatro áreas."
+  },
+  {
+   "q": "¿Por qué el Código Penal figura entre las fuentes del derecho penitenciario?",
+   "options": [
+    "Por regular la detención y la prisión provisional",
+    "Por reglas de ejecución, beneficios y libertad condicional",
+    "Ninguna es correcta."
+   ],
+   "correct": 1,
+   "hint": "Una de las materias corresponde a la ley procesal.",
+   "explanation": "El CP aporta reglas de ejecución; la detención y la prisión provisional son materia de la LECrim."
+  },
+  {
+   "q": "¿Qué reconoce el art. 25.2 CE al condenado que cumple pena de prisión?",
+   "options": [
+    "Un trabajo remunerado y beneficios de la seguridad social",
+    "El acceso a la cultura y al desarrollo integral de su personalidad",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "El artículo es amplio.",
+   "explanation": "El art. 25.2 recoge ambos derechos."
+  },
+  {
+   "q": "¿Qué artículo de la Constitución recoge la tutela efectiva de jueces y tribunales?",
+   "options": [
+    "El artículo 117.3",
+    "El artículo 25.2",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Es un artículo del título de derechos fundamentales distinto de los citados.",
+   "explanation": "La tutela judicial efectiva está en el art. 24.1."
+  },
+  {
+   "q": "¿Qué ofrece la vertiente de tratamiento y reinserción?",
+   "options": [
+    "Programas educativos y laborales",
+    "Programas psicológicos y sociales",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Piensa en todas las áreas de intervención.",
+   "explanation": "El manual cita programas educativos, laborales, psicológicos y sociales."
+  },
+  {
+   "q": "¿Quién determina el módulo de destino tras la evaluación en el módulo de ingresos?",
+   "options": [
+    "El juez de vigilancia penitenciaria",
+    "El funcionario de ingresos",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Es un órgano colegiado del centro.",
+   "explanation": "Es la Junta de Tratamiento quien decide el módulo y el programa de intervención."
+  },
+  {
+   "q": "¿Quiénes integran la Junta de Tratamiento?",
+   "options": [
+    "El director del centro y los psicólogos",
+    "Trabajadores sociales, juristas y educadores sociales",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Es un órgano multidisciplinar.",
+   "explanation": "La Junta reúne a todos esos profesionales."
+  },
+  {
+   "q": "¿Qué internos se clasifican en primer grado?",
+   "options": [
+    "Los de peligrosidad extrema o inadaptados a los regímenes ordinarios",
+    "Los capacitados para un régimen de semilibertad",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 0,
+   "hint": "La semilibertad corresponde a otro grado.",
+   "explanation": "El primer grado es para peligrosidad extrema o inadaptación; la semilibertad es el tercer grado."
+  },
+  {
+   "q": "¿Cómo se denomina el tercer grado?",
+   "options": [
+    "Régimen cerrado",
+    "Régimen ordinario",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Permite salir a trabajar.",
+   "explanation": "El tercer grado es el régimen abierto."
+  },
+  {
+   "q": "¿De qué depende el paso de un grado a otro?",
+   "options": [
+    "De la valoración técnica y la conducta",
+    "De la evolución y el pronóstico de riesgo de reincidencia",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "No depende solo del tiempo.",
+   "explanation": "El manual cita todos esos factores."
+  },
+  {
+   "q": "¿Qué rasgo distingue al sistema español del de muchos países latinoamericanos?",
+   "options": [
+    "En España el psicólogo solo interviene al final de la condena",
+    "En España se puede entrar directamente en segundo grado",
+    "Ninguna es correcta."
+   ],
+   "correct": 1,
+   "hint": "Piensa en la Tabla 1 y la observación obligatoria.",
+   "explanation": "En España se puede ingresar directamente en segundo grado; el informe psicológico es constante."
+  },
+  {
+   "q": "¿Para qué sirve hoy el trabajo penitenciario en España respecto a la condena?",
+   "options": [
+    "Para acortar automáticamente la fecha de liquidación",
+    "Para aplicar un sistema de 2x1",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Las redenciones desaparecieron en 1995.",
+   "explanation": "Hoy sirve para la evolución personal y el sueldo, no para reducir la condena automáticamente."
+  },
+  {
+   "q": "¿A qué suelen vincularse los permisos de salida?",
+   "options": [
+    "A estar en segundo o tercer grado y haber cumplido parte de la condena",
+    "A buen comportamiento y valoración técnica favorable",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Son requisitos acumulativos.",
+   "explanation": "El manual enumera todos esos requisitos generales."
+  },
+  {
+   "q": "¿Qué justifica los permisos extraordinarios?",
+   "options": [
+    "Razones humanitarias como enfermedad grave o fallecimiento de un familiar",
+    "La buena conducta sin necesidad de valoración técnica",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 0,
+   "hint": "Piensa en situaciones familiares graves.",
+   "explanation": "Los extraordinarios responden a razones humanitarias; la buena conducta sola no basta."
+  },
+  {
+   "q": "¿Qué espacios y programas incluye la organización penitenciaria según el manual?",
+   "options": [
+    "Módulos de respeto y unidades de madres",
+    "Talleres productivos y formación para el empleo",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Piensa en convivencia y tratamiento.",
+   "explanation": "El manual destaca todos ellos."
+  },
+  {
+   "q": "¿Quién acuñó el término prisionización?",
+   "options": [
+    "Gresham Sykes",
+    "Clarence Schrag",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Fue en 1940.",
+   "explanation": "El término lo acuñó Donald Clemmer en 1940."
+  },
+  {
+   "q": "¿Qué estadios de deterioro conductual distingue la literatura psiquiátrica?",
+   "options": [
+    "Comportamiento regresivo e inmaduro",
+    "Desórdenes de conducta y ansiedad y, en casos graves, patologías severas",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Son tres estadios progresivos.",
+   "explanation": "El manual describe tres estadios de deterioro que van de lo regresivo a lo psicótico."
+  },
+  {
+   "q": "¿Qué perfil de Schrag corresponde al interno primario con bajo riesgo de reincidencia?",
+   "options": [
+    "Asocial (Outlaw)",
+    "Prosocial (Square John)",
+    "Ninguna es correcta."
+   ],
+   "correct": 1,
+   "hint": "Se identifica con los valores de la administración.",
+   "explanation": "El Square John es colaborador; el Outlaw es conflictivo y no se adapta."
+  },
+  {
+   "q": "Según estudios recientes, ¿qué incide más en la reincidencia que la estancia en prisión?",
+   "options": [
+    "El tamaño del centro penitenciario",
+    "La duración de los permisos de salida",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Piensa en la historia delictiva y la persona.",
+   "explanation": "Influyen más la intensidad de la carrera delictiva previa o la personalidad del sujeto."
+  },
+  {
+   "q": "¿Qué funciones cumple el juez de vigilancia penitenciaria?",
+   "options": [
+    "Atender quejas, revisar sanciones y resolver controversias de ejecución",
+    "Presidir la Junta de Tratamiento",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 0,
+   "hint": "La Junta es un órgano del centro.",
+   "explanation": "El juez supervisa la legalidad; la Junta es un órgano interno del centro."
+  },
+  {
+   "q": "¿Qué puede aportar el trabajo penitenciario?",
+   "options": [
+    "Estructurar el tiempo y mejorar la empleabilidad",
+    "Favorecer la autoestima, los hábitos y el sentido de utilidad",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Tiene una doble función y efectos aplicados.",
+   "explanation": "El manual recoge todos esos beneficios."
+  },
+  {
+   "q": "¿Cuál es el reto de la salud mental en prisión según el manual?",
+   "options": [
+    "Lograr que la prisión sustituya a los recursos comunitarios de salud mental",
+    "Evitar cualquier intervención clínica intramuros",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "El reto es intervenir sin convertir la prisión en sustituto.",
+   "explanation": "El reto es intervenir clínicamente sin que la prisión sustituya a los recursos comunitarios."
+  }
+ ],
+ "trainer": [
+  {
+   "q": "Explique cómo se relacionan la finalidad de la pena privativa de libertad y el marco normativo penitenciario.",
+   "model": "Están estrechamente vinculados, porque mediante leyes, tratados, normas y reglamentos el Estado organiza y legitima su actuación penitenciaria. Como en cualquier ejercicio del poder, los límites de intervención deben estar claramente definidos para que la privación de libertad cumpla su función en una sociedad democrática. Hoy la pena se orienta a la custodia y a la reeducación o reinserción social, aunque las finalidades del encierro han sido muy debatidas.",
+   "keywords": [
+    "marco normativo",
+    "legitimación",
+    "límites del Estado",
+    "custodia",
+    "reinserción"
+   ],
+   "page": 8
+  },
+  {
+   "q": "Analice la idea de Foucault de que la historia de las cárceles es la historia de su reforma.",
+   "model": "Foucault señala que la prisión ha estado en reforma permanente. Ese proceso se intensifica en el Siglo de las Luces, cuando la Ilustración defendió la razón como guía para una sociedad más justa, igualitaria y progresiva. Cada concepción del encierro (castigar, custodiar, contener, reformar o tratar) generó reformas jurídicas, y hoy las reformas continúan, lo que plantea qué sociedad queremos y qué papel debe tener la prisión.",
+   "keywords": [
+    "Foucault",
+    "reforma",
+    "Ilustración",
+    "finalidades del encierro",
+    "sociedad"
+   ],
+   "page": 8
+  },
+  {
+   "q": "Describa la dualidad formal e informal de la cárcel que plantea el manual.",
+   "model": "La dimensión formal es la institución regulada por leyes y reglamentos, con muros, vigilancia, normas rígidas y disciplina. La dimensión informal está formada por códigos internos, jerarquías, bandas, economías informales y dinámicas relacionales de la vida intramuros. Esta dualidad despierta curiosidad por lo que ocurre tras los muros y explica por qué la investigación quiso comprender la cárcel como una microsociedad.",
+   "keywords": [
+    "dimensión formal",
+    "dimensión informal",
+    "códigos internos",
+    "jerarquías",
+    "microsociedad"
+   ],
+   "page": 9
+  },
+  {
+   "q": "Explique por qué los motines de los años cincuenta en Estados Unidos fueron relevantes para la investigación penitenciaria.",
+   "model": "La ola de motines llamó la atención de sociólogos e investigadores, que entendieron que no bastaba con suponer que el encierro neutralizaba el delito. Surgieron trabajos que describen la cárcel como microsociedad con normas, roles y jerarquías propias. Sykes (1958/2017) analizó el impacto psicológico y social del encarcelamiento y las formas de adaptación de los internos para sobrevivir en ese entorno.",
+   "keywords": [
+    "motines",
+    "Sykes",
+    "microsociedad",
+    "adaptación",
+    "neutralización"
+   ],
+   "page": 9
+  },
+  {
+   "q": "Analice el debate sobre si basta con crear normas para humanizar la prisión.",
+   "model": "La investigación sobre la vida intramuros abrió la pregunta de si crear reglas y leyes basta para humanizar la cárcel o si la realidad interna produce efectos que desbordan cualquier norma. El manual concluye que el marco jurídico es imprescindible, pero no garantiza por sí solo que la prisión sea un espacio compatible con los derechos y con la reinserción, lo que exige atender también a sus dinámicas reales.",
+   "keywords": [
+    "marco jurídico",
+    "humanización",
+    "realidad intramuros",
+    "derechos",
+    "reinserción"
+   ],
+   "page": 9
+  },
+  {
+   "q": "Describa la aportación de Foucault al debate penitenciario europeo de los años sesenta y setenta.",
+   "model": "En ese periodo el debate adquirió una dimensión más política. Foucault estudió la relación entre poder, castigo y control social, y cómo las instituciones disciplinarias producen vigilancia y normalización. Sus aportaciones aumentaron la sensibilidad social hacia la transparencia y el control del poder penitenciario, y reforzaron la idea de que el preso no queda fuera del Estado de Derecho.",
+   "keywords": [
+    "Foucault",
+    "poder",
+    "control social",
+    "normalización",
+    "Estado de Derecho"
+   ],
+   "page": 9
+  },
+  {
+   "q": "Explique la aportación de Beccaria a la reforma del castigo.",
+   "model": "Beccaria fue clave en la reforma ilustrada. Defendió que la pena fuera proporcional al delito, estuviera sometida a la ley y se orientara a prevenir delitos futuros. Aún no se hablaba de rehabilitación en sentido moderno, pero sí de un castigo racional y limitado, frente a la violencia simbólica y física del antiguo régimen, en línea con los criterios de legalidad y proporcionalidad.",
+   "keywords": [
+    "Beccaria",
+    "proporcionalidad",
+    "legalidad",
+    "prevención",
+    "castigo racional"
+   ],
+   "page": 10
+  },
+  {
+   "q": "Compare las aportaciones de John Howard y de Bentham a la prisión moderna.",
+   "model": "Howard aportó un enfoque empírico: denunció condiciones insalubres, mala administración y desorden, impulsando reformas arquitectónicas y organizativas, de modo que la cárcel pasó a requerir organización, higiene, seguridad y régimen de vida. Bentham propuso el panóptico, un modelo arquitectónico y moral para supervisar constantemente con mínimos recursos; su lógica concibe el control mediante rutinas, observación y normalización.",
+   "keywords": [
+    "Howard",
+    "Bentham",
+    "panóptico",
+    "vigilancia",
+    "reformas organizativas"
+   ],
+   "page": 10
+  },
+  {
+   "q": "Analice la evolución de la cárcel y de la idea de tratamiento durante el siglo XIX.",
+   "model": "En el siglo XIX la cárcel se afianza como institución central. El crecimiento urbano, la industrialización y las desigualdades generan pobreza, vagabundeo y exclusión, gestionados a menudo con control social y encierro. El positivismo criminológico introduce la peligrosidad y los tipos de delincuente, y la prisión se vincula al tratamiento, entendido entonces de forma distinta; después evolucionó hacia una intervención profesional y un derecho del interno.",
+   "keywords": [
+    "siglo XIX",
+    "marginalidad",
+    "positivismo",
+    "peligrosidad",
+    "tratamiento"
+   ],
+   "page": 10
+  },
+  {
+   "q": "Describa los instrumentos internacionales que influyeron en las reformas penitenciarias tras las guerras mundiales.",
+   "model": "Tras las dos guerras mundiales, varios congresos internacionales reconocieron derechos a las personas privadas de libertad: la Declaración Universal de los Derechos Humanos de 1948, las Reglas Mínimas de la ONU para el Tratamiento de los Reclusos de 1955, el Pacto de San José de Costa Rica, citado en 1966, y las Reglas Mínimas del Consejo de Europa de 1973. Influyeron en las reformas europeas posteriores.",
+   "keywords": [
+    "Declaración Universal",
+    "Reglas Mínimas",
+    "Pacto de San José",
+    "Consejo de Europa",
+    "derechos"
+   ],
+   "page": 11
+  },
+  {
+   "q": "Explique el origen de las normativas penitenciarias actuales a partir de la Ley Sueca de 1974.",
+   "model": "La primera normativa actual fue la Ley Sueca Penitenciaria de 1974, con normas administrativas rehabilitadoras que buscaban desjudicializar la materia y dotar al Estado de recursos materiales para el tratamiento y la reinserción. Ese sentido rehabilitador se trasladó a Italia (1975), Alemania (1976) y España (1979), con la Ley Orgánica General Penitenciaria 1/1979, de 26 de septiembre, hoy vigente.",
+   "keywords": [
+    "Ley Sueca",
+    "desjudicializar",
+    "rehabilitación",
+    "LOGP",
+    "1979"
+   ],
+   "page": 11
+  },
+  {
+   "q": "Analice por qué se considera que el derecho penitenciario tiene un alto grado de autonomía.",
+   "model": "Aunque existe debate doctrinal, se le atribuye autonomía por tres motivos. Tiene fuentes específicas, como la LOGP y el Reglamento Penitenciario, que no se confunden con el derecho penal sustantivo. Regula una materia específica: una relación jurídica singular de derechos, deberes, límites y garantías en el internamiento. Y cuenta con un control judicial específico mediante el juez de vigilancia penitenciaria.",
+   "keywords": [
+    "autonomía",
+    "fuentes específicas",
+    "relación jurídica singular",
+    "juez de vigilancia",
+    "LOGP"
+   ],
+   "page": 11
+  },
+  {
+   "q": "Describa las cuatro grandes áreas que regula el derecho penitenciario.",
+   "model": "El derecho penitenciario organiza las obligaciones de la Administración penitenciaria (seguridad, orden, salud, intervención y gestión); los derechos y deberes de detenidos, presos y penados; los límites a la acción administrativa, como legalidad, proporcionalidad y motivación; y las garantías y mecanismos de control, como quejas, recursos e intervención judicial.",
+   "keywords": [
+    "Administración penitenciaria",
+    "derechos y deberes",
+    "límites",
+    "garantías",
+    "control"
+   ],
+   "page": 11
+  },
+  {
+   "q": "Explique las fuentes del derecho penitenciario en España y la idea de techo de derechos y norma eje.",
+   "model": "Las fuentes son la Constitución, por el principio de legalidad y el art. 25.2; el Código Penal, por ejecución, beneficios y libertad condicional; la Ley de Enjuiciamiento Criminal, por detención, prisión provisional y ejecución de sentencias; la LOGP (1979) y el Reglamento Penitenciario (1996); y los tratados y recomendaciones internacionales. La Constitución actúa como techo de derechos y la LOGP como norma eje.",
+   "keywords": [
+    "Constitución",
+    "Código Penal",
+    "LECrim",
+    "Reglamento Penitenciario",
+    "norma eje"
+   ],
+   "page": 12
+  },
+  {
+   "q": "Analice el contenido del artículo 25.2 de la Constitución y su relevancia penitenciaria.",
+   "model": "El art. 25.2 orienta las penas privativas de libertad y medidas de seguridad a la reeducación y reinserción social y prohíbe los trabajos forzados. El condenado conserva sus derechos fundamentales, salvo los limitados por el fallo, el sentido de la pena y la ley penitenciaria, y tiene derecho a trabajo remunerado, seguridad social, cultura y desarrollo integral de la personalidad. Es el principio rector del sistema.",
+   "keywords": [
+    "artículo 25.2",
+    "reeducación",
+    "trabajos forzados",
+    "derechos fundamentales",
+    "trabajo remunerado"
+   ],
+   "page": 12
+  },
+  {
+   "q": "Explique el papel de los artículos 117.3 y 24.1 de la Constitución en el ámbito penitenciario.",
+   "model": "El art. 117.3 atribuye exclusivamente a juzgados y tribunales la potestad jurisdiccional, juzgando y haciendo ejecutar lo juzgado, lo que incluye la ejecución de las penas. El art. 24.1 reconoce a todas las personas la tutela efectiva de jueces y tribunales sobre sus derechos e intereses legítimos, sin que pueda producirse indefensión. Ambos sostienen el control judicial de la ejecución.",
+   "keywords": [
+    "artículo 117.3",
+    "potestad jurisdiccional",
+    "artículo 24.1",
+    "tutela efectiva",
+    "indefensión"
+   ],
+   "page": 12
+  },
+  {
+   "q": "Explique el principio de legalidad y humanidad en el modelo penitenciario español.",
+   "model": "En su diseño normativo, el modelo español se aleja de una lógica puramente retributiva, porque el interno sigue siendo sujeto de derechos. El encarcelamiento limita derechos, pero no los suprime de forma absoluta. Por ello, toda intervención penitenciaria debe ser legal, motivada y proporcional, y el mandato resocializador marca el sentido de la pena sin eliminar su dimensión punitiva.",
+   "keywords": [
+    "legalidad",
+    "humanidad",
+    "sujeto de derechos",
+    "motivación",
+    "proporcionalidad"
+   ],
+   "page": 13
+  },
+  {
+   "q": "Analice la tensión estructural entre seguridad y tratamiento.",
+   "model": "El sistema busca equilibrar custodia y seguridad, que aseguran el cumplimiento de la pena y el orden interno, con tratamiento y reinserción, mediante programas educativos, laborales, psicológicos y sociales. La tensión es constante: más control puede significar menos oportunidades, y más apertura puede generar preocupación por el riesgo. Parte del trabajo profesional consiste en gestionar ese equilibrio.",
+   "keywords": [
+    "seguridad",
+    "custodia",
+    "tratamiento",
+    "equilibrio",
+    "riesgo"
+   ],
+   "page": 13
+  },
+  {
+   "q": "Describa el proceso desde la sentencia firme hasta la asignación del programa de intervención.",
+   "model": "Con sentencia firme, es decir, resolución judicial definitiva, la persona es destinada a un centro penitenciario. Al ingresar se la ubica en el módulo de ingresos u observación, donde se hace un estudio técnico de su perfil personal, social y criminológico. Después, la Junta de Tratamiento, formada por director, psicólogos, trabajadores sociales, juristas y educadores sociales, decide el módulo de destino y el programa individualizado.",
+   "keywords": [
+    "sentencia firme",
+    "módulo de ingresos",
+    "estudio técnico",
+    "Junta de Tratamiento",
+    "programa individualizado"
+   ],
+   "page": 13
+  },
+  {
+   "q": "Compare el primer y el segundo grado de clasificación y el papel del psicólogo en cada uno.",
+   "model": "El primer grado, régimen cerrado, acoge a internos de peligrosidad extrema o inadaptados, con actividades en común limitadas, más vigilancia y restricciones de patio; el psicólogo evalúa su evolución, analizando agresividad o inadaptación, para proponer la salida cuanto antes. El segundo grado, régimen ordinario, reúne a la mayoría, con vida comunitaria, talleres, deporte y trabajo, y es el marco idóneo para los programas de tratamiento.",
+   "keywords": [
+    "primer grado",
+    "régimen cerrado",
+    "segundo grado",
+    "régimen ordinario",
+    "tratamiento"
+   ],
+   "page": 14
+  },
+  {
+   "q": "Explique el tercer grado y la libertad condicional.",
+   "model": "El tercer grado o régimen abierto se aplica a internos capacitados para la semilibertad: salen a trabajar o formarse y regresan al centro o a una sección abierta, como un CIS, generalmente solo para pernoctar. La libertad condicional es jurídicamente una suspensión de la ejecución, no un grado, aunque se perciba como último paso; requiere tercer grado, haber cumplido generalmente tres cuartas partes y pronóstico favorable.",
+   "keywords": [
+    "tercer grado",
+    "régimen abierto",
+    "CIS",
+    "libertad condicional",
+    "tres cuartas partes"
+   ],
+   "page": 14
+  },
+  {
+   "q": "Analice el carácter individualizado, dinámico y progresivo del sistema de grados.",
+   "model": "Los grados hacen que la pena sea dinámica y no un castigo estático: el cumplimiento se ajusta a la evolución y características de cada interno, y no es necesario pasar por todos los grados. Es progresivo porque permite pasar de más control a más libertad. El cambio no es automático por tiempo; depende de la valoración técnica, la conducta, la evolución y el pronóstico de reincidencia, revisados por la Junta cada seis meses como máximo.",
+   "keywords": [
+    "individualización",
+    "dinámico",
+    "progresivo",
+    "valoración técnica",
+    "seis meses"
+   ],
+   "page": 14
+  },
+  {
+   "q": "Compare el sistema de grados español con el modelo latinoamericano.",
+   "model": "España habla de grados y basa el avance en la individualización; su tercer grado es flexible y el informe psicológico es vinculante y constante, con revisiones semestrales. En Latinoamérica se habla de fases o periodos, el avance se basa en tiempo y buena conducta, la fase de confianza es más restringida y el psicólogo interviene sobre todo al inicio y al final. España es más centralizada y uniforme gracias a la LOGP.",
+   "keywords": [
+    "grados",
+    "fases",
+    "individualización",
+    "informe psicológico",
+    "LOGP"
+   ],
+   "page": 15
+  },
+  {
+   "q": "Describa otras particularidades de los sistemas latinoamericanos frente al español.",
+   "model": "En México, Colombia o Argentina es obligatorio un periodo de observación y diagnóstico antes de asignar pabellón, mientras que en España se puede entrar directamente en segundo grado. En Perú o Colombia existen sistemas 2x1 o 3x1 de descuento por estudio o trabajo, desaparecidos en España con el CP de 1995. Además, el hacinamiento y el autogobierno en Brasil o Centroamérica dificultan la progresión y el tratamiento.",
+   "keywords": [
+    "observación y diagnóstico",
+    "2x1",
+    "redenciones",
+    "hacinamiento",
+    "autogobierno"
+   ],
+   "page": 15
+  },
+  {
+   "q": "Explique el sentido y los requisitos generales de los permisos de salida.",
+   "model": "Los permisos son una herramienta tratamental: preparan la vida en libertad, mantienen vínculos y reducen el impacto del internamiento. No son un premio caprichoso ni un derecho automático; se conceden si hay condiciones y el riesgo se estima asumible. Suelen requerir segundo o tercer grado (en primero, solo excepcionalmente), haber cumplido parte de la condena, buen comportamiento y valoración técnica favorable. Hay también permisos extraordinarios humanitarios.",
+   "keywords": [
+    "permisos de salida",
+    "herramienta tratamental",
+    "requisitos",
+    "valoración técnica",
+    "razones humanitarias"
+   ],
+   "page": 15
+  },
+  {
+   "q": "Analice el efecto psicológico de la rutina diaria y de los distintos espacios penitenciarios.",
+   "model": "La organización incluye módulos de respeto, unidades de madres y talleres productivos y de formación para el empleo. La rutina diaria, con horarios, recuentos, patio, escuela y programas, estructura la experiencia penitenciaria: aporta orden, pero puede generar desgaste, pérdida de autonomía o institucionalización. Comprender esta dimensión es clave para interpretar la conducta, la adaptación y la motivación al cambio.",
+   "keywords": [
+    "módulos de respeto",
+    "unidades de madres",
+    "rutina",
+    "institucionalización",
+    "motivación al cambio"
+   ],
+   "page": 16
+  },
+  {
+   "q": "Explique el concepto de prisionización y sus principales efectos psicológicos.",
+   "model": "Clemmer (1940) acuñó la prisionización para describir la asimilación de los usos, costumbres y cultura carcelaria. El ingreso sustituye el ecosistema natural por un ámbito reglamentado que anula la autonomía, inicia la despersonalización y desplaza el locus de control hacia el polo externo, con dependencia de la institución. Puede surgir el carcelazo, y se describen devaluación de la autoestima y tres estadios de deterioro conductual.",
+   "keywords": [
+    "prisionización",
+    "Clemmer",
+    "despersonalización",
+    "locus de control",
+    "carcelazo"
+   ],
+   "page": 16
+  },
+  {
+   "q": "Describa la tipología de internos de Schrag (1961).",
+   "model": "Schrag clasifica a los internos por el rol social que asumen para sobrevivir. El prosocial (Square John) se identifica con la administración y tiene bajo riesgo de reincidencia. El antisocial (Right Guy) sigue el código de los presos y repudia la autoridad. El pseudosocial (Con Politician) manipula a funcionarios y delincuentes para obtener privilegios. El asocial (Outlaw) no se adapta a ningún grupo y es conflictivo.",
+   "keywords": [
+    "Schrag",
+    "Square John",
+    "Right Guy",
+    "Con Politician",
+    "Outlaw"
+   ],
+   "page": 17
+  },
+  {
+   "q": "Explique la figura del juez de vigilancia penitenciaria y la organización administrativa española.",
+   "model": "La gestión penitenciaria corresponde principalmente al Estado, aunque comunidades como Cataluña y País Vasco tienen competencias transferidas, con diferencias de gestión dentro del marco legal común. El juez de vigilancia penitenciaria supervisa la legalidad de la ejecución y protege derechos frente a abusos administrativos: atiende quejas, revisa sanciones y resuelve controversias, reforzando que la cárcel no es un espacio sin derecho.",
+   "keywords": [
+    "juez de vigilancia",
+    "competencias transferidas",
+    "legalidad",
+    "quejas",
+    "sanciones"
+   ],
+   "page": 17
+  },
+  {
+   "q": "Analice los retos contemporáneos que el manual asocia al marco normativo penitenciario.",
+   "model": "El primero es la salud mental y la patología dual, con elevada prevalencia de trastornos mentales, adicciones y comorbilidad; el reto es intervenir clínicamente sin que la prisión sustituya a los recursos comunitarios. El segundo es la justicia restaurativa, que busca reparar el daño, responsabilizar y promover el diálogo entre víctima, infractor y comunidad, como vía complementaria al sistema penal clásico.",
+   "keywords": [
+    "salud mental",
+    "patología dual",
+    "justicia restaurativa",
+    "reparación",
+    "comunidad"
+   ],
+   "page": 18
+  }
+ ],
+ "flashcards": [
+  {
+   "cat": "Introducción",
+   "q": "¿Cómo se vinculan la finalidad de la pena y el marco normativo?",
+   "a": "Estrechamente: con leyes, tratados, normas y reglamentos el Estado organiza y legitima su actuación penitenciaria.",
+   "page": 8
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿A qué se orienta hoy la pena privativa de libertad?",
+   "a": "A la custodia y a la reeducación o reinserción social.",
+   "page": 8
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿Qué finalidades del encierro han sido históricamente debatidas?",
+   "a": "Castigar, custodiar, contener, reformar o tratar.",
+   "page": 8
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿Qué afirmó Foucault (1975/1999) sobre las cárceles?",
+   "a": "Que la historia de las cárceles es la historia de su reforma.",
+   "page": 8
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿Cuándo se inicia con especial intensidad el proceso reformista?",
+   "a": "En el Siglo de las Luces, cuando la Ilustración defendió que la razón debía guiar la conducta humana.",
+   "page": 8
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿Qué pregunta de fondo plantean las reformas actuales?",
+   "a": "Qué sociedad queremos construir y qué papel debe desempeñar la prisión dentro de ella.",
+   "page": 8
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Qué dos dimensiones de la cárcel recoge el imaginario colectivo?",
+   "a": "Una formal, regulada por leyes y reglamentos, y otra informal, con códigos internos, jerarquías y dinámicas propias.",
+   "page": 9
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Desde cuándo se estudia académicamente con intensidad el sistema penitenciario?",
+   "a": "A partir de los años cincuenta, tras una ola de motines en Estados Unidos.",
+   "page": 9
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Cómo describen la cárcel los trabajos de los años cincuenta?",
+   "a": "Como una microsociedad con normas, roles, jerarquías y dinámicas propias.",
+   "page": 9
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Qué analizó Sykes (1958/2017)?",
+   "a": "El impacto psicológico y social del encarcelamiento y las formas de adaptación de los internos para sobrevivir.",
+   "page": 9
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Basta el marco jurídico para humanizar la prisión?",
+   "a": "Es imprescindible, pero no garantiza por sí solo una cárcel compatible con los derechos y la reinserción.",
+   "page": 9
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Qué estudió Foucault en los años sesenta y setenta?",
+   "a": "La relación entre poder, castigo y control social, y cómo las instituciones disciplinarias producen vigilancia y normalización.",
+   "page": 9
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Qué idea reforzaron las aportaciones de Foucault?",
+   "a": "Que el preso no queda fuera del Estado de Derecho, junto con más sensibilidad hacia la transparencia del poder penitenciario.",
+   "page": 9
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Qué realidades muestran los conflictos carcelarios recientes (Alda Mejías, 2021)?",
+   "a": "Desde el autogobierno criminal cuando el Estado se debilita hasta modelos que combinan seguridad e intervención.",
+   "page": 9
+  },
+  {
+   "cat": "1.1. Por qué hablar de normas dentro de prisión",
+   "q": "¿Por qué conocer el marco normativo no es algo meramente legalista?",
+   "a": "Porque muestra cómo un Estado democrático ejecuta penas, qué derechos reconoce, qué límites tiene la Administración y cómo se controlan abusos.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Cuándo se consolida la prisión tal como hoy la entendemos?",
+   "a": "Principalmente en el siglo XVIII, en el contexto de la Ilustración.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Qué pretendía la reforma ilustrada del castigo?",
+   "a": "Limitar penas crueles y arbitrarias, racionalizar la respuesta penal y establecer legalidad y proporcionalidad.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Qué proponía Beccaria (1784/2015)?",
+   "a": "Una pena proporcional al delito, sometida a la ley y orientada a prevenir delitos futuros.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Hablaba Beccaria de rehabilitación?",
+   "a": "No en sentido moderno; defendía un castigo racional y limitado frente a la violencia del antiguo régimen.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Qué aportó John Howard (1777/2003)?",
+   "a": "Un enfoque empírico que denunció insalubridad, mala administración y desorden, impulsando reformas arquitectónicas y organizativas.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Qué propuso Bentham (1791)?",
+   "a": "El panóptico, modelo arquitectónico y moral para la supervisión constante con un mínimo de recursos.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Cómo se ejerce el control según la lógica panóptica?",
+   "a": "No solo con sanciones, sino mediante rutinas, observación y normalización.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Qué generó nuevas marginalidades en el siglo XIX?",
+   "a": "El crecimiento urbano, la industrialización y las desigualdades: pobreza, vagabundeo y exclusión.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Qué categorías introdujo el positivismo criminológico?",
+   "a": "La peligrosidad y los tipos de delincuente.",
+   "page": 10
+  },
+  {
+   "cat": "1.2. Historia de la prisión y de los sistemas penitenciarios",
+   "q": "¿Cómo evolucionó la noción de tratamiento?",
+   "a": "De una idea muy distinta a la actual hacia una intervención profesional y, a menudo, un derecho del interno.",
+   "page": 10
+  },
+  {
+   "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
+   "q": "¿Qué instrumentos internacionales cita el manual tras las guerras mundiales?",
+   "a": "Declaración Universal (1948), Reglas Mínimas ONU (1955), Pacto de San José (1966) y Reglas Mínimas del Consejo de Europa (1973).",
+   "page": 11
+  },
+  {
+   "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
+   "q": "¿Cuál fue la primera normativa penitenciaria actual?",
+   "a": "La Ley Sueca Penitenciaria de 1974.",
+   "page": 11
+  },
+  {
+   "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
+   "q": "¿Qué buscaba la Ley Sueca Penitenciaria?",
+   "a": "Desjudicializar la materia penitenciaria y dotar al Estado de recursos para el tratamiento y la reinserción.",
+   "page": 11
+  },
+  {
+   "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
+   "q": "¿Qué países siguieron el modelo rehabilitador sueco?",
+   "a": "Italia (1975), Alemania (1976) y España (1979).",
+   "page": 11
+  },
+  {
+   "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
+   "q": "¿Cuál es la ley penitenciaria española vigente?",
+   "a": "La Ley Orgánica General Penitenciaria 1/1979, de 26 de septiembre.",
+   "page": 11
+  },
+  {
+   "cat": "1.3. Concepto, naturaleza y contenido del derecho penitenciario",
+   "q": "¿Cómo se define el derecho penitenciario?",
+   "a": "Normas que regulan la actividad penitenciaria de ejecución de penas y medidas privativas de libertad, orientadas en España a la reeducación y reinserción.",
+   "page": 11
+  },
+  {
+   "cat": "1.3.1. ¿El derecho penitenciario es una rama autónoma?",
+   "q": "¿Por qué se considera autónomo el derecho penitenciario?",
+   "a": "Por tener fuentes específicas, materia específica y control judicial específico.",
+   "page": 11
+  },
+  {
+   "cat": "1.3.1. ¿El derecho penitenciario es una rama autónoma?",
+   "q": "¿Qué fuentes específicas tiene?",
+   "a": "Normas propias como la LOGP y el Reglamento Penitenciario, distintas del derecho penal sustantivo.",
+   "page": 11
+  },
+  {
+   "cat": "1.3.1. ¿El derecho penitenciario es una rama autónoma?",
+   "q": "¿Cuál es su materia específica?",
+   "a": "Una relación jurídica singular: derechos, deberes, límites y garantías dentro del internamiento.",
+   "page": 11
+  },
+  {
+   "cat": "1.3.1. ¿El derecho penitenciario es una rama autónoma?",
+   "q": "¿Quién ejerce el control judicial específico?",
+   "a": "El juez de vigilancia penitenciaria.",
+   "page": 11
+  },
+  {
+   "cat": "1.3.2. Qué regula",
+   "q": "¿Qué obligaciones de la Administración regula?",
+   "a": "Seguridad, orden, salud, intervención y gestión.",
+   "page": 11
+  },
+  {
+   "cat": "1.3.2. Qué regula",
+   "q": "¿Qué límites a la acción administrativa recoge?",
+   "a": "Legalidad, proporcionalidad y motivación.",
+   "page": 11
+  },
+  {
+   "cat": "1.3.2. Qué regula",
+   "q": "¿Qué garantías y mecanismos de control regula?",
+   "a": "Quejas, recursos e intervención judicial.",
+   "page": 11
+  },
+  {
+   "cat": "1.3.3. Fuentes del derecho penitenciario en España",
+   "q": "¿Por qué la Constitución es fuente penitenciaria?",
+   "a": "Por el principio de legalidad y el mandato resocializador del art. 25.2.",
+   "page": 12
+  },
+  {
+   "cat": "1.3.3. Fuentes del derecho penitenciario en España",
+   "q": "¿Por qué es fuente el Código Penal?",
+   "a": "Por sus reglas sobre ejecución, beneficios y libertad condicional, entre otras.",
+   "page": 12
+  },
+  {
+   "cat": "1.3.3. Fuentes del derecho penitenciario en España",
+   "q": "¿Por qué es fuente la Ley de Enjuiciamiento Criminal?",
+   "a": "Por regular la detención, la prisión provisional y la ejecución de sentencias.",
+   "page": 12
+  },
+  {
+   "cat": "1.3.3. Fuentes del derecho penitenciario en España",
+   "q": "¿De qué año son la LOGP y el Reglamento Penitenciario?",
+   "a": "La LOGP de 1979 y el Reglamento Penitenciario de 1996.",
+   "page": 12
+  },
+  {
+   "cat": "1.3.3. Fuentes del derecho penitenciario en España",
+   "q": "¿Qué papeles atribuye el manual a la Constitución y a la LOGP?",
+   "a": "La Constitución es el techo de derechos y la LOGP la norma eje que desarrolla la ejecución.",
+   "page": 12
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Cuál es el principio rector del sistema penitenciario español?",
+   "a": "Que las penas privativas de libertad se orienten a la reeducación y reinserción social.",
+   "page": 12
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Elimina el mandato resocializador la dimensión punitiva?",
+   "a": "No, pero marca el sentido del modelo: la prisión debe ofrecer también condiciones para la reintegración.",
+   "page": 12
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Qué establece el art. 117.3 CE?",
+   "a": "Que juzgar y hacer ejecutar lo juzgado corresponde exclusivamente a los juzgados y tribunales determinados por las leyes.",
+   "page": 12
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Qué establece el art. 24.1 CE?",
+   "a": "El derecho a la tutela efectiva de jueces y tribunales, sin que en ningún caso pueda producirse indefensión.",
+   "page": 13
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Qué prohíbe el art. 25.2 CE?",
+   "a": "Que las penas privativas de libertad y medidas de seguridad consistan en trabajos forzados.",
+   "page": 13
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Qué derechos reconoce expresamente al condenado el art. 25.2 CE?",
+   "a": "Trabajo remunerado, seguridad social, acceso a la cultura y desarrollo integral de la personalidad.",
+   "page": 13
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Qué implica el principio de legalidad y humanidad?",
+   "a": "El interno sigue siendo sujeto de derechos; la prisión los limita sin suprimirlos, con intervención legal, motivada y proporcional.",
+   "page": 13
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Entre qué dos polos se plantea la tensión estructural del sistema?",
+   "a": "Custodia y seguridad frente a tratamiento y reinserción.",
+   "page": 13
+  },
+  {
+   "cat": "1.4. El sistema penitenciario español: permisos y funcionamiento básico",
+   "q": "¿Por qué es estructural esa tensión?",
+   "a": "Porque más control puede significar menos oportunidades y más apertura puede generar preocupación por el riesgo.",
+   "page": 13
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué es una sentencia firme?",
+   "a": "Aquella en la que el órgano judicial dicta resolución definitiva; entonces la persona es destinada a un centro.",
+   "page": 13
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué ocurre en el módulo de ingresos u observación?",
+   "a": "Se realiza un estudio técnico del perfil personal, social y criminológico del interno.",
+   "page": 13
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Quiénes componen la Junta de Tratamiento?",
+   "a": "El director del centro, psicólogos, trabajadores sociales, juristas y educadores sociales.",
+   "page": 13
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Cuál es la función principal de la Junta de Tratamiento?",
+   "a": "Analizar las circunstancias del interno y diseñar un programa individualizado de tratamiento.",
+   "page": 13
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Por qué se dice que el sistema de grados es dinámico?",
+   "a": "Porque ajusta el cumplimiento a la evolución y características de cada interno, frente a un castigo estático.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Es obligatorio pasar por todos los grados?",
+   "a": "No; el sistema es individualizado.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Quiénes están en primer grado?",
+   "a": "Internos de peligrosidad extrema o inadaptados a los regímenes ordinarios, con más vigilancia y restricciones.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué hace el psicólogo en primer grado?",
+   "a": "Evalúa la evolución, analizando agresividad o inadaptación, para proponer la salida lo antes posible.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué caracteriza al segundo grado?",
+   "a": "Es el régimen ordinario de la mayoría: vida comunitaria, talleres, deporte y posible trabajo.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Por qué el segundo grado es clave para el psicólogo?",
+   "a": "Es el marco idóneo para aplicar programas de tratamiento específicos.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué permite el tercer grado?",
+   "a": "Semilibertad: salir a trabajar o formarse y volver al centro o a un CIS, generalmente para pernoctar.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué es jurídicamente la libertad condicional?",
+   "a": "Una suspensión de la ejecución de la pena, no un grado, aunque se vea como último paso.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué requisitos tiene la libertad condicional?",
+   "a": "Tercer grado, haber cumplido generalmente tres cuartas partes de la condena e informe de pronóstico favorable.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿De qué depende el paso de un grado a otro?",
+   "a": "De la valoración técnica, la conducta, la evolución y el pronóstico de riesgo o reincidencia, no del tiempo.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Cada cuánto revisa la Junta la clasificación?",
+   "a": "Cada seis meses como máximo; los informes psicológicos son piezas maestras.",
+   "page": 14
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "Modelo español frente a latinoamericano: ¿nomenclatura?",
+   "a": "España habla de grados; Latinoamérica, de fases o periodos.",
+   "page": 15
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "Modelo español frente a latinoamericano: ¿criterio de avance?",
+   "a": "España: individualización. Latinoamérica: generalmente tiempo cumplido y buena conducta.",
+   "page": 15
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "Modelo español frente a latinoamericano: ¿rol del psicólogo?",
+   "a": "En España, informe vinculante y constante; en Latinoamérica, intervención sobre todo al inicio y al final.",
+   "page": 15
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué periodo es obligatorio en México, Colombia o Argentina?",
+   "a": "Un periodo de observación y diagnóstico antes de asignar pabellón; en España se puede entrar en segundo grado.",
+   "page": 15
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué es el sistema 2x1 o 3x1?",
+   "a": "Descuento de condena por estudio o trabajo, arraigado en Perú o Colombia; en España desapareció con el CP de 1995.",
+   "page": 15
+  },
+  {
+   "cat": "1.5. Clasificación en grados y junta de tratamiento",
+   "q": "¿Qué dificulta la progresión en cárceles de Brasil o Centroamérica?",
+   "a": "El hacinamiento y el autogobierno, porque el Estado no controla totalmente el interior.",
+   "page": 15
+  },
+  {
+   "cat": "1.6. Permisos de salida: sentido y requisitos generales",
+   "q": "¿Cómo se entienden los permisos de salida?",
+   "a": "Como herramienta tratamental para preparar la libertad, mantener vínculos y reducir el impacto del internamiento.",
+   "page": 15
+  },
+  {
+   "cat": "1.6. Permisos de salida: sentido y requisitos generales",
+   "q": "¿Son los permisos un premio o un derecho automático?",
+   "a": "Ninguno de los dos: se conceden si hay condiciones y el riesgo se valora asumible.",
+   "page": 15
+  },
+  {
+   "cat": "1.6. Permisos de salida: sentido y requisitos generales",
+   "q": "¿A qué grados suelen vincularse los permisos?",
+   "a": "Al segundo o tercer grado; en primer grado, solo excepcionalmente.",
+   "page": 15
+  },
+  {
+   "cat": "1.6. Permisos de salida: sentido y requisitos generales",
+   "q": "¿Qué otros requisitos generales tienen los permisos?",
+   "a": "Haber cumplido parte de la condena, buen comportamiento, participación adecuada y valoración técnica favorable.",
+   "page": 15
+  },
+  {
+   "cat": "1.6. Permisos de salida: sentido y requisitos generales",
+   "q": "¿Qué son los permisos extraordinarios?",
+   "a": "Permisos por razones humanitarias, como enfermedad grave o fallecimiento de un familiar.",
+   "page": 15
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué son los módulos de respeto?",
+   "a": "Espacios basados en normas de convivencia y responsabilidad.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué permiten las unidades de madres?",
+   "a": "La convivencia con hijos pequeños en entornos adaptados.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué doble efecto tiene la rutina penitenciaria?",
+   "a": "Aporta orden, pero puede generar desgaste, pérdida de autonomía o institucionalización.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué es la prisionización (Clemmer, 1940)?",
+   "a": "El proceso de asimilación de los usos, costumbres y cultura de la cárcel.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué es la despersonalización en prisión?",
+   "a": "La pérdida de individualidad del sujeto, reducido a menudo a un número de identificación.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué ocurre con el locus de control al ingresar?",
+   "a": "Se desplaza al polo externo y genera dependencia absoluta de la institución.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué es el carcelazo?",
+   "a": "Término coloquial para el cuadro depresivo y de ansiedad ante la desolación y el abandono de vínculos familiares.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué ocurre con la autoestima en prisión?",
+   "a": "Se devalúa la propia imagen, sobre todo en mujeres por un proceso de duelo.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué tres estadios de deterioro conductual se distinguen?",
+   "a": "Conducta regresiva e inmadura; desórdenes de conducta y ansiedad; en casos graves, patologías severas o brotes psicóticos.",
+   "page": 16
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué perfil es el Square John de Schrag (1961)?",
+   "a": "Prosocial: identificado con la administración, colaborador, primario y de bajo riesgo de reincidencia.",
+   "page": 17
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué perfil es el Right Guy?",
+   "a": "Antisocial: identificado con el código de los presos, orgulloso de su carrera delictiva y contrario a la autoridad.",
+   "page": 17
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué perfil es el Con Politician?",
+   "a": "Pseudosocial: manipulador y pragmático que usa a funcionarios y delincuentes para obtener privilegios.",
+   "page": 17
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Qué perfil es el Outlaw?",
+   "a": "Asocial: no se adapta a ningún grupo, es violento y conflictivo, con dificultades crónicas de adaptación.",
+   "page": 17
+  },
+  {
+   "cat": "1.7. Tipología de centros y vida cotidiana",
+   "q": "¿Más tiempo en prisión implica más reincidencia?",
+   "a": "Estudios recientes indican que influyen más la carrera delictiva previa o la personalidad.",
+   "page": 17
+  },
+  {
+   "cat": "1.8. Administración penitenciaria y control jurisdiccional",
+   "q": "¿Quién gestiona el sistema penitenciario en España?",
+   "a": "Principalmente el Estado, aunque Cataluña y País Vasco tienen competencias transferidas.",
+   "page": 17
+  },
+  {
+   "cat": "1.8.1. El juez de vigilancia penitenciaria",
+   "q": "¿Qué funciones tiene el juez de vigilancia penitenciaria?",
+   "a": "Supervisa la legalidad de la ejecución, protege derechos, atiende quejas, revisa sanciones y resuelve controversias.",
+   "page": 17
+  },
+  {
+   "cat": "1.8.1. El juez de vigilancia penitenciaria",
+   "q": "¿Qué idea refuerza la figura del juez de vigilancia?",
+   "a": "Que la cárcel no es un espacio sin derecho.",
+   "page": 17
+  },
+  {
+   "cat": "1.8.2. El trabajo penitenciario",
+   "q": "¿Qué doble función cumple el trabajo penitenciario?",
+   "a": "Estructurar el tiempo intramuros y mejorar la empleabilidad.",
+   "page": 17
+  },
+  {
+   "cat": "1.8.2. El trabajo penitenciario",
+   "q": "¿De qué depende el acceso real al trabajo en prisión?",
+   "a": "De las plazas, los perfiles y la organización.",
+   "page": 17
+  },
+  {
+   "cat": "1.9. Retos contemporáneos",
+   "q": "¿Qué reto plantea la salud mental en prisión?",
+   "a": "Intervenir ante trastornos, adicciones y comorbilidad sin que la prisión sustituya a los recursos comunitarios.",
+   "page": 18
+  },
+  {
+   "cat": "1.9. Retos contemporáneos",
+   "q": "¿Qué busca la justicia restaurativa?",
+   "a": "Reparar el daño, responsabilizar y promover el diálogo entre víctima, infractor y comunidad.",
+   "page": 18
+  },
+  {
+   "cat": "1.9. Retos contemporáneos",
+   "q": "¿Sustituye la justicia restaurativa al sistema penal clásico?",
+   "a": "No; abre vías complementarias para comprender el delito y sus consecuencias.",
+   "page": 18
+  }
+ ]
 }

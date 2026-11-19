@@ -1,1262 +1,2618 @@
 {
-  "quiz": [
-    {
-      "q": "¿Afirma el manual que la labor del psicólogo penitenciario no es juzgar el hecho, sino analizar el proceso?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la actitud profesional que propone la introducción del tema.",
-      "explanation": "La introducción del capítulo señala que, como psicólogos penitenciarios, nuestra labor no es juzgar el hecho, sino analizar el proceso que lleva al delito."
-    },
-    {
-      "q": "¿Sostiene el manual que el objetivo del tema es encontrar una «fórmula mágica» que explique todo delito?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda qué se busca comprender en lugar de una explicación universal.",
-      "explanation": "El manual aclara que no se busca una fórmula mágica, sino comprender los mecanismos que mantienen a un individuo en una trayectoria delictiva."
-    },
-    {
-      "q": "¿Según el manual, el delito es un síntoma y la teoría psicológica ayuda a comprender la enfermedad subyacente para ofrecer un pronóstico de cambio real?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Fíjate en la metáfora médica que destaca el texto.",
-      "explanation": "El manual resalta que el delito es un síntoma y que la teoría psicológica permite comprender lo que subyace para pronosticar un cambio real."
-    },
-    {
-      "q": "¿Afirma el manual que, si sabemos cómo se construyó la conducta delictiva, sabremos cómo ayudar al interno a deconstruirla?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en el «mapa» que proporcionan los modelos teóricos.",
-      "explanation": "El manual presenta los modelos como un mapa para la intervención: conocer cómo se construyó la conducta permite ayudar a deconstruirla."
-    },
-    {
-      "q": "¿Según el manual, Lombroso fue un criminólogo italiano del siglo XIX que desarrolló la teoría del delincuente nato?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda la nacionalidad y la época del autor más representativo del enfoque biológico.",
-      "explanation": "El manual presenta a Cesare Lombroso como criminólogo italiano del siglo XIX y autor de la teoría del delincuente nato."
-    },
-    {
-      "q": "¿Sostiene el manual que la tesis central de Lombroso es el atavismo?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la idea de regresión evolutiva.",
-      "explanation": "Según el manual, la tesis central de Lombroso es el atavismo: el criminoso atávico sería un hombre menos civilizado que sus contemporáneos."
-    },
-    {
-      "q": "¿Afirma el manual que, para Lombroso, el criminal atávico era más civilizado que sus contemporáneos?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda la expresión «salto atrás».",
-      "explanation": "Para Lombroso, según el manual, el criminal era un ser subdesarrollado, un salto atrás genético hacia un estado primitivo o salvaje."
-    },
-    {
-      "q": "¿Indica el manual cuántos cráneos de delincuentes examinó Lombroso para elaborar su teoría?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto ofrece algún dato sobre la muestra de Lombroso.",
-      "explanation": "El manual solo menciona ciertos rasgos craneales o faciales señalados por Lombroso, sin indicar cuántos casos examinó."
-    },
-    {
-      "q": "¿Según el manual, la investigación biológica actual se centra en factores genéticos, neurobiológicos y hormonales que pueden influir en la impulsividad, la agresividad o la búsqueda de sensaciones?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en el enfoque biológico contemporáneo frente al de Lombroso.",
-      "explanation": "El manual señala que hoy la investigación biológica estudia factores genéticos, neurobiológicos y hormonales relacionados con estos rasgos."
-    },
-    {
-      "q": "¿Sostiene el manual que el delito es fruto de una sola causa, de naturaleza genética?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda el tipo de modelo en el que se acumulan los factores de riesgo.",
-      "explanation": "El manual afirma que el delito no es fruto de una sola causa, ni solo ambiental ni solo genética, y habla de un modelo multifactorial."
-    },
-    {
-      "q": "¿Afirma el manual que la clave está en la palabra «predisponer», pues la predisposición biológica se activa o no según el entorno?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la interacción entre herencia y ambiente.",
-      "explanation": "El manual insiste en que la biología solo predispone y que la interacción entre herencia y ambiente determina si esa predisposición se activa."
-    },
-    {
-      "q": "Según el manual, ¿qué factor de riesgo ejemplifica cómo la biología puede predisponer a una persona al delito?",
-      "options": [
-        "Los antecedentes familiares, en particular los genéticos.",
-        "La falta de empleo y la pobreza del entorno.",
-        "La presencia de víctimas vulnerables en el barrio."
-      ],
-      "correct": 0,
-      "hint": "Busca un factor que se transmita en la familia.",
-      "explanation": "El manual cita los antecedentes familiares, en concreto los genéticos, como ejemplo de predisposición biológica y neuropsicológica."
-    },
-    {
-      "q": "¿Afirma el manual que la hipótesis de la frustración-agresión fue formulada originalmente por Bandura en 1939?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda el autor que acompaña a la fecha de 1939.",
-      "explanation": "El manual atribuye la formulación original de la hipótesis de la frustración-agresión a Dollard et al. (1939), no a Bandura."
-    },
-    {
-      "q": "¿Sostiene el manual que, según la hipótesis de la frustración-agresión, la agresión es solo ocasionalmente una consecuencia de la frustración?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Fíjate en el adverbio que emplea el texto.",
-      "explanation": "Según el manual, esta hipótesis postula que la agresión es siempre una consecuencia de la frustración."
-    },
-    {
-      "q": "¿Según el manual, la frustración se entiende como la interferencia en la obtención de una meta u objetivo valorado?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en qué bloquea la frustración.",
-      "explanation": "El manual define la frustración como la interferencia en la obtención de una meta u objetivo valorado."
-    },
-    {
-      "q": "¿Afirma el manual que el acto agresivo puede dirigirse hacia objetivos sustitutivos mediante un mecanismo de desplazamiento?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en hacia quién puede dirigirse la agresión además del agente causante.",
-      "explanation": "Según el manual, la agresión puede dirigirse hacia el agente causante o, por desplazamiento, hacia objetivos sustitutivos."
-    },
-    {
-      "q": "¿Ofrece el manual datos empíricos que cuantifiquen la relación entre pobreza y conducta agresiva?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto aporta cifras o solo una explicación teórica.",
-      "explanation": "El manual dice que el modelo sirve para analizar cómo las privaciones estructurales, como la pobreza, catalizan la conducta desviada, pero no aporta datos cuantitativos."
-    },
-    {
-      "q": "¿Sostiene el manual que, según Kohlberg, el comportamiento moral es independiente del nivel de razonamiento moral alcanzado?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda de qué depende el comportamiento moral para este autor.",
-      "explanation": "El manual indica que, para Kohlberg, el comportamiento moral depende del nivel de razonamiento moral alcanzado por el individuo."
-    },
-    {
-      "q": "¿Afirma el manual que en el nivel preconvencional las decisiones se basan principalmente en evitar castigos u obtener recompensas?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en el nivel más básico de desarrollo moral.",
-      "explanation": "El manual describe el nivel preconvencional como aquel en que se decide sobre todo para evitar castigos u obtener recompensas."
-    },
-    {
-      "q": "¿Sostiene el manual que el nivel postconvencional se caracteriza por interiorizar las normas sociales y valorar el cumplimiento de las reglas?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Distingue el nivel convencional del postconvencional.",
-      "explanation": "Según el manual, interiorizar normas y valorar las reglas es propio del nivel convencional; el postconvencional se basa en principios éticos universales."
-    },
-    {
-      "q": "¿Indica el manual a qué edad suele alcanzarse el nivel convencional de Kohlberg?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto asocia edades a los niveles.",
-      "explanation": "El manual describe los tres niveles de Kohlberg sin asociarlos a ninguna edad."
-    },
-    {
-      "q": "Según el manual, ¿en qué se basa el comportamiento en el nivel postconvencional de Kohlberg?",
-      "options": [
-        "En evitar castigos u obtener recompensas.",
-        "En interiorizar las normas sociales y cumplir las reglas.",
-        "En principios éticos universales, como la justicia o los derechos humanos."
-      ],
-      "correct": 2,
-      "hint": "Es el nivel más elevado de desarrollo moral.",
-      "explanation": "El manual define el nivel postconvencional por un comportamiento basado en principios éticos universales, como la justicia o los derechos humanos."
-    },
-    {
-      "q": "¿Afirma el manual que, desde las teorías del aprendizaje social, el delito se entiende como una enfermedad?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda los tres adjetivos que aplica el texto a la conducta delictiva.",
-      "explanation": "El manual explica que, desde el aprendizaje social, el delito no se entiende como una enfermedad, sino como una conducta aprendida, imitada y reforzada."
-    },
-    {
-      "q": "¿Sostiene el manual que el modelo de Bandura defiende el aprendizaje a través de la observación de modelos y del éxito que otros obtienen mediante el delito?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en el aprendizaje vicario.",
-      "explanation": "Según el manual, el modelo de aprendizaje vicario de Bandura (1987) explica el aprendizaje por observación de modelos y del éxito que logran otros delinquiendo."
-    },
-    {
-      "q": "¿Según el manual, para Bandura la prisión actúa como un castigo inmediato y seguro que pesa más que el beneficio del delito?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Compara el refuerzo inmediato del delito con el castigo de la prisión.",
-      "explanation": "El manual indica que la prisión se percibe como un castigo demorado e incierto, que influye menos que el refuerzo inmediato del dinero o el poder."
-    },
-    {
-      "q": "¿Afirma el manual que el esquema del aprendizaje vicario de Bandura relaciona la conducta con factores personales y factores ambientales?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda los elementos que aparecen en la figura del modelo.",
-      "explanation": "El esquema que recoge el manual sitúa la conducta en relación con factores personales y factores ambientales."
-    },
-    {
-      "q": "¿Sostiene el manual que Bandura agrupa los mecanismos de desconexión moral en cuatro niveles de actuación?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en conducta, responsabilidad, consecuencias y víctima.",
-      "explanation": "El manual agrupa los mecanismos de desconexión moral en cuatro niveles: sobre la conducta, la responsabilidad, las consecuencias y la víctima."
-    },
-    {
-      "q": "¿Según el manual, la justificación moral consiste en usar un lenguaje suave para enmascarar la crueldad?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Distingue la justificación moral del etiquetado eufemístico.",
-      "explanation": "Para el manual, la justificación moral presenta el delito como si sirviera a un propósito digno; el lenguaje suave que enmascara la crueldad es el etiquetado eufemístico."
-    },
-    {
-      "q": "¿Afirma el manual que hablar de «limpiar la zona» en lugar de «matar» es un ejemplo de comparación paliativa?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en qué mecanismo se basa en el uso del lenguaje.",
-      "explanation": "El manual pone ese ejemplo para ilustrar el etiquetado eufemístico, no la comparación paliativa."
-    },
-    {
-      "q": "¿Qué mecanismo de desconexión moral ilustra la frase «¿Qué es mi pequeño robo comparado con lo que roban los políticos?», según el manual?",
-      "options": [
-        "Difusión de la responsabilidad.",
-        "Comparación paliativa.",
-        "Deshumanización."
-      ],
-      "correct": 1,
-      "hint": "Se compara el propio delito con otro mucho más grave.",
-      "explanation": "El manual usa esa frase como ejemplo de comparación paliativa, que hace parecer insignificante el propio delito frente a uno más grave."
-    },
-    {
-      "q": "¿Sostiene el manual que «Me obligaron a hacerlo» ejemplifica el desplazamiento de la responsabilidad?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en quién se presenta como víctima de las órdenes de otros.",
-      "explanation": "Según el manual, en el desplazamiento de la responsabilidad la persona se ve como víctima de las circunstancias o de órdenes ajenas, como en ese ejemplo."
-    },
-    {
-      "q": "¿Según el manual, la difusión de la responsabilidad se produce cuando el delito se comete en grupo y la culpa se reparte hasta que nadie se siente responsable?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el ejemplo del golpe mortal.",
-      "explanation": "El manual explica la difusión de la responsabilidad con el ejemplo de un delito en grupo en el que nadie se siente responsable del golpe mortal."
-    },
-    {
-      "q": "¿Afirma el manual que la distorsión de las consecuencias pertenece al nivel de actuación sobre la víctima?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en la pregunta «¿Realmente fue para tanto?».",
-      "explanation": "El manual sitúa la distorsión de las consecuencias en el nivel sobre las consecuencias; el nivel sobre la víctima incluye la deshumanización y la atribución de culpa."
-    },
-    {
-      "q": "¿Sostiene el manual que la deshumanización despoja a la víctima de sus cualidades humanas para que no genere empatía?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el ejemplo de tratar a la víctima como «una cosa».",
-      "explanation": "Según el manual, la deshumanización consiste en despojar a la víctima de sus cualidades humanas para no sentir empatía."
-    },
-    {
-      "q": "¿Según el manual, «Si dejas la puerta abierta, es normal que te roben» es un ejemplo de atribución de la culpa a la víctima?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en el mecanismo por el que la víctima «se lo buscó».",
-      "explanation": "El manual incluye esa frase como ejemplo de atribución de la culpa a la víctima."
-    },
-    {
-      "q": "¿Indica el manual qué porcentaje de internos utiliza mecanismos de desconexión moral?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto aporta datos de prevalencia.",
-      "explanation": "El manual describe los mecanismos y su utilidad terapéutica, pero no aporta ningún porcentaje de uso."
-    },
-    {
-      "q": "¿Afirma el manual que la teoría de la personalidad de Eysenck es una de las de mayor respaldo empírico en el ámbito penitenciario?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la «base» biológica que complementa a Bandura.",
-      "explanation": "El manual presenta la teoría de Eysenck como una de las de mayor respaldo empírico en el ámbito penitenciario."
-    },
-    {
-      "q": "¿Sostiene el manual que los sujetos con alta extraversión tienen un sistema de activación cortical alto?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda el término hipoactivación.",
-      "explanation": "Según el manual, los sujetos con alta extraversión tienen una activación cortical baja (hipoactivación), por lo que buscan sensaciones externas."
-    },
-    {
-      "q": "¿Según el manual, los sujetos con alta extraversión presentan baja capacidad de condicionamiento y les cuesta aprender las normas sociales a través del castigo?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en lo más importante para el psicólogo de esta dimensión.",
-      "explanation": "El manual destaca que la alta extraversión implica baja capacidad de condicionamiento, de modo que cuesta más aprender las normas mediante el castigo."
-    },
-    {
-      "q": "¿Afirma el manual que el neuroticismo refleja la estabilidad emocional del sujeto?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en el polo de la dimensión que se asocia al riesgo.",
-      "explanation": "El manual define el neuroticismo como reflejo de la inestabilidad emocional, que actúa como amplificador de los hábitos conductuales."
-    },
-    {
-      "q": "¿Sostiene el manual que el neuroticismo es el rasgo más predictivo del delito violento?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda cuál de las tres dimensiones incluye frialdad y crueldad.",
-      "explanation": "Según el manual, el rasgo más predictivo del delito violento es el psicoticismo, no el neuroticismo."
-    },
-    {
-      "q": "Según el manual, ¿qué incluye la dimensión de psicoticismo de Eysenck?",
-      "options": [
-        "Frialdad afectiva, falta de empatía, crueldad y búsqueda de sensaciones sin medir el riesgo.",
-        "Inestabilidad emocional que amplifica los hábitos conductuales.",
-        "Hipoactivación cortical y necesidad de estimulación social constante."
-      ],
-      "correct": 0,
-      "hint": "Es la dimensión más vinculada al delito violento.",
-      "explanation": "El manual describe el psicoticismo como frialdad afectiva, falta de empatía, crueldad y búsqueda de sensaciones sin medir el riesgo."
-    },
-    {
-      "q": "¿Afirma el manual que los estudios de Eysenck sugieren que muchos delincuentes tienen un sistema nervioso «subexcitado»?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en por qué necesitarían estímulos más intensos.",
-      "explanation": "Según el manual, Eysenck sugiere que muchos delincuentes tienen un sistema nervioso subexcitado y necesitan estímulos más intensos, como el riesgo de un robo."
-    },
-    {
-      "q": "¿Según el manual, los individuos con altos niveles de psicopatía presentan menor riesgo de reincidencia delictiva y violenta?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda lo que han demostrado Hare y Garrido.",
-      "explanation": "El manual recoge que numerosas investigaciones han demostrado que la psicopatía elevada implica un mayor riesgo de reincidencia delictiva y violenta."
-    },
-    {
-      "q": "¿Sostiene el manual que el mayor riesgo de reincidencia asociado a la psicopatía se atribuye a la desinhibición y a la falta de aprendizaje por castigo?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en los dos rasgos que cita Castilla Sánchez.",
-      "explanation": "Según el manual, este incremento se atribuye sobre todo a los rasgos de desinhibición y a la falta de aprendizaje por castigo."
-    },
-    {
-      "q": "¿Precisa el manual cuántas zonas concéntricas componen el modelo de Burgess?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto da un número de zonas o habla en general.",
-      "explanation": "El manual solo dice que las ciudades se expanden del centro a la periferia en diferentes zonas, sin indicar cuántas."
-    },
-    {
-      "q": "¿Sostiene el manual que el modelo de zonas concéntricas se debe a Albert Cohen?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda qué investigador de la Escuela de Chicago lo desarrolló.",
-      "explanation": "El manual atribuye el modelo de zonas concéntricas a Ernest Burgess, de la Escuela de Chicago; Cohen es autor de la teoría de la subcultura delincuente."
-    },
-    {
-      "q": "¿Según el manual, en el modelo de Burgess las zonas periféricas presentaban mayores niveles de delincuencia?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en las zonas de transición.",
-      "explanation": "El manual indica que las áreas más cercanas al centro urbano, las zonas de transición, eran las que presentaban más delincuencia."
-    },
-    {
-      "q": "¿Afirma el manual que las zonas de transición se caracterizaban por pobreza, alta movilidad residencial, diversidad cultural y debilidad de las instituciones sociales?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Repasa los rasgos de estas zonas.",
-      "explanation": "El manual describe las zonas de transición por la pobreza y precariedad, la movilidad residencial, el deterioro urbano, la diversidad cultural y étnica y la debilidad institucional."
-    },
-    {
-      "q": "¿Sostiene el manual que la teoría de la desorganización social fue formulada por Park y Burgess?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda la pareja de autores que parte de estos estudios.",
-      "explanation": "Según el manual, la teoría de la desorganización social la formularon Shaw y McKay."
-    },
-    {
-      "q": "¿Según el manual, la teoría de la desorganización social sostiene que el delito depende también del contexto social y no solo de las características individuales?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en el papel de la familia, la escuela y las organizaciones comunitarias.",
-      "explanation": "El manual explica que, para esta teoría, la delincuencia es más frecuente donde las instituciones sociales son débiles, de modo que el contexto también cuenta."
-    },
-    {
-      "q": "¿Indica el manual las tasas de delincuencia registradas en cada zona de Chicago?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si se ofrecen cifras por zonas.",
-      "explanation": "El manual solo dice que las zonas de transición presentaban mayores niveles de delincuencia, sin dar tasas concretas."
-    },
-    {
-      "q": "¿Afirma el manual que Cohen desarrolló la teoría de la subcultura delincuente para explicar la delincuencia juvenil?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en el grupo de edad al que se refiere su teoría.",
-      "explanation": "El manual indica que Albert Cohen desarrolló esta teoría para explicar la delincuencia juvenil."
-    },
-    {
-      "q": "¿Sostiene el manual que, según Cohen, muchos jóvenes desfavorecidos sienten frustración al no poder alcanzar el éxito social por medios convencionales?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el origen de las subculturas alternativas.",
-      "explanation": "Según el manual, esa frustración lleva a algunos jóvenes a crear subculturas en las que el delito aporta reconocimiento, estatus y aceptación."
-    },
-    {
-      "q": "Según el manual, ¿qué autores desarrollaron la teoría del etiquetamiento?",
-      "options": [
-        "Clifford Shaw y Henry McKay.",
-        "Howard Becker y Edwin Lemert.",
-        "Donald Andrews y James Bonta."
-      ],
-      "correct": 1,
-      "hint": "Uno de ellos distinguió entre desviación primaria y secundaria.",
-      "explanation": "El manual atribuye la teoría del etiquetamiento a autores como Howard Becker y Edwin Lemert."
-    },
-    {
-      "q": "¿Según el manual, la teoría del etiquetamiento sostiene que el comportamiento delictivo depende únicamente del acto cometido?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en el papel de la reacción social.",
-      "explanation": "El manual explica que, para esta teoría, el delito depende también de la reacción social, que puede llevar a interiorizar la etiqueta de delincuente."
-    },
-    {
-      "q": "¿Afirma el manual que la desviación secundaria aparece cuando el individuo asume la etiqueta de delincuente y reorganiza su identidad en torno a ella?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Distingue las conductas ocasionales de la identidad delictiva.",
-      "explanation": "Según el manual, Lemert distingue la desviación primaria, ocasional, de la secundaria, en la que la persona reorganiza su identidad en torno a la etiqueta."
-    },
-    {
-      "q": "¿Sostiene el manual que los factores de riesgo estáticos son eventos del pasado que no pueden ser modificados?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en lo que pertenece al pasado inalterable del interno.",
-      "explanation": "La tabla del manual define los factores estáticos como eventos del pasado que no pueden modificarse."
-    },
-    {
-      "q": "¿Según el manual, los factores estáticos son los objetivos directos del tratamiento psicológico?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda qué función cumplen los estáticos y cuál los dinámicos.",
-      "explanation": "El manual indica que los estáticos sirven para predecir la probabilidad de reincidencia, mientras que los dinámicos son los objetivos directos del tratamiento."
-    },
-    {
-      "q": "¿Afirma el manual que la gestión de la ira es un ejemplo de factor de riesgo estático?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en si se puede trabajar en terapia.",
-      "explanation": "En la tabla del manual, la gestión de la ira aparece entre los factores dinámicos, junto con el consumo de sustancias o las distorsiones cognitivas."
-    },
-    {
-      "q": "¿Sostiene el manual que los factores dinámicos son fluctuantes y pueden mejorar con terapia o empeorar por crisis personales?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda la fila de estabilidad de la tabla.",
-      "explanation": "El manual describe los factores dinámicos como fluctuantes: mejoran con terapia o empeoran con crisis personales."
-    },
-    {
-      "q": "¿Según el manual, el peso de los factores estáticos en el riesgo puede llegar a desaparecer con el tiempo?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en el carácter permanente de estos factores.",
-      "explanation": "El manual señala que los factores estáticos son permanentes y que su peso en el riesgo nunca baja de cierto nivel."
-    },
-    {
-      "q": "¿Afirma el manual que el modelo del Triple Riesgo Delictivo fue propuesto por Santiago Redondo (2008)?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la referencia de la psicología criminal española actual.",
-      "explanation": "El manual atribuye el modelo TRD a Santiago Redondo (2008) y lo considera la referencia en la psicología criminal española."
-    },
-    {
-      "q": "Según el modelo TRD, tal como lo recoge el manual, ¿a qué fuente de riesgo corresponden la pobreza, la desestructuración familiar y la falta de empleo?",
-      "options": [
-        "Riesgos personales.",
-        "Oportunidades delictivas.",
-        "Carencias en el apoyo social."
-      ],
-      "correct": 2,
-      "hint": "No son rasgos del individuo ni características del lugar del delito.",
-      "explanation": "El manual incluye la pobreza, la desestructuración familiar y la falta de empleo en las carencias en el apoyo social."
-    },
-    {
-      "q": "¿Sostiene el manual que, según el TRD, una persona con muchos riesgos personales delinquirá siempre?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en el papel del apoyo social y de las oportunidades.",
-      "explanation": "El manual destaca que, según el TRD, alguien con muchos riesgos personales puede no delinquir nunca si tiene mucho apoyo social y pocas oportunidades delictivas."
-    },
-    {
-      "q": "¿Según el manual, la presencia de víctimas vulnerables forma parte de las oportunidades delictivas del modelo TRD?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en entornos donde el delito es fácil de ejecutar.",
-      "explanation": "El manual incluye en las oportunidades delictivas la presencia de víctimas vulnerables y los entornos donde delinquir resulta fácil."
-    },
-    {
-      "q": "¿Afirma el manual que, según Ross y Fabiano (1985), el delincuente sufre un retraso en habilidades sociales?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el modelo sobre el pensamiento prosocial.",
-      "explanation": "El manual explica que el modelo de Ross y Fabiano defiende que el delincuente presenta un retraso en habilidades sociales."
-    },
-    {
-      "q": "¿Sostiene el manual que la rigidez cognitiva lleva al delincuente a ver numerosas alternativas ante un problema?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda el ejemplo de quien quiere dinero y no lo tiene.",
-      "explanation": "Según el manual, la rigidez cognitiva dificulta ver alternativas: si se quiere dinero y no se tiene, solo se ve la opción de robar."
-    },
-    {
-      "q": "¿Según el manual, el egocentrismo descrito por Ross y Fabiano es la incapacidad para ponerse en el lugar de la víctima?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en la capacidad de entender el dolor ajeno.",
-      "explanation": "El manual define el egocentrismo como la incapacidad de ponerse en el lugar de la víctima, por no haber desarrollado la capacidad de entender el dolor ajeno."
-    },
-    {
-      "q": "¿Indica el manual cuántas sesiones dura el programa de pensamiento prosocial de Ross y Fabiano?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 2,
-      "hint": "Comprueba si el texto describe un programa concreto con su duración.",
-      "explanation": "El manual solo describe el modelo teórico de Ross y Fabiano y sus déficits, sin hablar de sesiones."
-    },
-    {
-      "q": "¿Afirma el manual que el modelo biopsicosocial incluye el desarrollo moral entre los factores psicológicos?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Repasa los ejemplos de factores psicológicos del modelo.",
-      "explanation": "El manual cita como factores psicológicos los rasgos de personalidad, las habilidades cognitivas y el desarrollo moral."
-    },
-    {
-      "q": "¿Sostiene el manual que el modelo riesgo-necesidad-responsividad fue desarrollado por Santiago Redondo?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Recuerda los autores asociados al RNR.",
-      "explanation": "Según el manual, el modelo RNR fue desarrollado por Andrews y Bonta (2006); Redondo es el autor del TRD."
-    },
-    {
-      "q": "¿Según el manual, el modelo RNR, igual que Lombroso, concibe al delincuente como un ser biológicamente determinado?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en la capacidad en la que se centra el RNR.",
-      "explanation": "El manual contrapone el RNR al atavismo de Lombroso: el RNR se centra en la capacidad de cambio del individuo."
-    },
-    {
-      "q": "¿Afirma el manual que, según el principio de riesgo, aplicar intervenciones intensivas a sujetos de bajo riesgo puede resultar contraproducente?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Piensa en lo que ocurre al mezclarlos con perfiles más antisociales.",
-      "explanation": "El manual explica que las intervenciones intensivas deben reservarse al alto riesgo, ya que en sujetos de bajo riesgo pueden aumentar la probabilidad de delinquir."
-    },
-    {
-      "q": "¿Qué pregunta responde el principio de necesidad del modelo RNR, según el manual?",
-      "options": [
-        "¿A quién intervenir?",
-        "¿Qué intervenir?",
-        "¿Cómo intervenir?"
-      ],
-      "correct": 1,
-      "hint": "Este principio se refiere a las necesidades criminógenas.",
-      "explanation": "El manual asocia el principio de riesgo a quién intervenir, el de necesidad a qué intervenir y el de responsividad a cómo intervenir."
-    },
-    {
-      "q": "¿Sostiene el manual que Andrews y Bonta destacaron como más críticos los cuatro primeros de los «ocho grandes» factores?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda cuántos factores se consideran los más críticos.",
-      "explanation": "Según el manual, Andrews y Bonta identificaron ocho grandes factores y destacaron los cuatro primeros como los más críticos."
-    },
-    {
-      "q": "¿Según el manual, el abuso de sustancias es el primero de los «ocho grandes» factores de Andrews y Bonta?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en el único factor estático de la lista.",
-      "explanation": "El manual sitúa en primer lugar la historia de conducta antisocial; el abuso de sustancias es el octavo."
-    },
-    {
-      "q": "¿Afirma el manual que, según la responsividad general, las intervenciones más eficaces son las de tipo psicodinámico?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 1,
-      "hint": "Piensa en el enfoque que enseña nuevas formas de razonamiento y control de impulsos.",
-      "explanation": "Según el manual, la responsividad general establece que las intervenciones más eficaces son las cognitivo-conductuales."
-    },
-    {
-      "q": "Según el manual, ¿a qué responderá mejor un preso con razonamiento moral preconvencional?",
-      "options": [
-        "A metas tangibles y refuerzos directos.",
-        "A un discurso sobre la ética universal.",
-        "A la reflexión sobre los derechos humanos."
-      ],
-      "correct": 0,
-      "hint": "Recuerda en qué se basan las decisiones en el nivel preconvencional.",
-      "explanation": "El manual pone este ejemplo de responsividad específica: el preso preconvencional no responderá a la ética universal, sino a metas tangibles y refuerzos directos."
-    },
-    {
-      "q": "¿Sostiene el manual que un interno con un riesgo estático muy alto puede reducir considerablemente su riesgo global si mejoran sus factores dinámicos?",
-      "options": [
-        "Es una afirmación totalmente verdadera.",
-        "Es una afirmación totalmente falsa.",
-        "No se puede determinar con el texto."
-      ],
-      "correct": 0,
-      "hint": "Recuerda el ejemplo del interno con diez robos anteriores.",
-      "explanation": "El manual explica que, aunque el riesgo estático sea alto, mejorar los factores dinámicos, como dejar las drogas o aprender un oficio, reduce mucho el riesgo global."
-    }
-  ],
-  "trainer": [
-    {
-      "q": "¿Cuál es, según la introducción del tema, el papel del psicólogo penitenciario ante la conducta delictiva?",
-      "model": "El manual plantea por qué una persona decide vulnerar la norma social, cuestión abordada desde la biología, la sociología y la psicología. No se busca una fórmula mágica que explique todo delito, sino comprender los mecanismos que mantienen una trayectoria delictiva, entendida como resultado de una compleja interacción de factores. El psicólogo no juzga el hecho, sino que analiza el proceso. Los modelos teóricos son un mapa: si sabemos cómo se construyó la conducta delictiva, sabremos cómo ayudar al interno a deconstruirla.",
-      "keywords": [
-        "norma social",
-        "interacción de factores",
-        "analizar el proceso",
-        "mapa",
-        "deconstruir"
-      ]
-    },
-    {
-      "q": "Explique la teoría del delincuente nato de Lombroso y su tesis del atavismo.",
-      "model": "Cesare Lombroso, criminólogo italiano del siglo XIX, desarrolló la teoría del delincuente nato. Sostenía que algunos individuos presentaban características físicas particulares, como ciertos rasgos craneales o faciales, que reflejaban una regresión evolutiva y los predisponían al delito, diferenciándolos de las personas normales. Su tesis central es el atavismo: el criminoso atávico sería un hombre menos civilizado que sus contemporáneos, un ser subdesarrollado y un salto atrás genético hacia un estado primitivo o salvaje.",
-      "keywords": [
-        "Lombroso",
-        "delincuente nato",
-        "rasgos craneales",
-        "atavismo",
-        "salto atrás"
-      ]
-    },
-    {
-      "q": "¿Cómo entiende el manual hoy la influencia de los factores biológicos en el delito?",
-      "model": "Actualmente, la investigación biológica estudia factores genéticos, neurobiológicos y hormonales que pueden influir en la impulsividad, la agresividad o la búsqueda de sensaciones. Sin embargo, el delito no es fruto de una sola causa, ni solo ambiental ni solo genética, sino de un modelo multifactorial en el que se acumulan factores de riesgo. Los antecedentes familiares genéticos ilustran cómo la biología puede predisponer al delito. La clave es la palabra predisponer: la predisposición biológica se activa o no según el entorno.",
-      "keywords": [
-        "factores genéticos",
-        "multifactorial",
-        "antecedentes familiares",
-        "predisponer",
-        "entorno"
-      ]
-    },
-    {
-      "q": "Explique la hipótesis de la frustración-agresión y su utilidad en criminología.",
-      "model": "Formulada por Dollard et al. (1939), la hipótesis postula que la agresión es siempre consecuencia de la frustración, entendida como la interferencia en la obtención de una meta valorada. La frustración genera una activación emocional que busca alivio mediante el acto agresivo, dirigido al agente causante o, por desplazamiento, a objetivos sustitutivos. En criminología resulta fundamental para analizar cómo las privaciones estructurales, como la pobreza o la falta de oportunidades, actúan como catalizadores de la conducta desviada.",
-      "keywords": [
-        "Dollard",
-        "frustración",
-        "meta",
-        "desplazamiento",
-        "privaciones estructurales"
-      ]
-    },
-    {
-      "q": "Describa los niveles de desarrollo moral de Kohlberg y su relación con el comportamiento.",
-      "model": "Kohlberg planteó que el razonamiento moral evoluciona a lo largo del desarrollo mediante etapas, y que el comportamiento moral depende del nivel alcanzado. Distinguió tres niveles. En el preconvencional, las decisiones se basan en evitar castigos u obtener recompensas. En el convencional, la persona interioriza las normas sociales y valora cumplir las reglas. En el postconvencional, el comportamiento se guía por principios éticos universales, como la justicia o los derechos humanos. Este nivel moral también se considera en la responsividad específica del modelo RNR.",
-      "keywords": [
-        "razonamiento moral",
-        "preconvencional",
-        "convencional",
-        "postconvencional",
-        "principios éticos"
-      ]
-    },
-    {
-      "q": "Explique el modelo de aprendizaje vicario de Bandura aplicado al delito.",
-      "model": "Desde el aprendizaje social, el delito no es una enfermedad, sino una conducta aprendida, imitada y reforzada; el interno no está enfermo, sino que ha procesado mal su entorno. Bandura defiende el aprendizaje por observación de modelos y del éxito que otros logran delinquiendo. La conducta criminal se refuerza por el beneficio inmediato que proporciona, como el dinero o el poder, mientras que la prisión se percibe como un castigo demorado e incierto, por lo que influye menos que ese refuerzo inmediato.",
-      "keywords": [
-        "aprendizaje vicario",
-        "observación de modelos",
-        "refuerzo inmediato",
-        "castigo demorado",
-        "conducta aprendida"
-      ]
-    },
-    {
-      "q": "Describa los mecanismos de desconexión moral que actúan sobre la conducta y sobre la responsabilidad.",
-      "model": "Bandura señala que la mayoría tenemos principios morales que impiden dañar a otros, pero quienes delinquen usan estrategias cognitivas para silenciar su conciencia y evitar la autocensura. Sobre la conducta actúan la justificación moral, que presenta el delito como un propósito digno; el etiquetado eufemístico, que usa lenguaje suave para enmascarar la crueldad; y la comparación paliativa, que contrasta el delito con otro más grave. Sobre la responsabilidad actúan el desplazamiento, sentirse víctima de otros, y la difusión, repartir la culpa en el grupo.",
-      "keywords": [
-        "autocensura",
-        "justificación moral",
-        "etiquetado eufemístico",
-        "comparación paliativa",
-        "difusión de la responsabilidad"
-      ]
-    },
-    {
-      "q": "¿Qué mecanismos de desconexión moral actúan sobre las consecuencias y la víctima, y qué utilidad tienen para el psicólogo?",
-      "model": "Sobre las consecuencias, respondiendo a si realmente fue para tanto, actúa la distorsión de las consecuencias, que minimiza o ignora el daño causado, por ejemplo pensando que el seguro pagará lo robado. Sobre la víctima actúan la deshumanización, que la despoja de cualidades humanas para no sentir empatía, y la atribución de la culpa a la víctima, que se convence de que se lo buscó. Detectar y desmontar estos mecanismos puede ser el punto de partida para que el interno asuma su responsabilidad.",
-      "keywords": [
-        "distorsión de las consecuencias",
-        "deshumanización",
-        "atribución de la culpa",
-        "empatía",
-        "responsabilidad"
-      ]
-    },
-    {
-      "q": "Explique las tres dimensiones de personalidad de Eysenck y su relación con la conducta antisocial.",
-      "model": "Eysenck, con gran respaldo empírico en el ámbito penitenciario, explica la conducta antisocial con tres dimensiones biológicas. La extraversión alta implica hipoactivación cortical, búsqueda constante de sensaciones y baja capacidad de condicionamiento, por lo que cuesta aprender normas mediante el castigo. El neuroticismo refleja inestabilidad emocional y amplifica los hábitos conductuales, incluidos los antisociales. El psicoticismo, el rasgo más predictivo del delito violento, incluye frialdad afectiva, falta de empatía, crueldad y búsqueda de sensaciones sin medir el riesgo.",
-      "keywords": [
-        "extraversión",
-        "condicionamiento",
-        "neuroticismo",
-        "psicoticismo",
-        "hipoactivación"
-      ]
-    },
-    {
-      "q": "¿Qué relación establece el manual entre subexcitación, psicopatía y reincidencia?",
-      "model": "Los estudios de Eysenck sugieren que muchos delincuentes tienen un sistema nervioso subexcitado y necesitan estímulos mucho más intensos, como el riesgo de un robo, para sentir lo que otros sienten con una película de acción. Esto lleva a cuestionar un sistema basado solo en la privación de libertad. Además, ciertos rasgos se relacionan con el trastorno antisocial de la personalidad o la psicopatía, que según Hare y Garrido implica mayor riesgo de reincidencia, atribuido a la desinhibición y a la falta de aprendizaje por castigo.",
-      "keywords": [
-        "subexcitado",
-        "estímulos intensos",
-        "psicopatía",
-        "reincidencia",
-        "desinhibición"
-      ]
-    },
-    {
-      "q": "Explique las aportaciones de la Escuela de Chicago y la teoría de la desorganización social.",
-      "model": "A principios del siglo XX, investigadores de la Escuela de Chicago como Park, Burgess, Shaw y McKay estudiaron la relación entre desarrollo urbano y delincuencia. Burgess propuso el modelo de zonas concéntricas: las ciudades se expanden del centro a la periferia y las zonas de transición, cercanas al centro, presentan más delincuencia por su pobreza, movilidad residencial, deterioro, diversidad y debilidad institucional. Shaw y McKay formularon la teoría de la desorganización social: el delito abunda donde familia, escuela y comunidad son débiles.",
-      "keywords": [
-        "Escuela de Chicago",
-        "zonas concéntricas",
-        "zonas de transición",
-        "desorganización social",
-        "instituciones sociales"
-      ]
-    },
-    {
-      "q": "Compare la teoría de la subcultura delincuente de Cohen con la teoría del etiquetamiento.",
-      "model": "Cohen explica la delincuencia juvenil por la frustración de jóvenes de clases desfavorecidas que no pueden alcanzar el éxito por medios convencionales; algunos crean subculturas alternativas donde el delito aporta reconocimiento, estatus y aceptación. La teoría del etiquetamiento, de Becker y Lemert, sostiene que el delito depende también de la reacción social: quien es etiquetado como delincuente puede interiorizar esa etiqueta. Lemert distingue la desviación primaria, ocasional, de la secundaria, en la que la persona reorganiza su identidad en torno a la etiqueta.",
-      "keywords": [
-        "Cohen",
-        "subcultura",
-        "etiquetamiento",
-        "reacción social",
-        "desviación secundaria"
-      ]
-    },
-    {
-      "q": "Diferencie los factores de riesgo estáticos y dinámicos según la tabla del manual.",
-      "model": "Los factores estáticos son eventos del pasado que no pueden modificarse, como la edad del primer arresto, el historial delictivo, la tipología del delito o haber sufrido abusos en la infancia. Sirven para predecir la probabilidad de reincidencia y son permanentes: su peso nunca baja de cierto nivel. Los dinámicos o necesidades criminógenas son aspectos de la vida y personalidad que pueden cambiar, como el consumo de sustancias, la impulsividad, la gestión de la ira o el grupo de pares. Son fluctuantes y constituyen los objetivos directos del tratamiento.",
-      "keywords": [
-        "factores estáticos",
-        "factores dinámicos",
-        "necesidades criminógenas",
-        "reincidencia",
-        "tratamiento"
-      ]
-    },
-    {
-      "q": "Explique el modelo del Triple Riesgo Delictivo de Santiago Redondo.",
-      "model": "El modelo TRD, propuesto por Santiago Redondo (2008), es la referencia de la psicología criminal española actual. Organiza el riesgo en tres fuentes: riesgos personales, como rasgos neuróticos de personalidad, baja empatía e impulsividad; carencias en el apoyo social, como pobreza, desestructuración familiar y falta de empleo; y oportunidades delictivas, como víctimas vulnerables o entornos donde delinquir es fácil. El modelo muestra que una persona con muchos riesgos personales puede no delinquir nunca si tiene gran apoyo social y pocas oportunidades delictivas.",
-      "keywords": [
-        "Redondo",
-        "riesgos personales",
-        "apoyo social",
-        "oportunidades delictivas",
-        "impulsividad"
-      ]
-    },
-    {
-      "q": "¿Cómo se aplica el modelo cognitivo-conductual en prisión y qué déficits describen Ross y Fabiano?",
-      "model": "El modelo cognitivo-conductual atiende a los déficits en el pensamiento prosocial, como baja flexibilidad cognitiva, falta de empatía y baja tolerancia a la frustración, y a las distorsiones cognitivas con las que el delincuente justifica su conducta. Ross y Fabiano (1985) sostienen que el delincuente tiene un retraso en habilidades sociales que se manifiesta en pensamiento impulsivo, que busca gratificación inmediata; rigidez cognitiva, que impide ver alternativas; egocentrismo, que impide ponerse en el lugar de la víctima; y razonamiento moral bajo o premoral.",
-      "keywords": [
-        "pensamiento prosocial",
-        "distorsiones cognitivas",
-        "pensamiento impulsivo",
-        "rigidez cognitiva",
-        "egocentrismo"
-      ]
-    },
-    {
-      "q": "Explique los tres principios del modelo riesgo-necesidad-responsividad de Andrews y Bonta.",
-      "model": "El RNR, el marco más estudiado de la criminología aplicada, se centra en la capacidad de cambio. El principio de riesgo responde a quién intervenir: la intensidad del tratamiento debe ser proporcional al riesgo de reincidencia, y tratar intensivamente a sujetos de bajo riesgo puede ser contraproducente. El de necesidad responde a qué intervenir: las necesidades criminógenas, los ocho grandes factores. El de responsividad responde a cómo: en general, con intervenciones cognitivo-conductuales y, en lo específico, adaptando el tratamiento a inteligencia, desarrollo moral, cultura, género y motivación.",
-      "keywords": [
-        "principio de riesgo",
-        "necesidades criminógenas",
-        "ocho grandes",
-        "responsividad",
-        "cognitivo-conductual"
-      ]
-    }
-  ],
-  "flashcards": [
-    {
-      "cat": "Etiología del delito: introducción",
-      "q": "¿Cuál es la labor del psicólogo penitenciario ante el delito?",
-      "a": "No juzgar el hecho, sino analizar el proceso.",
-      "page": 46
-    },
-    {
-      "cat": "Etiología del delito: introducción",
-      "q": "¿Qué metáfora usa el manual sobre el delito?",
-      "a": "El delito es un síntoma; la teoría psicológica ayuda a comprender la enfermedad subyacente.",
-      "page": 46
-    },
-    {
-      "cat": "5.1. Modelos biológicos y neuropsicológicos",
-      "q": "¿Qué teoría desarrolló Lombroso?",
-      "a": "La teoría del delincuente nato.",
-      "page": 47
-    },
-    {
-      "cat": "5.1. Modelos biológicos y neuropsicológicos",
-      "q": "¿Qué es el atavismo de Lombroso?",
-      "a": "La idea de que el criminal es un ser menos civilizado, un salto atrás genético hacia un estado primitivo.",
-      "page": 47
-    },
-    {
-      "cat": "5.1. Modelos biológicos y neuropsicológicos",
-      "q": "¿Qué estudia hoy la investigación biológica sobre el delito?",
-      "a": "Factores genéticos, neurobiológicos y hormonales que influyen en impulsividad, agresividad o búsqueda de sensaciones.",
-      "page": 47
-    },
-    {
-      "cat": "5.1. Modelos biológicos y neuropsicológicos",
-      "q": "¿Por qué es clave la palabra «predisponer»?",
-      "a": "Porque no hay causa única: la predisposición biológica se activa o no según el entorno.",
-      "page": 47
-    },
-    {
-      "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
-      "q": "¿Qué postula la hipótesis de frustración-agresión (Dollard et al., 1939)?",
-      "a": "Que la agresión es siempre consecuencia de la frustración, es decir, de la interferencia en una meta valorada.",
-      "page": 47
-    },
-    {
-      "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
-      "q": "¿Qué es el desplazamiento en la frustración-agresión?",
-      "a": "Dirigir la agresión hacia objetivos sustitutivos en lugar del agente causante.",
-      "page": 47
-    },
-    {
-      "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
-      "q": "¿En qué se basa el nivel preconvencional de Kohlberg?",
-      "a": "En evitar castigos u obtener recompensas.",
-      "page": 48
-    },
-    {
-      "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
-      "q": "¿En qué se basa el nivel postconvencional de Kohlberg?",
-      "a": "En principios éticos universales, como la justicia o los derechos humanos.",
-      "page": 48
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Cómo entiende el delito el aprendizaje social?",
-      "a": "Como una conducta aprendida, imitada y reforzada, no como una enfermedad.",
-      "page": 48
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Por qué la prisión influye poco según Bandura?",
-      "a": "Porque es un castigo demorado e incierto frente al refuerzo inmediato del delito.",
-      "page": 48
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Qué son los mecanismos de desconexión moral?",
-      "a": "Estrategias cognitivas para silenciar la conciencia y evitar la autocensura.",
-      "page": 48
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Qué es el etiquetado eufemístico?",
-      "a": "Usar un lenguaje suave para enmascarar la crueldad, como decir «limpiar la zona» en vez de «matar».",
-      "page": 49
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Qué es la difusión de la responsabilidad?",
-      "a": "Repartir la culpa de un delito cometido en grupo hasta que nadie se siente responsable.",
-      "page": 49
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Qué mecanismos actúan sobre la víctima?",
-      "a": "La deshumanización y la atribución de la culpa a la víctima.",
-      "page": 49
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Qué caracteriza a la alta extraversión según Eysenck?",
-      "a": "Hipoactivación cortical, búsqueda de sensaciones y baja capacidad de condicionamiento.",
-      "page": 49
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Qué papel tiene el neuroticismo?",
-      "a": "Refleja inestabilidad emocional y amplifica los hábitos conductuales.",
-      "page": 49
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿Cuál es el rasgo más predictivo del delito violento?",
-      "a": "El psicoticismo: frialdad afectiva, falta de empatía, crueldad y búsqueda de sensaciones sin medir el riesgo.",
-      "page": 50
-    },
-    {
-      "cat": "5.2.2. El aprendizaje social y la personalidad",
-      "q": "¿A qué se atribuye la mayor reincidencia en la psicopatía?",
-      "a": "A la desinhibición y a la falta de aprendizaje por castigo.",
-      "page": 50
-    },
-    {
-      "cat": "5.2.3. Modelos sociológicos",
-      "q": "¿Qué modelo desarrolló Burgess?",
-      "a": "El de zonas concéntricas; las zonas de transición, cerca del centro, tenían más delincuencia.",
-      "page": 50
-    },
-    {
-      "cat": "5.2.3. Modelos sociológicos",
-      "q": "¿Quiénes formularon la teoría de la desorganización social?",
-      "a": "Shaw y McKay.",
-      "page": 50
-    },
-    {
-      "cat": "5.2.3. Modelos sociológicos",
-      "q": "¿Qué explica la teoría de la subcultura delincuente de Cohen?",
-      "a": "La delincuencia juvenil como respuesta a la frustración de no lograr el éxito por medios convencionales.",
-      "page": 51
-    },
-    {
-      "cat": "5.2.3. Modelos sociológicos",
-      "q": "¿Qué distingue Lemert?",
-      "a": "La desviación primaria, ocasional, y la secundaria, en la que se asume la etiqueta de delincuente.",
-      "page": 51
-    },
-    {
-      "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
-      "q": "¿Para qué sirven los factores de riesgo estáticos?",
-      "a": "Para predecir la probabilidad de reincidencia (potencial delictivo).",
-      "page": 51
-    },
-    {
-      "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
-      "q": "Cita ejemplos de factores dinámicos.",
-      "a": "Consumo de sustancias, impulsividad, valores prosociales, gestión de la ira, distorsiones cognitivas y grupo de pares.",
-      "page": 51
-    },
-    {
-      "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
-      "q": "¿Cuáles son las tres fuentes del Triple Riesgo Delictivo?",
-      "a": "Riesgos personales, carencias en el apoyo social y oportunidades delictivas.",
-      "page": 52
-    },
-    {
-      "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
-      "q": "¿Qué déficits describen Ross y Fabiano (1985)?",
-      "a": "Pensamiento impulsivo, rigidez cognitiva, egocentrismo y razonamiento moral bajo.",
-      "page": 52
-    },
-    {
-      "cat": "5.4.1. Modelo biopsicosocial",
-      "q": "¿Qué sostiene el modelo biopsicosocial?",
-      "a": "Que el delito resulta de la interacción entre factores biológicos, psicológicos y sociales.",
-      "page": 53
-    },
-    {
-      "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
-      "q": "¿Qué establece el principio de riesgo del RNR?",
-      "a": "Que la intensidad del tratamiento debe ser proporcional al riesgo de reincidencia.",
-      "page": 53
-    },
-    {
-      "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
-      "q": "¿Cuáles son los cuatro factores más críticos de Andrews y Bonta?",
-      "a": "Historia de conducta antisocial, patrón de personalidad antisocial, cogniciones antisociales y asociaciones procriminales.",
-      "page": 54
-    },
-    {
-      "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
-      "q": "¿Qué es la responsividad específica?",
-      "a": "Personalizar el tratamiento según inteligencia, desarrollo moral, cultura, género y motivación.",
-      "page": 54
-    },
-    {
-      "cat": "5.5. Aplicación práctica: el robo de un banco",
-      "q": "¿Qué ocurre si mejoran los factores dinámicos de un interno con alto riesgo estático?",
-      "a": "Su riesgo global de reincidencia disminuye de forma considerable.",
-      "page": 54
-    }
-  ]
+ "quiz": [
+  {
+   "q": "Según el manual, la labor del psicólogo penitenciario no es juzgar el hecho delictivo, sino analizar el proceso.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el papel que la introducción asigna al psicólogo.",
+   "explanation": "La introducción del capítulo señala que el psicólogo debe analizar el proceso, no juzgar el hecho."
+  },
+  {
+   "q": "El capítulo se propone encontrar una fórmula única que explique cualquier delito.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "El manual habla de una fórmula mágica para rechazarla.",
+   "explanation": "El manual aclara que no busca una fórmula mágica, sino comprender los mecanismos que mantienen la trayectoria delictiva."
+  },
+  {
+   "q": "Cesare Lombroso fue un criminólogo italiano del siglo XIX que desarrolló la teoría del delincuente nato.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Es el autor más representativo del enfoque biológico clásico.",
+   "explanation": "El manual presenta a Lombroso como criminólogo italiano del siglo XIX y autor de la teoría del delincuente nato."
+  },
+  {
+   "q": "La tesis central de Lombroso es el atavismo: el criminal sería un salto atrás hacia un estado primitivo.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la idea de regresión evolutiva.",
+   "explanation": "Para Lombroso, el criminal atávico era un ser menos civilizado, un salto atrás genético hacia lo primitivo."
+  },
+  {
+   "q": "Según el manual, los psicólogos actuales consideran que el delito obedece a una única causa genética.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Recuerda el tipo de modelo del que se habla hoy.",
+   "explanation": "Hoy se habla de un modelo multifactorial: el delito no se debe solo al ambiente ni solo a la genética."
+  },
+  {
+   "q": "El manual subraya que los factores biológicos pueden predisponer, pero no determinar por sí solos, la conducta delictiva.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "El texto resalta una palabra clave.",
+   "explanation": "La clave está en la palabra predisponer: la predisposición se activa o no según el entorno."
+  },
+  {
+   "q": "La hipótesis de la frustración-agresión fue formulada originalmente por Dollard et al. en 1939.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Es el primero de los orígenes teóricos de los modelos psicológicos.",
+   "explanation": "El manual atribuye la hipótesis a Dollard et al. (1939)."
+  },
+  {
+   "q": "Según la hipótesis de la frustración-agresión, la agresión nunca puede dirigirse hacia objetivos sustitutivos.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en el mecanismo de desplazamiento.",
+   "explanation": "La agresión puede dirigirse al causante o, por desplazamiento, a objetivos sustitutivos."
+  },
+  {
+   "q": "Kohlberg distinguió cinco niveles principales de desarrollo moral.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Cuenta los niveles que enumera el manual.",
+   "explanation": "Kohlberg distinguió tres niveles: preconvencional, convencional y postconvencional."
+  },
+  {
+   "q": "En el nivel postconvencional de Kohlberg, el comportamiento se basa en principios éticos universales.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la justicia o los derechos humanos.",
+   "explanation": "El nivel postconvencional se rige por principios universales como la justicia o los derechos humanos."
+  },
+  {
+   "q": "Desde las teorías del aprendizaje social, el delito se entiende como una enfermedad que hay que curar.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en cómo se adquiere la conducta según estas teorías.",
+   "explanation": "Para el aprendizaje social, el delito es una conducta aprendida, imitada y reforzada, no una enfermedad."
+  },
+  {
+   "q": "Según el modelo de Bandura, la prisión se percibe como un castigo demorado e incierto.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Compárala con el refuerzo que llega tras el delito.",
+   "explanation": "Por ser demorada e incierta, la prisión influye menos que el refuerzo inmediato del delito."
+  },
+  {
+   "q": "Bandura agrupa los mecanismos de desconexión moral en cuatro niveles de actuación.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en conducta, responsabilidad, consecuencias y víctima.",
+   "explanation": "Los mecanismos se agrupan en cuatro niveles: conducta, responsabilidad, consecuencias y víctima."
+  },
+  {
+   "q": "La comparación paliativa consiste en emplear un lenguaje suave para enmascarar la crueldad.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Ese mecanismo tiene otro nombre.",
+   "explanation": "Usar un lenguaje suave es el etiquetado eufemístico; la comparación paliativa contrasta el delito con otro más grave."
+  },
+  {
+   "q": "La difusión de la responsabilidad aparece especialmente cuando el delito se comete en grupo.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en cómo se reparte la culpa.",
+   "explanation": "En el delito grupal la culpa se reparte hasta que nadie se siente responsable."
+  },
+  {
+   "q": "Para Eysenck, los sujetos con alta extraversión presentan un sistema de activación cortical alto.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en por qué buscan sensaciones externas.",
+   "explanation": "Los extravertidos tienen una activación cortical baja (hipoactivación) y por eso buscan estimulación."
+  },
+  {
+   "q": "Según Eysenck, un nivel alto de neuroticismo actúa como amplificador de los hábitos conductuales.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Si hay hábitos antisociales, los hace más intensos.",
+   "explanation": "El neuroticismo intensifica y hace más frecuentes los hábitos existentes, incluidos los antisociales."
+  },
+  {
+   "q": "Para Eysenck, el psicoticismo es el rasgo más predictivo del delito violento.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Incluye frialdad afectiva y crueldad.",
+   "explanation": "El manual presenta el psicoticismo como el rasgo más predictivo del delito violento."
+  },
+  {
+   "q": "Según el manual, las personas con altos niveles de psicopatía presentan un menor riesgo de reincidencia.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en la desinhibición y el aprendizaje por castigo.",
+   "explanation": "Numerosas investigaciones muestran un mayor riesgo de reincidencia delictiva y violenta en la psicopatía."
+  },
+  {
+   "q": "Burgess desarrolló el modelo de zonas concéntricas sobre la expansión urbana.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Es uno de los investigadores de la Escuela de Chicago.",
+   "explanation": "Burgess propuso que las ciudades se expanden desde el centro hacia la periferia en zonas concéntricas."
+  },
+  {
+   "q": "En el modelo de Burgess, las zonas más alejadas del centro urbano presentaban mayores niveles de delincuencia.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Recuerda dónde se sitúan las zonas de transición.",
+   "explanation": "Las zonas con más delincuencia eran las más cercanas al centro, llamadas zonas de transición."
+  },
+  {
+   "q": "Albert Cohen desarrolló la teoría de la subcultura delincuente para explicar la delincuencia juvenil.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Piensa en jóvenes de clases desfavorecidas.",
+   "explanation": "Cohen formuló su teoría (1955) para explicar la delincuencia de los jóvenes."
+  },
+  {
+   "q": "Lemert llama desviación primaria a la que aparece cuando el individuo reorganiza su identidad en torno a la etiqueta.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Distingue entre conductas ocasionales e identidad asumida.",
+   "explanation": "Eso es la desviación secundaria; la primaria se refiere a conductas desviadas ocasionales."
+  },
+  {
+   "q": "Los factores de riesgo dinámicos, o necesidades criminógenas, son los objetivos directos del tratamiento psicológico.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Son los que pueden cambiar.",
+   "explanation": "Por ser modificables, los factores dinámicos son el objetivo directo del tratamiento."
+  },
+  {
+   "q": "Haber sufrido abusos en la infancia es un ejemplo de factor de riesgo dinámico.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en si se puede modificar un hecho pasado.",
+   "explanation": "Es un factor estático: un evento del pasado que no puede cambiarse."
+  },
+  {
+   "q": "El modelo del Triple Riesgo Delictivo fue propuesto por Santiago Redondo en 2008.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Es la referencia actual en la psicología criminal española.",
+   "explanation": "El manual atribuye el TRD a Santiago Redondo (2008)."
+  },
+  {
+   "q": "Según el TRD, una persona con muchos riesgos personales delinquirá necesariamente.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en el apoyo social y las oportunidades.",
+   "explanation": "El TRD muestra que puede no delinquir nunca si tiene alto apoyo social y pocas oportunidades delictivas."
+  },
+  {
+   "q": "El modelo riesgo-necesidad-responsividad fue desarrollado por Andrews y Bonta (2006).",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Es el marco más estudiado de la criminología aplicada moderna.",
+   "explanation": "El manual atribuye el modelo RNR a Andrews y Bonta (2006)."
+  },
+  {
+   "q": "Según el principio de riesgo, las intervenciones intensivas deben reservarse para delincuentes de bajo riesgo.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 1,
+   "hint": "Piensa en el efecto de mezclar perfiles.",
+   "explanation": "Deben reservarse para alto riesgo; aplicarlas a bajo riesgo puede ser contraproducente."
+  },
+  {
+   "q": "Según el manual, un interno con un riesgo estático muy alto puede reducir considerablemente su riesgo global si mejoran sus factores dinámicos.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No sabe"
+   ],
+   "correct": 0,
+   "hint": "Recuerda la reflexión del caso del robo de un banco.",
+   "explanation": "El caso práctico señala que mejorar los factores dinámicos reduce de forma considerable el riesgo global."
+  },
+  {
+   "q": "¿Qué modelo integrador presenta el manual como referencia fundamental para la intervención en España?",
+   "options": [
+    "El Triple Riesgo Delictivo",
+    "El modelo de zonas concéntricas",
+    "La hipótesis de frustración-agresión"
+   ],
+   "correct": 0,
+   "hint": "Su autor es español.",
+   "explanation": "La introducción presenta el TRD como referencia fundamental para la intervención en España."
+  },
+  {
+   "q": "Según la introducción del capítulo, ¿qué es el delito?",
+   "options": [
+    "Una enfermedad sin posibilidad de cambio",
+    "Un síntoma que la teoría psicológica ayuda a comprender",
+    "Un hecho aislado sin causas identificables"
+   ],
+   "correct": 1,
+   "hint": "Piensa en la metáfora médica del recuadro.",
+   "explanation": "El manual compara el delito con un síntoma cuya base la teoría ayuda a entender para pronosticar el cambio."
+  },
+  {
+   "q": "¿Qué rasgos señalaba Lombroso para diferenciar a los delincuentes?",
+   "options": [
+    "Puntuaciones en cuestionarios de personalidad",
+    "Patrones de activación cortical",
+    "Ciertos rasgos craneales o faciales"
+   ],
+   "correct": 2,
+   "hint": "Eran características físicas.",
+   "explanation": "Lombroso señalaba rasgos craneales o faciales que reflejarían una regresión evolutiva."
+  },
+  {
+   "q": "¿En qué se centran hoy las investigaciones biológicas sobre el delito?",
+   "options": [
+    "En factores genéticos, neurobiológicos y hormonales",
+    "En las medidas del cráneo",
+    "En los rasgos faciales atávicos"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la impulsividad o la agresividad.",
+   "explanation": "Se estudian factores genéticos, neurobiológicos y hormonales que influyen en rasgos como la impulsividad."
+  },
+  {
+   "q": "¿Qué factor de riesgo ilustra, según el manual, la influencia biológica en el delito?",
+   "options": [
+    "El grupo de pares",
+    "Los antecedentes familiares, en particular genéticos",
+    "El uso del tiempo libre"
+   ],
+   "correct": 1,
+   "hint": "Tiene que ver con la herencia.",
+   "explanation": "El manual cita los antecedentes familiares genéticos como ejemplo de predisposición biológica."
+  },
+  {
+   "q": "¿Cómo entiende la hipótesis de Dollard et al. la frustración?",
+   "options": [
+    "Como la ausencia de castigo tras la conducta",
+    "Como un exceso de recompensas",
+    "Como la interferencia en la obtención de una meta valorada"
+   ],
+   "correct": 2,
+   "hint": "Piensa en un objetivo bloqueado.",
+   "explanation": "La frustración es la interferencia en el logro de una meta valorada, que genera activación emocional."
+  },
+  {
+   "q": "En criminología, ¿para qué resulta fundamental el modelo de frustración-agresión?",
+   "options": [
+    "Para analizar cómo las privaciones estructurales catalizan la conducta desviada",
+    "Para medir la inteligencia de los internos",
+    "Para clasificar a los internos en grados"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la pobreza o la falta de oportunidades.",
+   "explanation": "El modelo ayuda a entender cómo la pobreza o la falta de oportunidades catalizan la desviación."
+  },
+  {
+   "q": "En el nivel preconvencional de Kohlberg, ¿en qué se basan las decisiones?",
+   "options": [
+    "En principios éticos universales",
+    "En evitar castigos u obtener recompensas",
+    "En la interiorización de las normas sociales"
+   ],
+   "correct": 1,
+   "hint": "Es el nivel más elemental.",
+   "explanation": "En el nivel preconvencional las decisiones se guían por castigos y recompensas."
+  },
+  {
+   "q": "¿Qué defiende el modelo del aprendizaje vicario de Bandura?",
+   "options": [
+    "La transmisión hereditaria de la conducta delictiva",
+    "La influencia de la desorganización urbana",
+    "El aprendizaje por observación de modelos y del éxito que obtienen con el delito"
+   ],
+   "correct": 2,
+   "hint": "Piensa en aprender mirando a otros.",
+   "explanation": "Bandura defiende que se aprende observando modelos y el éxito que logran mediante el delito."
+  },
+  {
+   "q": "Según Bandura, ¿qué refuerza la conducta criminal?",
+   "options": [
+    "El beneficio inmediato, como el dinero o el poder",
+    "El castigo demorado de la prisión",
+    "La reacción social ante el delito"
+   ],
+   "correct": 0,
+   "hint": "Piensa en lo que llega justo después del delito.",
+   "explanation": "El beneficio inmediato refuerza el delito más que la posible prisión futura."
+  },
+  {
+   "q": "¿Qué mecanismo de desconexión moral expresa la frase «Robo para dar de comer a mis hijos»?",
+   "options": [
+    "Difusión de la responsabilidad",
+    "Justificación moral",
+    "Deshumanización"
+   ],
+   "correct": 1,
+   "hint": "Presenta el delito como si tuviera un propósito digno.",
+   "explanation": "La justificación moral presenta la conducta como si sirviera a un fin valioso."
+  },
+  {
+   "q": "¿Qué mecanismo expresa la frase «Me obligaron a hacerlo»?",
+   "options": [
+    "Etiquetado eufemístico",
+    "Comparación paliativa",
+    "Desplazamiento de la responsabilidad"
+   ],
+   "correct": 2,
+   "hint": "La persona se ve como víctima de las órdenes de otros.",
+   "explanation": "En el desplazamiento de la responsabilidad la culpa se sitúa en las circunstancias o en otros."
+  },
+  {
+   "q": "¿Qué mecanismo expresa la frase «El seguro le pagará el coche robado; no ha perdido nada»?",
+   "options": [
+    "Distorsión de las consecuencias",
+    "Atribución de la culpa a la víctima",
+    "Justificación moral"
+   ],
+   "correct": 0,
+   "hint": "Se minimiza el daño causado.",
+   "explanation": "La distorsión de las consecuencias minimiza o ignora el daño."
+  },
+  {
+   "q": "Según Eysenck, ¿por qué a los sujetos muy extravertidos les cuesta aprender las normas sociales mediante el castigo?",
+   "options": [
+    "Por su elevado neuroticismo",
+    "Por su baja capacidad de condicionamiento",
+    "Por su exceso de activación cortical"
+   ],
+   "correct": 1,
+   "hint": "Es lo más importante para el psicólogo.",
+   "explanation": "La alta extraversión se asocia a baja capacidad de condicionamiento."
+  },
+  {
+   "q": "¿A qué se atribuye principalmente el mayor riesgo de reincidencia en la psicopatía?",
+   "options": [
+    "A un bajo cociente intelectual",
+    "A la pobreza del entorno",
+    "A la desinhibición y la falta de aprendizaje por castigo"
+   ],
+   "correct": 2,
+   "hint": "El manual cita a Castilla Sánchez (2022).",
+   "explanation": "El incremento se atribuye a rasgos de desinhibición y a la falta de aprendizaje por castigo."
+  },
+  {
+   "q": "¿Qué sostiene la teoría de la desorganización social de Shaw y McKay?",
+   "options": [
+    "Que la delincuencia es más frecuente donde las instituciones sociales son débiles",
+    "Que el delito depende solo de rasgos individuales",
+    "Que el delito surge de las etiquetas sociales"
+   ],
+   "correct": 0,
+   "hint": "Piensa en la familia, la escuela y la comunidad.",
+   "explanation": "La teoría vincula la delincuencia a comunidades con instituciones sociales débiles o inestables."
+  },
+  {
+   "q": "Según Cohen, ¿qué experimentan muchos jóvenes de clases desfavorecidas?",
+   "options": [
+    "Exceso de control familiar",
+    "Frustración al no alcanzar el éxito por medios convencionales",
+    "Hipoactivación cortical"
+   ],
+   "correct": 1,
+   "hint": "Es el punto de partida de las subculturas.",
+   "explanation": "La frustración ante el éxito inalcanzable lleva a algunos jóvenes a crear subculturas alternativas."
+  },
+  {
+   "q": "En el TRD, ¿a qué fuente de riesgo pertenece la presencia de víctimas vulnerables?",
+   "options": [
+    "A los riesgos personales",
+    "A las carencias en el apoyo social",
+    "A las oportunidades delictivas"
+   ],
+   "correct": 2,
+   "hint": "Piensa en entornos donde el delito es fácil.",
+   "explanation": "Las víctimas vulnerables y los entornos propicios forman parte de las oportunidades delictivas."
+  },
+  {
+   "q": "Según Ross y Fabiano (1985), ¿qué sufre el delincuente?",
+   "options": [
+    "Un retraso en habilidades sociales",
+    "Un exceso de empatía",
+    "Una hiperactivación cortical"
+   ],
+   "correct": 0,
+   "hint": "Explica el pensamiento impulsivo y la rigidez.",
+   "explanation": "El modelo del pensamiento prosocial sostiene que el delincuente tiene un retraso en habilidades sociales."
+  },
+  {
+   "q": "Según la responsividad general del modelo RNR, ¿qué intervenciones son más eficaces?",
+   "options": [
+    "Las de orientación psicoanalítica",
+    "Las de tipo cognitivo-conductual",
+    "Los programas exclusivamente punitivos"
+   ],
+   "correct": 1,
+   "hint": "Permiten aprender nuevas formas de razonar.",
+   "explanation": "Las intervenciones cognitivo-conductuales enseñan razonamiento y control de impulsos."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la introducción del capítulo.",
+   "options": [
+    "El delito resulta de una compleja interacción de factores",
+    "El comportamiento criminal es un fenómeno aislado",
+    "Saber cómo se construyó la conducta ayuda a deconstruirla"
+   ],
+   "correct": 1,
+   "hint": "El manual lo niega expresamente.",
+   "explanation": "El texto afirma que el comportamiento criminal no es aislado, sino fruto de la interacción de factores."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre Lombroso.",
+   "options": [
+    "Desarrolló la teoría del delincuente nato",
+    "Hablaba de una regresión evolutiva que predisponía al delito",
+    "Consideraba al delincuente más civilizado que sus contemporáneos"
+   ],
+   "correct": 2,
+   "hint": "Piensa en el atavismo.",
+   "explanation": "Para Lombroso, el criminal atávico era menos civilizado que sus contemporáneos."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la investigación biológica actual del delito.",
+   "options": [
+    "Considera que solo la genética explica el delito",
+    "Estudia rasgos como la impulsividad o la agresividad",
+    "Se enmarca en un modelo multifactorial"
+   ],
+   "correct": 0,
+   "hint": "Recuerda que no hay una causa única.",
+   "explanation": "Hoy se acepta un modelo multifactorial en el que interactúan herencia y ambiente."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre la hipótesis de la frustración-agresión.",
+   "options": [
+    "La frustración genera una activación emocional que busca alivio",
+    "Sostiene que la agresión es independiente de la frustración",
+    "El acto agresivo puede dirigirse al agente causante"
+   ],
+   "correct": 1,
+   "hint": "Lee el nombre de la hipótesis.",
+   "explanation": "La hipótesis postula que la agresión es siempre consecuencia de la frustración."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la teoría de Kohlberg.",
+   "options": [
+    "El razonamiento moral evoluciona a través de etapas",
+    "En el nivel convencional se interiorizan las normas sociales",
+    "El comportamiento moral es independiente del razonamiento moral"
+   ],
+   "correct": 2,
+   "hint": "Piensa en de qué depende la conducta moral.",
+   "explanation": "Para Kohlberg, el comportamiento moral depende del nivel de razonamiento alcanzado."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre el aprendizaje social.",
+   "options": [
+    "Considera al interno una persona enferma",
+    "Entiende el delito como conducta aprendida, imitada y reforzada",
+    "Ve al interno como alguien que ha procesado mal su entorno"
+   ],
+   "correct": 0,
+   "hint": "El manual lo aclara de forma explícita.",
+   "explanation": "El manual subraya que el interno no es alguien enfermo, sino alguien que ha procesado mal su entorno."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el esquema del aprendizaje vicario de Bandura.",
+   "options": [
+    "Incluye los factores personales",
+    "Excluye los factores ambientales",
+    "Incluye la conducta"
+   ],
+   "correct": 1,
+   "hint": "El esquema tiene tres elementos.",
+   "explanation": "El esquema relaciona conducta, factores personales y factores ambientales."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre los mecanismos de desconexión moral.",
+   "options": [
+    "Permiten silenciar la propia conciencia",
+    "Se usan pese a que la mayoría tiene principios morales",
+    "Sirven para reforzar la autocensura del delincuente"
+   ],
+   "correct": 2,
+   "hint": "Piensa en para qué los utiliza quien delinque.",
+   "explanation": "Estos mecanismos se emplean precisamente para evitar la autocensura."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los niveles de desconexión moral.",
+   "options": [
+    "Uno de ellos actúa sobre el sistema judicial",
+    "Uno de ellos actúa sobre la conducta",
+    "Uno de ellos actúa sobre la víctima"
+   ],
+   "correct": 0,
+   "hint": "Recuerda los cuatro niveles.",
+   "explanation": "Los niveles son conducta, responsabilidad, consecuencias y víctima."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre los mecanismos que actúan sobre la conducta.",
+   "options": [
+    "Incluyen la justificación moral",
+    "Incluyen la deshumanización",
+    "Incluyen el etiquetado eufemístico"
+   ],
+   "correct": 1,
+   "hint": "Responden a cómo convertir algo malo en aceptable.",
+   "explanation": "Sobre la conducta actúan justificación moral, etiquetado eufemístico y comparación paliativa; la deshumanización actúa sobre la víctima."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los mecanismos que actúan sobre la responsabilidad.",
+   "options": [
+    "Incluyen el desplazamiento de la responsabilidad",
+    "Incluyen la difusión de la responsabilidad",
+    "Incluyen la distorsión de las consecuencias"
+   ],
+   "correct": 2,
+   "hint": "Responden a de quién es la culpa.",
+   "explanation": "La distorsión de las consecuencias pertenece a otro nivel, el de las consecuencias."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre los mecanismos que actúan sobre la víctima.",
+   "options": [
+    "Incluyen la comparación paliativa",
+    "Incluyen la deshumanización",
+    "Incluyen la atribución de la culpa a la víctima"
+   ],
+   "correct": 0,
+   "hint": "Responden a quién es ella.",
+   "explanation": "La comparación paliativa actúa sobre la conducta, no sobre la víctima."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre las dimensiones de Eysenck.",
+   "options": [
+    "Una de ellas es la extraversión",
+    "Una de ellas es la apertura a la experiencia",
+    "Una de ellas es el neuroticismo"
+   ],
+   "correct": 1,
+   "hint": "Son tres dimensiones biológicas.",
+   "explanation": "Las tres dimensiones son extraversión, neuroticismo y psicoticismo."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre el psicoticismo.",
+   "options": [
+    "Incluye frialdad afectiva",
+    "Incluye búsqueda de sensaciones sin medir el riesgo",
+    "Se caracteriza por una elevada empatía"
+   ],
+   "correct": 2,
+   "hint": "Piensa en la crueldad.",
+   "explanation": "El psicoticismo incluye falta de empatía, frialdad y crueldad."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el sistema nervioso subexcitado según Eysenck.",
+   "options": [
+    "Hace necesarios estímulos menos intensos que en una persona promedio",
+    "Lleva a buscar estímulos intensos como el riesgo de un robo",
+    "Lleva al manual a cuestionar un sistema basado solo en la privación de libertad"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el ejemplo de la película de acción.",
+   "explanation": "Los sujetos subexcitados necesitan estímulos mucho más intensos para sentir lo mismo."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre la Escuela de Chicago.",
+   "options": [
+    "Estudió la relación entre desarrollo urbano y delincuencia",
+    "Se desarrolló a finales del siglo XIX",
+    "Incluyó a investigadores como Park, Burgess, Shaw y McKay"
+   ],
+   "correct": 1,
+   "hint": "Fíjate en la fecha que da el manual.",
+   "explanation": "La Escuela de Chicago se desarrolló a principios del siglo XX."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre las zonas de transición.",
+   "options": [
+    "Presentaban pobreza y alta movilidad residencial",
+    "Mostraban diversidad cultural y étnica",
+    "Se caracterizaban por la fortaleza de sus instituciones sociales"
+   ],
+   "correct": 2,
+   "hint": "Piensa en por qué había más delito.",
+   "explanation": "Estas zonas se caracterizaban por la debilidad de las instituciones sociales."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre la teoría de Cohen.",
+   "options": [
+    "Las subculturas valoran sobre todo el cumplimiento de las normas dominantes",
+    "El delito puede aportar reconocimiento y estatus en el grupo",
+    "Las subculturas surgen como respuesta a la frustración"
+   ],
+   "correct": 0,
+   "hint": "Piensa en qué comportamientos se valoran.",
+   "explanation": "Las subculturas valoran comportamientos contrarios a las normas sociales dominantes."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre la teoría del etiquetamiento.",
+   "options": [
+    "Fue desarrollada por autores como Becker y Lemert",
+    "El delito depende únicamente del acto cometido",
+    "Interiorizar la etiqueta puede llevar a una identidad delictiva"
+   ],
+   "correct": 1,
+   "hint": "Piensa en la reacción social.",
+   "explanation": "La teoría sostiene que el delito depende también de la reacción social que genera."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre los factores de riesgo estáticos.",
+   "options": [
+    "Son eventos del pasado que no pueden modificarse",
+    "Sirven para predecir la probabilidad de reincidencia",
+    "Son el objetivo directo del tratamiento psicológico"
+   ],
+   "correct": 2,
+   "hint": "No se puede intervenir sobre ellos.",
+   "explanation": "El objetivo del tratamiento son los factores dinámicos; los estáticos sirven para predecir."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los factores de riesgo dinámicos.",
+   "options": [
+    "Son permanentes y su peso nunca baja",
+    "Pueden mejorar con terapia",
+    "Un ejemplo es la gestión de la ira"
+   ],
+   "correct": 0,
+   "hint": "Piensa en su estabilidad.",
+   "explanation": "Los factores dinámicos son fluctuantes; los permanentes son los estáticos."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre las fuentes de riesgo del TRD.",
+   "options": [
+    "Riesgos personales",
+    "Riesgos derivados de la arquitectura penitenciaria",
+    "Carencias en el apoyo social"
+   ],
+   "correct": 1,
+   "hint": "Son tres fuentes; falta la de oportunidades.",
+   "explanation": "El TRD organiza el riesgo en riesgos personales, carencias en apoyo social y oportunidades delictivas."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre el modelo de Ross y Fabiano.",
+   "options": [
+    "El delincuente muestra pensamiento impulsivo",
+    "El delincuente muestra egocentrismo",
+    "El delincuente muestra gran flexibilidad para ver alternativas"
+   ],
+   "correct": 2,
+   "hint": "Piensa en la rigidez cognitiva.",
+   "explanation": "El modelo describe rigidez cognitiva: dificultad para ver alternativas ante un problema."
+  },
+  {
+   "q": "Elegir la opción INCORRECTA sobre el modelo biopsicosocial.",
+   "options": [
+    "Reduce el delito a sus factores biológicos",
+    "Incluye los rasgos de personalidad entre los factores psicológicos",
+    "Incluye el contexto socioeconómico entre los factores sociales"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el número de variables que integra.",
+   "explanation": "El modelo explica el delito por la interacción de factores biológicos, psicológicos y sociales."
+  },
+  {
+   "q": "Señale la afirmación INCORRECTA sobre los ocho grandes factores de Andrews y Bonta.",
+   "options": [
+    "La historia de conducta antisocial es un factor estático",
+    "Todos ellos son factores estáticos",
+    "El abuso de sustancias es uno de los ocho"
+   ],
+   "correct": 1,
+   "hint": "Revisa la etiqueta de los cuatro primeros.",
+   "explanation": "Solo la historia de conducta antisocial se marca como estática; los otros tres críticos son dinámicos."
+  },
+  {
+   "q": "No se busca una fórmula mágica, sino comprender qué mantiene a un individuo en una ____ delictiva.",
+   "options": [
+    "institución",
+    "celda",
+    "trayectoria"
+   ],
+   "correct": 2,
+   "hint": "Piensa en un recorrido en el tiempo.",
+   "explanation": "El manual busca comprender los mecanismos que mantienen la trayectoria delictiva."
+  },
+  {
+   "q": "El estudio de los modelos proporciona el ____ para las futuras intervenciones.",
+   "options": [
+    "mapa",
+    "castigo",
+    "diagnóstico médico"
+   ],
+   "correct": 0,
+   "hint": "Es una metáfora de orientación.",
+   "explanation": "El manual describe estos modelos como el mapa de la intervención."
+  },
+  {
+   "q": "Si sabemos cómo se construyó la conducta delictiva, sabremos ayudar al interno a ____.",
+   "options": [
+    "justificarla",
+    "deconstruirla",
+    "ocultarla"
+   ],
+   "correct": 1,
+   "hint": "Es el proceso inverso a construir.",
+   "explanation": "Conocer la construcción de la conducta permite ayudar a deconstruirla."
+  },
+  {
+   "q": "Lombroso desarrolló la teoría del delincuente ____.",
+   "options": [
+    "ocasional",
+    "pasional",
+    "nato"
+   ],
+   "correct": 2,
+   "hint": "Alude al origen innato del delito.",
+   "explanation": "Lombroso es conocido por la teoría del delincuente nato."
+  },
+  {
+   "q": "Para Lombroso, ciertos rasgos físicos reflejaban una ____ evolutiva.",
+   "options": [
+    "regresión",
+    "aceleración",
+    "adaptación"
+   ],
+   "correct": 0,
+   "hint": "Piensa en el salto atrás.",
+   "explanation": "Lombroso hablaba de una regresión evolutiva que predisponía al delito."
+  },
+  {
+   "q": "Hoy se habla de un modelo ____ en el que los factores de riesgo se acumulan.",
+   "options": [
+    "unicausal",
+    "multifactorial",
+    "lineal"
+   ],
+   "correct": 1,
+   "hint": "Ni solo ambiente ni solo genética.",
+   "explanation": "El manual describe un modelo multifactorial de acumulación de riesgos."
+  },
+  {
+   "q": "La predisposición biológica se activa o no según el ____.",
+   "options": [
+    "azar",
+    "tratamiento",
+    "entorno"
+   ],
+   "correct": 2,
+   "hint": "Es la interacción entre herencia y ambiente.",
+   "explanation": "El manual explica que la predisposición se activa en función del entorno."
+  },
+  {
+   "q": "Para Dollard et al., la agresión es siempre una consecuencia de la ____.",
+   "options": [
+    "frustración",
+    "recompensa",
+    "imitación"
+   ],
+   "correct": 0,
+   "hint": "Está en el nombre de la hipótesis.",
+   "explanation": "La hipótesis postula que la agresión deriva siempre de la frustración."
+  },
+  {
+   "q": "La agresión puede dirigirse a objetivos sustitutivos mediante un mecanismo de ____.",
+   "options": [
+    "proyección",
+    "desplazamiento",
+    "sublimación"
+   ],
+   "correct": 1,
+   "hint": "La agresión se traslada a otro objetivo.",
+   "explanation": "El desplazamiento dirige la agresión hacia objetivos distintos del causante."
+  },
+  {
+   "q": "La pobreza o la falta de oportunidades son privaciones ____ que catalizan la conducta desviada.",
+   "options": [
+    "genéticas",
+    "morales",
+    "estructurales"
+   ],
+   "correct": 2,
+   "hint": "Dependen de la estructura social.",
+   "explanation": "El modelo analiza cómo las privaciones estructurales actúan como catalizadores."
+  },
+  {
+   "q": "En el nivel convencional de Kohlberg, las personas comienzan a ____ las normas sociales.",
+   "options": [
+    "interiorizar",
+    "rechazar",
+    "ignorar"
+   ],
+   "correct": 0,
+   "hint": "Las hacen propias.",
+   "explanation": "En el nivel convencional se interiorizan las normas y se valora cumplirlas."
+  },
+  {
+   "q": "Para el aprendizaje social, el delito es una conducta aprendida, imitada y ____.",
+   "options": [
+    "heredada",
+    "reforzada",
+    "castigada"
+   ],
+   "correct": 1,
+   "hint": "Piensa en las consecuencias que la mantienen.",
+   "explanation": "El aprendizaje social entiende el delito como conducta aprendida, imitada y reforzada."
+  },
+  {
+   "q": "Bandura defiende el aprendizaje a través de la ____ de modelos.",
+   "options": [
+    "sanción",
+    "herencia",
+    "observación"
+   ],
+   "correct": 2,
+   "hint": "Es el aprendizaje vicario.",
+   "explanation": "El aprendizaje vicario se produce observando a otros y sus resultados."
+  },
+  {
+   "q": "Quienes delinquen usan estrategias cognitivas para evitar la ____.",
+   "options": [
+    "autocensura",
+    "reincidencia",
+    "detección policial"
+   ],
+   "correct": 0,
+   "hint": "Piensa en silenciar la conciencia.",
+   "explanation": "Los mecanismos de desconexión moral sirven para evitar la autocensura."
+  },
+  {
+   "q": "Hablar de limpiar la zona en lugar de matar es un ejemplo de etiquetado ____.",
+   "options": [
+    "paliativo",
+    "eufemístico",
+    "moral"
+   ],
+   "correct": 1,
+   "hint": "Se suaviza el lenguaje.",
+   "explanation": "El etiquetado eufemístico enmascara la crueldad con palabras suaves."
+  },
+  {
+   "q": "Comparar el propio robo con la corrupción política es un ejemplo de comparación ____.",
+   "options": [
+    "distributiva",
+    "moral",
+    "paliativa"
+   ],
+   "correct": 2,
+   "hint": "Hace que el delito propio parezca menor.",
+   "explanation": "La comparación paliativa contrasta el delito con otro mucho más grave."
+  },
+  {
+   "q": "La frase «yo no fui el que le dio el golpe mortal» en un delito grupal ilustra la ____ de la responsabilidad.",
+   "options": [
+    "difusión",
+    "justificación",
+    "distorsión"
+   ],
+   "correct": 0,
+   "hint": "La culpa se reparte en el grupo.",
+   "explanation": "En la difusión de la responsabilidad nadie se siente responsable al repartirse la culpa."
+  },
+  {
+   "q": "Tratar a la víctima como una cosa o un estorbo es un ejemplo de ____.",
+   "options": [
+    "justificación moral",
+    "deshumanización",
+    "comparación paliativa"
+   ],
+   "correct": 1,
+   "hint": "Se despoja a la víctima de cualidades humanas.",
+   "explanation": "La deshumanización evita que la víctima genere empatía."
+  },
+  {
+   "q": "Los sujetos muy extravertidos tienen una activación cortical baja, es decir, ____.",
+   "options": [
+    "hiperactivación",
+    "normoactivación",
+    "hipoactivación"
+   ],
+   "correct": 2,
+   "hint": "El prefijo indica déficit.",
+   "explanation": "Eysenck vincula la alta extraversión con hipoactivación cortical."
+  },
+  {
+   "q": "Según Eysenck, el neuroticismo refleja la ____ emocional.",
+   "options": [
+    "inestabilidad",
+    "estabilidad",
+    "inteligencia"
+   ],
+   "correct": 0,
+   "hint": "Piensa en lo contrario de la calma.",
+   "explanation": "El neuroticismo refleja la inestabilidad emocional."
+  },
+  {
+   "q": "Según los estudios de Eysenck, muchos delincuentes tienen un sistema nervioso ____.",
+   "options": [
+    "sobreexcitado",
+    "subexcitado",
+    "equilibrado"
+   ],
+   "correct": 1,
+   "hint": "Necesitan estímulos más intensos.",
+   "explanation": "Eysenck sugiere que muchos delincuentes tienen un sistema nervioso subexcitado."
+  },
+  {
+   "q": "Algunos rasgos se relacionan con el trastorno antisocial de la personalidad o con la ____.",
+   "options": [
+    "esquizofrenia",
+    "depresión",
+    "psicopatía"
+   ],
+   "correct": 2,
+   "hint": "Hare la estudió en relación con la reincidencia.",
+   "explanation": "El manual vincula ciertos rasgos con el trastorno antisocial o la psicopatía."
+  },
+  {
+   "q": "La Escuela de Chicago se desarrolló a principios del siglo ____.",
+   "options": [
+    "XX",
+    "XIX",
+    "XVIII"
+   ],
+   "correct": 0,
+   "hint": "El manual la fecha en 1920.",
+   "explanation": "La Escuela de Chicago surgió a principios del siglo XX."
+  },
+  {
+   "q": "En el modelo de Burgess, las áreas cercanas al centro urbano se denominan zonas de ____.",
+   "options": [
+    "residencia",
+    "transición",
+    "expansión"
+   ],
+   "correct": 1,
+   "hint": "Presentaban más delincuencia.",
+   "explanation": "Las zonas de transición estaban cerca del centro y tenían más delincuencia."
+  },
+  {
+   "q": "Shaw y McKay formularon la teoría de la ____ social.",
+   "options": [
+    "reacción",
+    "anomia",
+    "desorganización"
+   ],
+   "correct": 2,
+   "hint": "Piensa en instituciones débiles o inestables.",
+   "explanation": "Shaw y McKay propusieron la teoría de la desorganización social."
+  },
+  {
+   "q": "La teoría de la subcultura delincuente fue desarrollada por Albert ____.",
+   "options": [
+    "Cohen",
+    "Bandura",
+    "Burgess"
+   ],
+   "correct": 0,
+   "hint": "Su teoría es de 1955.",
+   "explanation": "El criminólogo Albert Cohen formuló la teoría de la subcultura delincuente."
+  },
+  {
+   "q": "En las subculturas de Cohen, el delito puede aportar reconocimiento, estatus y ____ en el grupo.",
+   "options": [
+    "castigo",
+    "aceptación",
+    "aislamiento"
+   ],
+   "correct": 1,
+   "hint": "Es lo que el joven busca en el grupo.",
+   "explanation": "El delito puede ser una vía para obtener reconocimiento, estatus y aceptación."
+  },
+  {
+   "q": "El etiquetamiento sostiene que el delito depende también de la ____ social que genera.",
+   "options": [
+    "organización",
+    "estructura",
+    "reacción"
+   ],
+   "correct": 2,
+   "hint": "Piensa en cómo responde la sociedad.",
+   "explanation": "Para esta teoría importa la reacción social, no solo el acto."
+  },
+  {
+   "q": "La desviación ____ aparece cuando el individuo asume la etiqueta y reorganiza su identidad.",
+   "options": [
+    "secundaria",
+    "primaria",
+    "terciaria"
+   ],
+   "correct": 0,
+   "hint": "Lemert distingue dos tipos.",
+   "explanation": "Lemert llama secundaria a la desviación que reorganiza la identidad en torno a la etiqueta."
+  },
+  {
+   "q": "Los factores de riesgo dinámicos también se denominan necesidades ____.",
+   "options": [
+    "básicas",
+    "criminógenas",
+    "terapéuticas"
+   ],
+   "correct": 1,
+   "hint": "Se relacionan directamente con el delito.",
+   "explanation": "Los factores dinámicos son las necesidades criminógenas, objetivo del tratamiento."
+  },
+  {
+   "q": "Los factores estáticos sirven para predecir la probabilidad de ____.",
+   "options": [
+    "recuperación",
+    "adaptación",
+    "reincidencia"
+   ],
+   "correct": 2,
+   "hint": "Indican el potencial delictivo.",
+   "explanation": "Los factores estáticos predicen la probabilidad de reincidencia."
+  },
+  {
+   "q": "Los factores dinámicos son ____: pueden mejorar con terapia o empeorar por crisis.",
+   "options": [
+    "fluctuantes",
+    "permanentes",
+    "hereditarios"
+   ],
+   "correct": 0,
+   "hint": "Piensa en su estabilidad.",
+   "explanation": "La tabla del manual describe los factores dinámicos como fluctuantes."
+  },
+  {
+   "q": "En el TRD, la pobreza y la falta de empleo son carencias en el ____.",
+   "options": [
+    "desarrollo moral",
+    "apoyo social",
+    "control cortical"
+   ],
+   "correct": 1,
+   "hint": "Es una de las tres fuentes de riesgo.",
+   "explanation": "El TRD incluye pobreza, desestructuración familiar y desempleo como carencias en el apoyo social."
+  },
+  {
+   "q": "Ross y Fabiano propusieron en 1985 un modelo sobre el pensamiento ____.",
+   "options": [
+    "mágico",
+    "divergente",
+    "prosocial"
+   ],
+   "correct": 2,
+   "hint": "Es la primera especificación del modelo cognitivo-conductual.",
+   "explanation": "El modelo de Ross y Fabiano se centra en los déficits del pensamiento prosocial."
+  },
+  {
+   "q": "Quien tiene pensamiento impulsivo no se para a pensar y busca la gratificación ____.",
+   "options": [
+    "inmediata",
+    "demorada",
+    "colectiva"
+   ],
+   "correct": 0,
+   "hint": "No espera.",
+   "explanation": "El pensamiento impulsivo se asocia a la búsqueda de gratificación inmediata."
+  },
+  {
+   "q": "Si quiere dinero y no lo tiene, solo ve la opción de robar: es un ejemplo de rigidez ____.",
+   "options": [
+    "moral",
+    "cognitiva",
+    "emocional"
+   ],
+   "correct": 1,
+   "hint": "Le cuesta ver alternativas.",
+   "explanation": "La rigidez cognitiva impide ver alternativas ante un problema."
+  },
+  {
+   "q": "El modelo biopsicosocial incluye entre los factores biológicos las predisposiciones ____.",
+   "options": [
+    "culturales",
+    "económicas",
+    "genéticas"
+   ],
+   "correct": 2,
+   "hint": "Tiene que ver con la herencia.",
+   "explanation": "Los factores biológicos incluyen predisposiciones genéticas y características neurobiológicas."
+  },
+  {
+   "q": "El principio de riesgo del modelo RNR responde a la pregunta: ¿a quién ____?",
+   "options": [
+    "intervenir",
+    "castigar",
+    "liberar"
+   ],
+   "correct": 0,
+   "hint": "Los otros principios preguntan qué y cómo.",
+   "explanation": "El principio de riesgo responde a quién intervenir."
+  },
+  {
+   "q": "Andrews y Bonta identificaron los ocho ____ factores de riesgo.",
+   "options": [
+    "menores",
+    "grandes",
+    "ocultos"
+   ],
+   "correct": 1,
+   "hint": "Es la denominación que usa el manual.",
+   "explanation": "El manual habla de los ocho grandes factores de Andrews y Bonta."
+  },
+  {
+   "q": "La responsividad específica supone la ____ del tratamiento.",
+   "options": [
+    "estandarización",
+    "supresión",
+    "personalización"
+   ],
+   "correct": 2,
+   "hint": "Se adapta a cada interno.",
+   "explanation": "La responsividad específica personaliza el tratamiento según las características del interno."
+  },
+  {
+   "q": "Según el manual, la ciencia ha intentado explicar por qué se vulnera la norma desde:",
+   "options": [
+    "La biología",
+    "La sociología",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "La introducción cita tres disciplinas.",
+   "explanation": "El manual menciona la biología, la sociología y la psicología."
+  },
+  {
+   "q": "Según la introducción, la labor del psicólogo penitenciario consiste en:",
+   "options": [
+    "Juzgar el hecho delictivo",
+    "Dictar la condena del interno",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Piensa en analizar el proceso.",
+   "explanation": "El psicólogo no juzga el hecho ni condena: analiza el proceso."
+  },
+  {
+   "q": "Para Lombroso, el criminal era:",
+   "options": [
+    "Un ser subdesarrollado",
+    "Un salto atrás genético hacia un estado primitivo",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Piensa en el atavismo.",
+   "explanation": "Lombroso describía al criminal como subdesarrollado y como un salto atrás genético."
+  },
+  {
+   "q": "La investigación biológica actual estudia factores que influyen en:",
+   "options": [
+    "La impulsividad",
+    "La búsqueda de sensaciones",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "También se cita la agresividad.",
+   "explanation": "Se estudian factores que influyen en impulsividad, agresividad y búsqueda de sensaciones."
+  },
+  {
+   "q": "Según el manual, la biología:",
+   "options": [
+    "Determina por sí sola la conducta delictiva",
+    "Es irrelevante para explicar el delito",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Piensa en la palabra predisponer.",
+   "explanation": "La biología puede predisponer, en interacción con el ambiente, pero no determina ni es irrelevante."
+  },
+  {
+   "q": "Según la hipótesis de frustración-agresión, el acto agresivo puede dirigirse:",
+   "options": [
+    "Hacia el agente causante de la frustración",
+    "Hacia objetivos sustitutivos por desplazamiento",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Hay dos destinos posibles.",
+   "explanation": "La agresión puede ir al causante o, por desplazamiento, a objetivos sustitutivos."
+  },
+  {
+   "q": "Son niveles de desarrollo moral de Kohlberg:",
+   "options": [
+    "Preconvencional",
+    "Postconvencional",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Falta el convencional.",
+   "explanation": "Kohlberg distingue los niveles preconvencional, convencional y postconvencional."
+  },
+  {
+   "q": "Sobre el nivel postconvencional de Kohlberg:",
+   "options": [
+    "Se basa en principios como la justicia o los derechos humanos",
+    "Busca sobre todo evitar castigos",
+    "Ninguna es correcta."
+   ],
+   "correct": 0,
+   "hint": "Una opción describe otro nivel.",
+   "explanation": "El postconvencional se basa en principios éticos universales; evitar castigos es preconvencional."
+  },
+  {
+   "q": "Según Bandura, la prisión influye menos que el refuerzo inmediato porque:",
+   "options": [
+    "Es un castigo demorado",
+    "Es un castigo incierto",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Piensa en el tiempo y la probabilidad.",
+   "explanation": "La prisión es un castigo demorado e incierto frente al beneficio inmediato del delito."
+  },
+  {
+   "q": "Mecanismo de desconexión moral que actúa sobre las consecuencias:",
+   "options": [
+    "Distorsión de las consecuencias",
+    "Deshumanización",
+    "Ninguna es correcta."
+   ],
+   "correct": 0,
+   "hint": "Responde a si realmente fue para tanto.",
+   "explanation": "Sobre las consecuencias actúa la distorsión de las consecuencias; la deshumanización actúa sobre la víctima."
+  },
+  {
+   "q": "La frase «Si dejas la puerta abierta, es normal que te roben» ilustra:",
+   "options": [
+    "Etiquetado eufemístico",
+    "Difusión de la responsabilidad",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Piensa en a quién se culpa.",
+   "explanation": "Ilustra la atribución de la culpa a la víctima."
+  },
+  {
+   "q": "La frase «¿Qué es mi pequeño robo comparado con lo que roban los políticos?» ilustra:",
+   "options": [
+    "Comparación paliativa",
+    "Atribución de la culpa a la víctima",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 0,
+   "hint": "Solo una opción encaja.",
+   "explanation": "Es una comparación paliativa: se contrasta con un delito más grave."
+  },
+  {
+   "q": "Según el manual, detectar y desmontar los mecanismos de desconexión moral:",
+   "options": [
+    "Puede ser un punto de partida para que el interno cambie su perspectiva",
+    "Favorece que asuma la responsabilidad de lo sucedido",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Piensa en el recuadro sobre el grupo terapéutico.",
+   "explanation": "El manual señala ambos efectos como objetivo del psicólogo."
+  },
+  {
+   "q": "Según Eysenck, la alta extraversión:",
+   "options": [
+    "Lleva a buscar sensaciones externas de forma constante",
+    "Implica una baja capacidad de condicionamiento",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Se relaciona con la hipoactivación.",
+   "explanation": "La hipoactivación lleva a buscar sensaciones y dificulta el condicionamiento."
+  },
+  {
+   "q": "Según Eysenck, el neuroticismo:",
+   "options": [
+    "Actúa como amplificador de los hábitos conductuales",
+    "Refleja una gran estabilidad emocional",
+    "Ninguna es correcta."
+   ],
+   "correct": 0,
+   "hint": "Una opción invierte su definición.",
+   "explanation": "El neuroticismo amplifica hábitos y refleja inestabilidad, no estabilidad."
+  },
+  {
+   "q": "El psicoticismo incluye:",
+   "options": [
+    "Frialdad afectiva",
+    "Crueldad",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Es el rasgo más predictivo del delito violento.",
+   "explanation": "El psicoticismo incluye frialdad, falta de empatía, crueldad y búsqueda de sensaciones."
+  },
+  {
+   "q": "Sobre la teoría de la personalidad de Eysenck:",
+   "options": [
+    "Tiene gran respaldo empírico en el ámbito penitenciario",
+    "Explica la conducta antisocial con tres dimensiones sociales",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 0,
+   "hint": "Revisa la naturaleza de sus dimensiones.",
+   "explanation": "Tiene gran respaldo empírico, pero sus tres dimensiones son biológicas, no sociales."
+  },
+  {
+   "q": "Han demostrado la relación entre psicopatía y reincidencia, según el manual:",
+   "options": [
+    "Hare (2003)",
+    "Garrido (2000)",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Se citan juntos.",
+   "explanation": "El manual cita a Hare (2003) y Garrido (2000)."
+  },
+  {
+   "q": "Fueron investigadores de la Escuela de Chicago:",
+   "options": [
+    "Robert Park",
+    "Clifford Shaw",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "También Burgess y McKay.",
+   "explanation": "El manual cita a Park, Burgess, Shaw y McKay."
+  },
+  {
+   "q": "Según la teoría de la desorganización social, son instituciones sociales relevantes:",
+   "options": [
+    "La familia",
+    "La escuela",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "También las organizaciones comunitarias.",
+   "explanation": "La teoría cita familia, escuela y organizaciones comunitarias."
+  },
+  {
+   "q": "Según la teoría de la desorganización social, el delito:",
+   "options": [
+    "Depende únicamente de las características individuales",
+    "Es independiente del contexto social",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Piensa en el contexto donde viven las personas.",
+   "explanation": "El delito depende también del contexto social, no solo del individuo."
+  },
+  {
+   "q": "Según Lemert, la desviación primaria:",
+   "options": [
+    "Se refiere a conductas desviadas ocasionales",
+    "Implica reorganizar la identidad en torno a la etiqueta",
+    "Ninguna es correcta."
+   ],
+   "correct": 0,
+   "hint": "Una opción describe la secundaria.",
+   "explanation": "La primaria es ocasional; reorganizar la identidad corresponde a la secundaria."
+  },
+  {
+   "q": "Son ejemplos de factores de riesgo estáticos:",
+   "options": [
+    "La edad del primer arresto",
+    "La tipología del delito cometido",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Son hechos del pasado.",
+   "explanation": "Ambos figuran en la tabla del manual como factores estáticos."
+  },
+  {
+   "q": "Son ejemplos de factores de riesgo dinámicos:",
+   "options": [
+    "El historial delictivo",
+    "Haber sufrido abusos en la infancia",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Ambos pertenecen al pasado.",
+   "explanation": "Los dos son estáticos; ejemplos dinámicos son el consumo o la impulsividad."
+  },
+  {
+   "q": "En el TRD, son riesgos personales:",
+   "options": [
+    "La baja empatía",
+    "La impulsividad",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "También los rasgos neuróticos.",
+   "explanation": "El TRD incluye rasgos neuróticos, baja empatía e impulsividad como riesgos personales."
+  },
+  {
+   "q": "Según el TRD, vivir en un barrio donde resulta fácil vender droga es:",
+   "options": [
+    "Un riesgo personal",
+    "Una oportunidad delictiva",
+    "Ninguna es correcta."
+   ],
+   "correct": 1,
+   "hint": "Piensa en entornos donde el delito es fácil.",
+   "explanation": "El manual lo cita como ejemplo de oportunidad delictiva."
+  },
+  {
+   "q": "Son ejemplos de distorsiones cognitivas citados en el manual:",
+   "options": [
+    "«No hice daño a nadie»",
+    "«Él empezó»",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "También «me lo merecía».",
+   "explanation": "El manual cita las tres expresiones como distorsiones cognitivas."
+  },
+  {
+   "q": "Según Ross y Fabiano, el egocentrismo:",
+   "options": [
+    "Indica que el delincuente es intrínsecamente malo",
+    "Supone una gran capacidad para entender el dolor ajeno",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Es una capacidad no desarrollada.",
+   "explanation": "El egocentrismo es incapacidad para ponerse en el lugar de la víctima, no maldad."
+  },
+  {
+   "q": "Según el manual, la rigidez cognitiva:",
+   "options": [
+    "Es poco frecuente en los delincuentes",
+    "Lleva a cambiar de estrategia ante cada fracaso",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Piensa en repetir el mismo error.",
+   "explanation": "La mayoría presenta gran rigidez y repite el mismo error esperando resultados distintos."
+  },
+  {
+   "q": "Son los dos modelos integrados más empleados actualmente:",
+   "options": [
+    "El modelo biopsicosocial",
+    "El modelo RNR",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Son los dos subapartados de 5.4.",
+   "explanation": "El manual presenta el biopsicosocial y el RNR como los más empleados."
+  },
+  {
+   "q": "En el modelo biopsicosocial, son factores sociales:",
+   "options": [
+    "El entorno familiar",
+    "Los rasgos de personalidad",
+    "Ninguna es correcta."
+   ],
+   "correct": 0,
+   "hint": "Una opción es un factor psicológico.",
+   "explanation": "El entorno familiar es social; los rasgos de personalidad son psicológicos."
+  },
+  {
+   "q": "Según el principio de riesgo del modelo RNR:",
+   "options": [
+    "Aplicar intervenciones intensivas a bajo riesgo puede ser contraproducente",
+    "La intensidad del tratamiento debe ser proporcional al riesgo",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "Piensa en a quién intervenir.",
+   "explanation": "El principio de riesgo recoge ambas ideas."
+  },
+  {
+   "q": "Están entre los cuatro factores más críticos de Andrews y Bonta:",
+   "options": [
+    "El abuso de sustancias",
+    "El uso del tiempo libre",
+    "Ninguna es correcta."
+   ],
+   "correct": 2,
+   "hint": "Los críticos son los cuatro primeros.",
+   "explanation": "Los cuatro críticos son historia antisocial, personalidad antisocial, cogniciones antisociales y asociaciones procriminales."
+  },
+  {
+   "q": "La responsividad específica considera:",
+   "options": [
+    "La inteligencia",
+    "El nivel de desarrollo moral",
+    "Todas las anteriores son correctas."
+   ],
+   "correct": 2,
+   "hint": "También cultura, género y motivación.",
+   "explanation": "El profesional debe considerar inteligencia, desarrollo moral, cultura, género y motivación."
+  },
+  {
+   "q": "En el caso del robo de un banco, el riesgo global del interno:",
+   "options": [
+    "Puede disminuir si abandona el consumo de drogas",
+    "Es inmodificable por su alto riesgo estático",
+    "Ninguna es correcta."
+   ],
+   "correct": 0,
+   "hint": "Recuerda la segunda reflexión.",
+   "explanation": "Si mejoran los factores dinámicos, el riesgo global disminuye aunque el estático sea alto."
+  }
+ ],
+ "trainer": [
+  {
+   "q": "Explique el planteamiento con el que el manual introduce el estudio de la etiología del delito.",
+   "model": "El manual parte de la pregunta de por qué una persona vulnera la norma social, a la que se ha respondido desde la biología, la sociología y la psicología. No busca una fórmula mágica, sino comprender los mecanismos que mantienen la trayectoria delictiva, entendida como resultado de una compleja interacción de factores. El psicólogo analiza el proceso sin juzgar el hecho, y conocer cómo se construyó la conducta permite ayudar a deconstruirla.",
+   "keywords": [
+    "etiología",
+    "trayectoria delictiva",
+    "interacción de factores",
+    "analizar el proceso",
+    "deconstruir"
+   ],
+   "page": 46
+  },
+  {
+   "q": "Describa la teoría del delincuente nato de Lombroso y su tesis del atavismo.",
+   "model": "Lombroso, criminólogo italiano del siglo XIX, sostuvo que algunos individuos tenían rasgos físicos, como ciertos rasgos craneales o faciales, que reflejaban una regresión evolutiva y los predisponían al delito. Su tesis central es el atavismo: el criminal atávico sería menos civilizado que sus contemporáneos, un ser subdesarrollado, un salto atrás genético hacia un estado primitivo o salvaje. El modelo RNR se opone a esta visión determinista.",
+   "keywords": [
+    "Lombroso",
+    "delincuente nato",
+    "atavismo",
+    "regresión evolutiva",
+    "rasgos craneales"
+   ],
+   "page": 47
+  },
+  {
+   "q": "Analice la visión actual de los factores biológicos en la conducta delictiva.",
+   "model": "Hoy la investigación biológica estudia factores genéticos, neurobiológicos y hormonales que influyen en la impulsividad, la agresividad o la búsqueda de sensaciones. Se acepta un modelo multifactorial en el que los riesgos se acumulan. Los antecedentes familiares genéticos ejemplifican cómo la biología puede predisponer al delito, pero no hay causa única: la predisposición se activa o no según el entorno, por la interacción entre herencia y ambiente.",
+   "keywords": [
+    "factores genéticos",
+    "modelo multifactorial",
+    "predisponer",
+    "herencia",
+    "ambiente"
+   ],
+   "page": 47
+  },
+  {
+   "q": "Explique la hipótesis de la frustración-agresión y su utilidad criminológica.",
+   "model": "Formulada por Dollard et al. (1939), postula que la agresión es siempre consecuencia de la frustración, entendida como la interferencia en la obtención de una meta valorada. Esta genera activación emocional que busca alivio mediante la agresión, dirigida al causante o, por desplazamiento, a objetivos sustitutivos. En criminología sirve para analizar cómo privaciones estructurales como la pobreza o la falta de oportunidades catalizan la conducta desviada.",
+   "keywords": [
+    "Dollard",
+    "frustración",
+    "agresión",
+    "desplazamiento",
+    "privaciones estructurales"
+   ],
+   "page": 47
+  },
+  {
+   "q": "Describa los niveles de desarrollo moral de Kohlberg.",
+   "model": "Kohlberg planteó que el razonamiento moral evoluciona por etapas y que el comportamiento moral depende del nivel alcanzado. Distinguió tres niveles: el preconvencional, en el que las decisiones buscan evitar castigos u obtener recompensas; el convencional, en el que se interiorizan las normas sociales y se valora cumplir las reglas; y el postconvencional, basado en principios éticos universales como la justicia o los derechos humanos.",
+   "keywords": [
+    "Kohlberg",
+    "preconvencional",
+    "convencional",
+    "postconvencional",
+    "razonamiento moral"
+   ],
+   "page": 48
+  },
+  {
+   "q": "Explique el modelo del aprendizaje vicario de Bandura aplicado al delito.",
+   "model": "Para el aprendizaje social, el delito no es una enfermedad, sino una conducta aprendida, imitada y reforzada; el interno ha procesado mal su entorno. Bandura defiende el aprendizaje por observación de modelos y del éxito que otros logran delinquiendo. La conducta se refuerza por el beneficio inmediato, como dinero o poder, mientras que la prisión es un castigo demorado e incierto que influye menos.",
+   "keywords": [
+    "Bandura",
+    "aprendizaje vicario",
+    "observación",
+    "refuerzo inmediato",
+    "castigo demorado"
+   ],
+   "page": 48
+  },
+  {
+   "q": "Analice el concepto de desconexión moral de Bandura y sus cuatro niveles.",
+   "model": "Bandura expone que la mayoría tiene principios morales que impiden dañar a otros, pero quienes delinquen usan estrategias cognitivas para silenciar su conciencia y evitar la autocensura. Estos mecanismos de desconexión moral se agrupan en cuatro niveles: sobre la conducta, para hacer aceptable algo malo; sobre la responsabilidad, para decidir de quién es la culpa; sobre las consecuencias, para minimizarlas; y sobre la víctima.",
+   "keywords": [
+    "desconexión moral",
+    "autocensura",
+    "conducta",
+    "responsabilidad",
+    "víctima"
+   ],
+   "page": 48
+  },
+  {
+   "q": "Describa los mecanismos de desconexión moral que actúan sobre la conducta.",
+   "model": "Responden a cómo convertir algo malo en aceptable. La justificación moral presenta el delito como si sirviera a un fin digno, como robar para alimentar a los hijos. El etiquetado eufemístico usa un lenguaje suave para enmascarar la crueldad, como decir limpiar la zona en lugar de matar. La comparación paliativa contrasta el propio delito con otro mucho más grave, como la corrupción política, para que parezca insignificante.",
+   "keywords": [
+    "justificación moral",
+    "etiquetado eufemístico",
+    "comparación paliativa",
+    "conducta",
+    "lenguaje"
+   ],
+   "page": 49
+  },
+  {
+   "q": "Compare el desplazamiento y la difusión de la responsabilidad.",
+   "model": "Ambos mecanismos actúan sobre la responsabilidad y responden a de quién es la culpa. En el desplazamiento, la persona se ve como víctima de las circunstancias o de las órdenes de otros, con frases como me obligaron o la sociedad no me dio otra salida. En la difusión, típica del delito en grupo, la culpa se reparte hasta que nadie se siente responsable, como al decir que no fue él quien dio el golpe mortal.",
+   "keywords": [
+    "desplazamiento",
+    "difusión",
+    "responsabilidad",
+    "culpa",
+    "delito en grupo"
+   ],
+   "page": 49
+  },
+  {
+   "q": "Explique los mecanismos de desconexión moral que actúan sobre las consecuencias y sobre la víctima.",
+   "model": "Sobre las consecuencias actúa la distorsión, que minimiza o ignora el daño, como pensar que el seguro pagará el coche robado. Sobre la víctima actúan la deshumanización, que la despoja de cualidades humanas para que no genere empatía, tratándola como una cosa o un estorbo, y la atribución de la culpa a la víctima, que lleva a pensar que se lo buscó o que provocó primero.",
+   "keywords": [
+    "distorsión de las consecuencias",
+    "deshumanización",
+    "atribución de la culpa",
+    "empatía",
+    "víctima"
+   ],
+   "page": 49
+  },
+  {
+   "q": "Analice el papel del psicólogo ante los mecanismos de desconexión moral.",
+   "model": "El manual destaca la fuerza del etiquetado eufemístico, como hablar de ingeniería financiera agresiva en lugar de robo, y plantea cómo confrontar en un grupo terapéutico a un interno que usa la comparación paliativa. Para el psicólogo, detectar y desmontar estos mecanismos puede ser un punto de partida para que el interno cambie su perspectiva y asuma la responsabilidad de lo sucedido.",
+   "keywords": [
+    "etiquetado eufemístico",
+    "grupo terapéutico",
+    "detectar",
+    "desmontar",
+    "asumir responsabilidad"
+   ],
+   "page": 49
+  },
+  {
+   "q": "Describa las tres dimensiones de la teoría de la personalidad de Eysenck.",
+   "model": "Eysenck, con gran respaldo empírico en el ámbito penitenciario, explica la conducta antisocial con tres dimensiones biológicas. La extraversión implica hipoactivación cortical, búsqueda constante de sensaciones y baja capacidad de condicionamiento. El neuroticismo refleja inestabilidad emocional y amplifica los hábitos antisociales. El psicoticismo, el más predictivo del delito violento, incluye frialdad afectiva, falta de empatía, crueldad y búsqueda de sensaciones sin medir el riesgo.",
+   "keywords": [
+    "Eysenck",
+    "extraversión",
+    "neuroticismo",
+    "psicoticismo",
+    "condicionamiento"
+   ],
+   "page": 49
+  },
+  {
+   "q": "Analice las implicaciones del sistema nervioso subexcitado para el sistema penitenciario.",
+   "model": "Los estudios de Eysenck sugieren que muchos delincuentes tienen un sistema nervioso subexcitado y necesitan estímulos mucho más intensos, como el riesgo de un robo, para sentir lo que otra persona siente con una película de acción. Si la biología dificulta que el interno aprenda del castigo, el manual se pregunta si tiene sentido basar todo el sistema penitenciario exclusivamente en la privación de libertad.",
+   "keywords": [
+    "subexcitado",
+    "estímulos intensos",
+    "aprendizaje por castigo",
+    "privación de libertad",
+    "Eysenck"
+   ],
+   "page": 50
+  },
+  {
+   "q": "Explique la relación entre psicopatía y reincidencia según el manual.",
+   "model": "Algunos rasgos de personalidad aumentan la probabilidad de conductas antisociales y se relacionan con trastornos como el antisocial de la personalidad o la psicopatía. Numerosas investigaciones, como las de Hare (2003) y Garrido (2000), muestran que las personas con altos niveles de psicopatía tienen mayor riesgo de reincidencia delictiva y violenta, lo que se atribuye sobre todo a la desinhibición y a la falta de aprendizaje por castigo.",
+   "keywords": [
+    "psicopatía",
+    "reincidencia",
+    "Hare",
+    "desinhibición",
+    "aprendizaje por castigo"
+   ],
+   "page": 50
+  },
+  {
+   "q": "Describa la aportación de la Escuela de Chicago y el modelo de zonas concéntricas.",
+   "model": "La Escuela de Chicago, a principios del siglo XX, con Park, Burgess, Shaw y McKay, estudió la relación entre desarrollo urbano y delincuencia. Burgess propuso el modelo de zonas concéntricas: la ciudad se expande del centro a la periferia, y las zonas de transición, cercanas al centro, tenían más delincuencia por su pobreza, movilidad residencial, deterioro urbano, diversidad cultural y étnica y debilidad institucional.",
+   "keywords": [
+    "Escuela de Chicago",
+    "Burgess",
+    "zonas concéntricas",
+    "zonas de transición",
+    "desarrollo urbano"
+   ],
+   "page": 50
+  },
+  {
+   "q": "Explique la teoría de la desorganización social de Shaw y McKay.",
+   "model": "A partir de los estudios de la Escuela de Chicago, Shaw y McKay formularon la teoría de la desorganización social, según la cual la delincuencia aparece con más frecuencia en comunidades donde las instituciones sociales, como la familia, la escuela o las organizaciones comunitarias, son débiles o inestables. Así, el delito no depende solo de las características individuales, sino también del contexto social en el que viven las personas.",
+   "keywords": [
+    "Shaw y McKay",
+    "desorganización social",
+    "instituciones sociales",
+    "comunidad",
+    "contexto social"
+   ],
+   "page": 50
+  },
+  {
+   "q": "Describa la teoría de la subcultura delincuente de Cohen.",
+   "model": "Albert Cohen formuló esta teoría en 1955 para explicar la delincuencia juvenil. Muchos jóvenes de clases desfavorecidas se frustran al no poder alcanzar el éxito social con los medios convencionales que promueve la sociedad. En respuesta, algunos crean subculturas alternativas que valoran conductas contrarias a las normas dominantes, en las que el delito se convierte en una vía para obtener reconocimiento, estatus y aceptación del grupo.",
+   "keywords": [
+    "Cohen",
+    "subcultura delincuente",
+    "delincuencia juvenil",
+    "frustración",
+    "estatus"
+   ],
+   "page": 51
+  },
+  {
+   "q": "Explique la teoría del etiquetamiento y la distinción de Lemert.",
+   "model": "Desarrollada por Becker y Lemert, la teoría del etiquetamiento sostiene que el delito no depende solo del acto, sino de la reacción social que genera. Quien es etiquetado como delincuente por la sociedad o las instituciones puede interiorizar la etiqueta y desarrollar una identidad delictiva. Lemert distinguió la desviación primaria, conductas desviadas ocasionales, de la secundaria, en la que el individuo asume la etiqueta y reorganiza su identidad.",
+   "keywords": [
+    "etiquetamiento",
+    "Becker",
+    "Lemert",
+    "desviación primaria",
+    "desviación secundaria"
+   ],
+   "page": 51
+  },
+  {
+   "q": "Compare los factores de riesgo estáticos y dinámicos.",
+   "model": "Los estáticos son eventos pasados inmodificables, como la edad del primer arresto, el historial delictivo, el tipo de delito o los abusos en la infancia; sirven para predecir la reincidencia y su peso nunca baja de cierto nivel. Los dinámicos o necesidades criminógenas son aspectos modificables, como el consumo de sustancias, la impulsividad, la gestión de la ira o el grupo de pares; son fluctuantes y constituyen el objetivo directo del tratamiento.",
+   "keywords": [
+    "factores estáticos",
+    "factores dinámicos",
+    "necesidades criminógenas",
+    "reincidencia",
+    "tratamiento"
+   ],
+   "page": 51
+  },
+  {
+   "q": "Explique el modelo del Triple Riesgo Delictivo de Santiago Redondo.",
+   "model": "El TRD, propuesto por Santiago Redondo (2008), es la referencia de la psicología criminal española actual. Organiza el riesgo en tres fuentes: riesgos personales, como rasgos neuróticos, baja empatía e impulsividad; carencias en el apoyo social, como pobreza, desestructuración familiar y desempleo; y oportunidades delictivas, como víctimas vulnerables o barrios donde es fácil robar o vender droga. Muchos riesgos personales no implican necesariamente delinquir.",
+   "keywords": [
+    "Triple Riesgo Delictivo",
+    "Redondo",
+    "riesgos personales",
+    "apoyo social",
+    "oportunidades delictivas"
+   ],
+   "page": 52
+  },
+  {
+   "q": "Describa las dos especificaciones del modelo cognitivo-conductual en prisión.",
+   "model": "En psicología penitenciaria, el modelo cognitivo-conductual atiende a dos especificaciones. La primera son los déficits en el pensamiento prosocial, caracterizados por baja flexibilidad cognitiva, falta de empatía y baja tolerancia a la frustración. La segunda son las distorsiones cognitivas, es decir, el modo en que el delincuente justifica su conducta con expresiones como me lo merecía, no hice daño a nadie o él empezó.",
+   "keywords": [
+    "cognitivo-conductual",
+    "pensamiento prosocial",
+    "flexibilidad cognitiva",
+    "tolerancia a la frustración",
+    "distorsiones cognitivas"
+   ],
+   "page": 52
+  },
+  {
+   "q": "Explique el modelo de Ross y Fabiano sobre el pensamiento prosocial.",
+   "model": "Ross y Fabiano (1985) defienden que el delincuente sufre un retraso en habilidades sociales que se manifiesta en pensamiento impulsivo, sin pensar antes de actuar y buscando gratificación inmediata; rigidez cognitiva, que le impide ver alternativas, como robar si no tiene dinero; egocentrismo, incapacidad no desarrollada de entender el dolor ajeno; y razonamiento moral bajo, en niveles premorales centrados en evitar el castigo.",
+   "keywords": [
+    "Ross y Fabiano",
+    "pensamiento impulsivo",
+    "rigidez cognitiva",
+    "egocentrismo",
+    "razonamiento moral"
+   ],
+   "page": 52
+  },
+  {
+   "q": "Explique el modelo biopsicosocial del comportamiento delictivo.",
+   "model": "El modelo biopsicosocial sostiene que el delito resulta de la interacción entre factores biológicos, como predisposiciones genéticas o características neurobiológicas; psicológicos, como rasgos de personalidad, habilidades cognitivas o desarrollo moral; y sociales, como entorno familiar, educación, contexto socioeconómico o relaciones sociales. Este enfoque integrador permite comprender el delito como un fenómeno complejo en el que intervienen múltiples variables.",
+   "keywords": [
+    "biopsicosocial",
+    "factores biológicos",
+    "factores psicológicos",
+    "factores sociales",
+    "múltiples variables"
+   ],
+   "page": 53
+  },
+  {
+   "q": "Describa el principio de riesgo del modelo RNR.",
+   "model": "El principio de riesgo responde a quién intervenir: la intensidad del tratamiento debe ser proporcional al riesgo de reincidencia. Las intervenciones intensivas se reservan para el alto riesgo, porque aplicarlas a sujetos de bajo riesgo puede ser contraproducente al mezclarlos con perfiles más antisociales. Para evaluar el riesgo se distinguen factores estáticos, que predicen el riesgo de base, y dinámicos o necesidades criminógenas, modificables con tratamiento.",
+   "keywords": [
+    "principio de riesgo",
+    "intensidad",
+    "alto riesgo",
+    "factores estáticos",
+    "necesidades criminógenas"
+   ],
+   "page": 53
+  },
+  {
+   "q": "Explique el principio de necesidad y los ocho grandes factores de Andrews y Bonta.",
+   "model": "El principio de necesidad responde a qué intervenir: el tratamiento debe dirigirse a las necesidades criminógenas. Andrews y Bonta identificaron ocho grandes factores: historia de conducta antisocial, patrón de personalidad antisocial, cogniciones antisociales y asociaciones procriminales, los cuatro más críticos; y problemas familiares o de pareja, bajo rendimiento académico o laboral, ocio antisocial y abuso de sustancias.",
+   "keywords": [
+    "principio de necesidad",
+    "ocho grandes",
+    "cogniciones antisociales",
+    "asociaciones procriminales",
+    "Andrews y Bonta"
+   ],
+   "page": 54
+  },
+  {
+   "q": "Compare la responsividad general y la específica del modelo RNR.",
+   "model": "El principio de responsividad responde a cómo intervenir, adaptando el tratamiento al interno. La responsividad general indica que las intervenciones más eficaces son las cognitivo-conductuales, porque enseñan nuevas formas de razonar y controlar los impulsos. La específica personaliza el tratamiento según inteligencia, desarrollo moral, cultura, género y motivación; por ejemplo, un preso preconvencional responderá a metas tangibles y refuerzos directos, no a la ética universal.",
+   "keywords": [
+    "responsividad general",
+    "responsividad específica",
+    "cognitivo-conductual",
+    "personalización",
+    "Kohlberg"
+   ],
+   "page": 54
+  },
+  {
+   "q": "Compare la visión del delincuente en el atavismo de Lombroso y en el modelo RNR.",
+   "model": "Las teorías históricas como el atavismo de Lombroso veían al delincuente como un ser biológicamente determinado, un salto atrás evolutivo con rasgos físicos que lo predisponían al delito. En cambio, el modelo RNR de Andrews y Bonta, el marco más estudiado de la criminología aplicada moderna, se centra en la capacidad de cambio del individuo mediante tres principios: riesgo, necesidad y responsividad.",
+   "keywords": [
+    "Lombroso",
+    "atavismo",
+    "determinismo biológico",
+    "modelo RNR",
+    "capacidad de cambio"
+   ],
+   "page": 53
+  },
+  {
+   "q": "Analice el caso práctico del robo de un banco a la luz de los modelos del capítulo.",
+   "model": "Ante un nuevo interno ingresado por robar un banco, el psicólogo puede explorar en la primera entrevista qué mecanismos de desconexión moral de Bandura usa para justificarse. Además, aunque su riesgo estático sea muy alto, por ejemplo por diez robos previos, si la terapia mejora sus factores dinámicos, como abandonar las drogas, aprender un oficio o cambiar su forma de pensar, su riesgo global disminuye considerablemente.",
+   "keywords": [
+    "caso práctico",
+    "desconexión moral",
+    "riesgo estático",
+    "factores dinámicos",
+    "riesgo global"
+   ],
+   "page": 54
+  },
+  {
+   "q": "Explique en qué fuente del TRD debería centrarse la intervención dentro de prisión y por qué.",
+   "model": "El TRD muestra que alguien con muchos riesgos personales puede no delinquir si tiene alto apoyo social y pocas oportunidades delictivas. El manual plantea que, si no se puede cambiar el pasado del interno ni su barrio de origen, hay que pensar en qué fuente intervenir en prisión. Ello conecta con los factores dinámicos, como la impulsividad o la baja empatía, que sí pueden modificarse con tratamiento.",
+   "keywords": [
+    "Triple Riesgo Delictivo",
+    "riesgos personales",
+    "apoyo social",
+    "intervención",
+    "factores dinámicos"
+   ],
+   "page": 52
+  },
+  {
+   "q": "Compare el papel de la frustración en la hipótesis de Dollard et al. y en la teoría de Cohen.",
+   "model": "En la hipótesis de Dollard et al. (1939), la frustración, entendida como interferencia en una meta valorada, genera activación emocional que se alivia mediante la agresión, y ayuda a ver cómo la pobreza o la falta de oportunidades catalizan la desviación. En Cohen (1955), la frustración de jóvenes desfavorecidos que no logran el éxito por medios convencionales lleva a crear subculturas donde el delito da reconocimiento, estatus y aceptación.",
+   "keywords": [
+    "frustración",
+    "Dollard",
+    "Cohen",
+    "subcultura",
+    "privaciones estructurales"
+   ],
+   "page": 51
+  }
+ ],
+ "flashcards": [
+  {
+   "cat": "Introducción",
+   "q": "¿Qué pregunta plantea la introducción del capítulo 5?",
+   "a": "¿Por qué una persona decide vulnerar la norma social?",
+   "page": 46
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿Desde qué disciplinas se ha intentado explicar el delito?",
+   "a": "Desde la biología, la sociología y la psicología.",
+   "page": 46
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿Cuál es la labor del psicólogo penitenciario ante el delito?",
+   "a": "No juzgar el hecho, sino analizar el proceso.",
+   "page": 46
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿Qué modelo es hoy referencia fundamental para la intervención en España?",
+   "a": "El modelo del Triple Riesgo Delictivo.",
+   "page": 46
+  },
+  {
+   "cat": "Introducción",
+   "q": "¿Con qué compara el manual el delito?",
+   "a": "Con un síntoma; la teoría ayuda a comprender la base subyacente para pronosticar un cambio real.",
+   "page": 46
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿Quién desarrolló la teoría del delincuente nato?",
+   "a": "Cesare Lombroso, criminólogo italiano del siglo XIX.",
+   "page": 47
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿Qué rasgos físicos señalaba Lombroso?",
+   "a": "Ciertos rasgos craneales o faciales que reflejarían una regresión evolutiva.",
+   "page": 47
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿Cuál es la tesis central de Lombroso?",
+   "a": "El atavismo: el criminal atávico era menos civilizado que sus contemporáneos.",
+   "page": 47
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿Cómo describía Lombroso al criminal?",
+   "a": "Como un ser subdesarrollado, un salto atrás genético hacia un estado primitivo o salvaje.",
+   "page": 47
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿Qué factores estudia hoy la investigación biológica del delito?",
+   "a": "Factores genéticos, neurobiológicos y hormonales.",
+   "page": 47
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿En qué rasgos influyen esos factores biológicos?",
+   "a": "En la impulsividad, la agresividad o la búsqueda de sensaciones.",
+   "page": 47
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿Qué tipo de modelo explica hoy el delito?",
+   "a": "Un modelo multifactorial en el que los factores de riesgo se acumulan.",
+   "page": 47
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿Qué factor de riesgo ilustra la influencia biológica?",
+   "a": "Los antecedentes familiares, en particular los genéticos.",
+   "page": 47
+  },
+  {
+   "cat": "5.1. Modelos biológicos y neuropsicológicos",
+   "q": "¿Cuál es la palabra clave del enfoque biológico actual?",
+   "a": "Predisponer: la predisposición biológica se activa o no según el entorno.",
+   "page": 47
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿Quién formuló la hipótesis de la frustración-agresión y cuándo?",
+   "a": "Dollard et al., en 1939.",
+   "page": 47
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿Qué postula la hipótesis de la frustración-agresión?",
+   "a": "Que la agresión es siempre una consecuencia de la frustración.",
+   "page": 47
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿Qué es la frustración para Dollard et al.?",
+   "a": "La interferencia en la obtención de una meta u objetivo valorado.",
+   "page": 47
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿Hacia dónde puede dirigirse la agresión?",
+   "a": "Hacia el agente causante o, por desplazamiento, hacia objetivos sustitutivos.",
+   "page": 47
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿Por qué es útil en criminología la frustración-agresión?",
+   "a": "Permite analizar cómo la pobreza o la falta de oportunidades catalizan la conducta desviada.",
+   "page": 47
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿Qué plantea la teoría del desarrollo moral de Kohlberg?",
+   "a": "Que el razonamiento moral evoluciona por etapas y el comportamiento depende del nivel alcanzado.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿En qué se basa el nivel preconvencional?",
+   "a": "En evitar castigos u obtener recompensas.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿Qué caracteriza el nivel convencional?",
+   "a": "La interiorización de las normas sociales y la valoración del cumplimiento de las reglas.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.1. Orígenes teóricos de los modelos psicológicos",
+   "q": "¿En qué se basa el nivel postconvencional?",
+   "a": "En principios éticos universales, como la justicia o los derechos humanos.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Cómo entiende el delito el aprendizaje social?",
+   "a": "Como una conducta aprendida, imitada y reforzada, no como una enfermedad.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Cómo ve el aprendizaje social al interno?",
+   "a": "No como alguien enfermo, sino como alguien que ha procesado mal su entorno.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué defiende el aprendizaje vicario de Bandura?",
+   "a": "El aprendizaje por observación de modelos y del éxito que otros obtienen con el delito.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué elementos relaciona el esquema de Bandura?",
+   "a": "La conducta, los factores personales y los factores ambientales.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué refuerza la conducta criminal según Bandura?",
+   "a": "El beneficio inmediato tras el delito, como el dinero o el poder.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Cómo se percibe la prisión según Bandura?",
+   "a": "Como un castigo demorado e incierto, que influye menos que el refuerzo inmediato.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué son los mecanismos de desconexión moral?",
+   "a": "Estrategias cognitivas para silenciar la conciencia y evitar la autocensura.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Cuáles son los cuatro niveles de desconexión moral?",
+   "a": "Sobre la conducta, sobre la responsabilidad, sobre las consecuencias y sobre la víctima.",
+   "page": 48
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué es la justificación moral?",
+   "a": "Presentar el delito como si sirviera a un propósito digno.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué es el etiquetado eufemístico?",
+   "a": "Utilizar un lenguaje suave para enmascarar la crueldad.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué es la comparación paliativa?",
+   "a": "Comparar el delito propio con uno mucho más grave para que parezca insignificante.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué es el desplazamiento de la responsabilidad?",
+   "a": "Verse como víctima de las circunstancias o de las órdenes de otros.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué es la difusión de la responsabilidad?",
+   "a": "Repartir la culpa en un delito grupal hasta que nadie se siente responsable.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué es la distorsión de las consecuencias?",
+   "a": "Minimizar o ignorar el daño causado.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué es la deshumanización?",
+   "a": "Despojar a la víctima de sus cualidades humanas para que no genere empatía.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué es la atribución de la culpa a la víctima?",
+   "a": "Convencerse de que la víctima se lo buscó o provocó primero.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Cómo llaman algunos estafadores a sus robos, según el manual?",
+   "a": "Operaciones de ingeniería financiera agresiva, un ejemplo de etiquetado eufemístico.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué dimensiones propone Eysenck para explicar la conducta antisocial?",
+   "a": "Tres dimensiones biológicas: extraversión, neuroticismo y psicoticismo.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué caracteriza a los sujetos con alta extraversión?",
+   "a": "Hipoactivación cortical, búsqueda de sensaciones y baja capacidad de condicionamiento.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué hace el neuroticismo según Eysenck?",
+   "a": "Refleja inestabilidad emocional y amplifica los hábitos conductuales, también los antisociales.",
+   "page": 49
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué incluye el psicoticismo?",
+   "a": "Frialdad afectiva, falta de empatía, crueldad y búsqueda de sensaciones sin medir el riesgo.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué significa tener un sistema nervioso subexcitado?",
+   "a": "Necesitar estímulos mucho más intensos, como el riesgo de un robo, para sentir lo que otros sienten.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿A qué se atribuye el mayor riesgo de reincidencia en la psicopatía?",
+   "a": "A la desinhibición y a la falta de aprendizaje por castigo.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.2. El aprendizaje social y la personalidad",
+   "q": "¿Qué autores relacionan psicopatía y reincidencia?",
+   "a": "Hare (2003) y Garrido (2000).",
+   "page": 50
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué analizan las teorías sociológicas del delito?",
+   "a": "Cómo las condiciones sociales influyen en la aparición de la conducta delictiva.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué estudió la Escuela de Chicago?",
+   "a": "La relación entre el desarrollo urbano y la delincuencia, a principios del siglo XX.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué investigadores formaron parte de la Escuela de Chicago?",
+   "a": "Robert Park, Ernest Burgess, Clifford Shaw y Henry McKay.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué propone el modelo de zonas concéntricas de Burgess?",
+   "a": "Que las ciudades se expanden desde el centro hacia la periferia en distintas zonas.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué son las zonas de transición?",
+   "a": "Las áreas cercanas al centro urbano, con mayores niveles de delincuencia.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué caracterizaba a las zonas de transición?",
+   "a": "Pobreza, alta movilidad residencial, deterioro urbano, diversidad cultural y débiles instituciones sociales.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué sostiene la teoría de la desorganización social?",
+   "a": "Que la delincuencia es más frecuente donde familia, escuela y comunidad son débiles o inestables.",
+   "page": 50
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Para qué desarrolló Cohen la teoría de la subcultura delincuente?",
+   "a": "Para explicar la delincuencia juvenil (1955).",
+   "page": 51
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Por qué surgen las subculturas según Cohen?",
+   "a": "Por la frustración de jóvenes desfavorecidos que no alcanzan el éxito por medios convencionales.",
+   "page": 51
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué aporta el delito en la subcultura de Cohen?",
+   "a": "Reconocimiento, estatus y aceptación dentro del grupo.",
+   "page": 51
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Quiénes desarrollaron la teoría del etiquetamiento?",
+   "a": "Autores como Howard Becker y Edwin Lemert.",
+   "page": 51
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué sostiene la teoría del etiquetamiento?",
+   "a": "Que el delito depende también de la reacción social; la etiqueta puede generar una identidad delictiva.",
+   "page": 51
+  },
+  {
+   "cat": "5.2.3. Modelos sociológicos",
+   "q": "¿Qué distingue Lemert?",
+   "a": "Desviación primaria, ocasional, y secundaria, cuando se asume la etiqueta y se reorganiza la identidad.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué debe diferenciar el psicólogo para que la intervención sea eficaz?",
+   "a": "Lo que pertenece al pasado inalterable del interno y lo que puede modificarse en su presente.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué son los factores de riesgo estáticos?",
+   "a": "Eventos del pasado que no pueden modificarse.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué función tienen los factores estáticos?",
+   "a": "Predecir la probabilidad de reincidencia o potencial delictivo.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "Cite ejemplos de factores estáticos.",
+   "a": "Edad del primer arresto, historial delictivo, tipología del delito y abusos en la infancia.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué son los factores dinámicos?",
+   "a": "Aspectos modificables de la vida y la personalidad; también llamados necesidades criminógenas.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué función tienen los factores dinámicos?",
+   "a": "Son los objetivos directos del tratamiento psicológico.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "Cite ejemplos de factores dinámicos.",
+   "a": "Consumo de sustancias, impulsividad, valores prosociales, gestión de la ira, distorsiones cognitivas y grupo de pares.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿En qué se diferencian en estabilidad los factores estáticos y dinámicos?",
+   "a": "Los estáticos son permanentes; los dinámicos fluctúan con la terapia o las crisis personales.",
+   "page": 51
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Quién propuso el modelo del Triple Riesgo Delictivo y cuándo?",
+   "a": "Santiago Redondo, en 2008.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Cuáles son las tres fuentes de riesgo del TRD?",
+   "a": "Riesgos personales, carencias en el apoyo social y oportunidades delictivas.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué son los riesgos personales en el TRD?",
+   "a": "Rasgos neuróticos de la personalidad, baja empatía e impulsividad.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué son las carencias en el apoyo social en el TRD?",
+   "a": "Pobreza, desestructuración familiar y falta de empleo.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué son las oportunidades delictivas en el TRD?",
+   "a": "Víctimas vulnerables o entornos donde el delito es fácil, como barrios propicios para robar o vender droga.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué demuestra el TRD sobre los riesgos personales?",
+   "a": "Que alguien con muchos puede no delinquir si tiene alto apoyo social y pocas oportunidades.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Cuáles son las dos especificaciones del modelo cognitivo-conductual en prisión?",
+   "a": "Déficits en el pensamiento prosocial y distorsiones cognitivas.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué defiende el modelo de Ross y Fabiano (1985)?",
+   "a": "Que el delincuente sufre un retraso en habilidades sociales.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué manifestaciones describe el modelo de Ross y Fabiano?",
+   "a": "Pensamiento impulsivo, rigidez cognitiva, egocentrismo y razonamiento moral bajo.",
+   "page": 52
+  },
+  {
+   "cat": "5.3. Factores de riesgo y protección: estáticos vs. dinámicos",
+   "q": "¿Qué es el egocentrismo según Ross y Fabiano?",
+   "a": "La incapacidad no desarrollada de ponerse en el lugar de la víctima y entender el dolor ajeno.",
+   "page": 52
+  },
+  {
+   "cat": "5.4. Modelos integrados",
+   "q": "¿Por qué muchas teorías actuales adoptan enfoques integradores?",
+   "a": "Por la gran complejidad del comportamiento delictivo.",
+   "page": 53
+  },
+  {
+   "cat": "5.4. Modelos integrados",
+   "q": "¿Cuáles son los dos modelos integrados más empleados?",
+   "a": "El modelo biopsicosocial y el modelo riesgo-necesidad-responsividad (RNR).",
+   "page": 53
+  },
+  {
+   "cat": "5.4.1. Modelo biopsicosocial",
+   "q": "¿Qué sostiene el modelo biopsicosocial?",
+   "a": "Que el delito resulta de la interacción de factores biológicos, psicológicos y sociales.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.1. Modelo biopsicosocial",
+   "q": "¿Qué factores biológicos incluye el modelo biopsicosocial?",
+   "a": "Predisposiciones genéticas y características neurobiológicas.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.1. Modelo biopsicosocial",
+   "q": "¿Qué factores psicológicos incluye el modelo biopsicosocial?",
+   "a": "Rasgos de personalidad, habilidades cognitivas y desarrollo moral.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.1. Modelo biopsicosocial",
+   "q": "¿Qué factores sociales incluye el modelo biopsicosocial?",
+   "a": "Entorno familiar, educación, contexto socioeconómico y relaciones sociales.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Quiénes desarrollaron el modelo RNR y cuándo?",
+   "a": "Andrews y Bonta, en 2006.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿En qué se centra el modelo RNR frente al atavismo de Lombroso?",
+   "a": "En la capacidad de cambio del individuo, no en un determinismo biológico.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Qué postula el principio de riesgo?",
+   "a": "Que la intensidad del tratamiento debe ser proporcional al riesgo de reincidencia.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Por qué no aplicar tratamientos intensivos a sujetos de bajo riesgo?",
+   "a": "Puede ser contraproducente y aumentar su riesgo al mezclarlos con perfiles más antisociales.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Qué ejemplos de factores estáticos da el modelo RNR?",
+   "a": "Edad de inicio delictivo, historial penal e historial de consumo.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Qué ejemplos de necesidades criminógenas da el modelo RNR?",
+   "a": "Actitudes antisociales, impulsividad o grupo de amigos delincuentes.",
+   "page": 53
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Qué establece el principio de necesidad?",
+   "a": "Que el tratamiento debe dirigirse específicamente a las necesidades criminógenas.",
+   "page": 54
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Cuáles son los cuatro factores más críticos de Andrews y Bonta?",
+   "a": "Historia antisocial, personalidad antisocial, cogniciones antisociales y asociaciones procriminales.",
+   "page": 54
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Cuáles son los otros cuatro de los ocho grandes?",
+   "a": "Problemas familiares o de pareja, bajo rendimiento académico o laboral, ocio antisocial y abuso de sustancias.",
+   "page": 54
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Qué establece el principio de responsividad?",
+   "a": "Que el tratamiento debe adaptarse a las características del interno para ser efectivo.",
+   "page": 54
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Qué indica la responsividad general?",
+   "a": "Que las intervenciones cognitivo-conductuales son las más eficaces.",
+   "page": 54
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿Qué considera la responsividad específica?",
+   "a": "Inteligencia, desarrollo moral, cultura, género y motivación del individuo.",
+   "page": 54
+  },
+  {
+   "cat": "5.4.2. Modelo riesgo-necesidad-responsividad (RNR)",
+   "q": "¿A qué responde un preso con razonamiento moral preconvencional?",
+   "a": "A metas tangibles y refuerzos directos, no a discursos sobre ética universal.",
+   "page": 54
+  },
+  {
+   "cat": "5.5. Aplicación práctica: el robo de un banco",
+   "q": "¿Qué se plantea en la primera reflexión del caso del robo de un banco?",
+   "a": "Qué mecanismos de desconexión moral podría usar el interno para justificarse en la primera entrevista.",
+   "page": 54
+  },
+  {
+   "cat": "5.5. Aplicación práctica: el robo de un banco",
+   "q": "¿Qué ejemplo de riesgo estático alto da el caso práctico?",
+   "a": "Haber cometido diez robos con anterioridad.",
+   "page": 54
+  },
+  {
+   "cat": "5.5. Aplicación práctica: el robo de un banco",
+   "q": "¿Qué cambios dinámicos reducen el riesgo global en el caso práctico?",
+   "a": "Abandonar el consumo de drogas, aprender un oficio o cambiar la forma de pensar.",
+   "page": 54
+  }
+ ]
 }
